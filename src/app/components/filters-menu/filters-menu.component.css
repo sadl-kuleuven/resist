@@ -17,22 +17,22 @@
     width: 100%;
     padding: 9px 12px;
     margin-top: 10px;
-    background-color: #a6cef5;
-    border: 1px solid #1f6fc5;
+    background-color: #b6cde4;
+    border: 1px solid #0c5ba6;
     border-radius: 6px;
-    color: #0b3d75;
+    color: #1b3e70;
     font-size: 13px;
     font-weight: 700;
     letter-spacing: 0.3px;
 }
 .btn-custom:hover:not(:disabled) {
-    background-color: #1f6fc5;
-    border-color: #1f6fc5;
+    background-color: #0c5ba6;
+    border-color: #0c5ba6;
     color: #fff;
 }
 .btn-custom:disabled {
-    background-color: #e3effb;
-    border-color: #b9d5f2;
+    background-color: #e7eff7;
+    border-color: #b6cde4;
     color: #6b8fb8;
     opacity: 1;
     cursor: default;

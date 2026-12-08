@@ -498,7 +498,7 @@ window.addEventListener('resize', () => {
   }
 
   // --- Map marker settings: change colours / zoom levels here --- //
-  private readonly PIN_COLOR = '#1f6fc5';          // normal pins (blue, same as clusters in styles.scss)
+  private readonly PIN_COLOR = '#0c5ba6';          // normal pins (blue, same as clusters in styles.scss)
   private readonly PIN_SELECTED_COLOR = '#d62b2b'; // selected solution (red)
   private readonly SELECTED_ZOOM = 9;              // zoom for a solution with one pin
   private readonly SELECTED_MAX_ZOOM = 9;          // closest zoom when fitting several pins
