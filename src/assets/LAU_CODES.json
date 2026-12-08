@@ -150231,154 +150231,6 @@
   },
   {
     "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88400",
-    "LAU_LABEL": "Lemvig Harbour (Havnen 8)"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88401",
-    "LAU_LABEL": "Lemvig Harbour (Havnen 91)"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88402",
-    "LAU_LABEL": "Bækmarksbro (Brogade 68)"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88403",
-    "LAU_LABEL": "Bøvlingbjerg (Bøvlingvej 41)"
-  },
-   {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK0411",
-    "LAU_LABEL": "Bøvlingbjerg"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88404",
-    "LAU_LABEL": "Brædstrup"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK0422",
-    "LAU_LABEL": "Endelave"
-  },
- {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88405",
-    "LAU_LABEL": "Åstrup Kær"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88406",
-    "LAU_LABEL": "Byn sø"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88407",
-    "LAU_LABEL": "Aalborg"
-  },
-   {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88408",
-    "LAU_LABEL": "Brønderslev"
-  },
-  
-   {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88410",
-    "LAU_LABEL": "Hjørring"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88411",
-    "LAU_LABEL": "Høje-Taastrup"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88412",
-    "LAU_LABEL": "Kalundborg"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88413",
-    "LAU_LABEL": "København"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88414",
-    "LAU_LABEL": "Mariagerfjord"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88415",
-    "LAU_LABEL": "Middelfart"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88416",
-    "LAU_LABEL": "Morsø"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88417",
-    "LAU_LABEL": "Nyborg"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88418",
-    "LAU_LABEL": "Næstved"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88419",
-    "LAU_LABEL": "Odsherred"
-  },
-   {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88420",
-    "LAU_LABEL": "Ringkøbing-Skjern"
-  },
-
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88421",
-    "LAU_LABEL": "Ringsted"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88422",
-    "LAU_LABEL": "Samsø"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88424",
-    "LAU_LABEL": "Varde"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88425",
-    "LAU_LABEL": "Favrskov"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88426",
-    "LAU_LABEL": "Norddjurs"
-  },
-
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88429",
-    "LAU_LABEL": "Syddjurs"
-  },
-  {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK88430",
-    "LAU_LABEL": "Vesthimmerland"
-  },
-  {
-    "CNTR_CODE": "DK",
     "CNTR_LAU_CODE": "DK8841",
     "LAU_LABEL": "N°rlem Sogn"
   },
@@ -152018,11 +151870,6 @@
     "LAU_LABEL": "Ïrre-Sinding Sogn"
   },
   {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK9171",
-    "LAU_LABEL": "Randers Sogn"
-  },
-  {
     "CNTR_CODE": "EE",
     "CNTR_LAU_CODE": "EE0105",
     "LAU_LABEL": "Abja"
@@ -153156,16 +153003,6 @@
     "CNTR_CODE": "EL",
     "CNTR_LAU_CODE": "EL",
     "LAU_LABEL": "Agion Oros"
-  },
-  {
-    "CNTR_CODE": "EL",
-    "CNTR_LAU_CODE": "EL5121",
-    "LAU_LABEL": "Laspias basin"
-  },
-  {
-    "CNTR_CODE": "EL",
-    "CNTR_LAU_CODE": "EL5122",
-    "LAU_LABEL": "Kosynthos basin"
   },
   {
     "CNTR_CODE": "EL",
@@ -200593,26 +200430,6 @@
     "LAU_LABEL": "Äänekoski"
   },
   {
-    "CNTR_CODE": "FI",
-    "CNTR_LAU_CODE": "FI993",
-    "LAU_LABEL": "Rauvolanlahti"
-  },
-  {
-    "CNTR_CODE": "FI",
-    "CNTR_LAU_CODE": "FI994",
-    "LAU_LABEL": "Oriketo"
-  },
-  {
-    "CNTR_CODE": "FI",
-    "CNTR_LAU_CODE": "FI995",
-    "LAU_LABEL": "Savijoki"
-  },
-  {
-    "CNTR_CODE": "FI",
-    "CNTR_LAU_CODE": "FI996",
-    "LAU_LABEL": "Myllyoja"
-  },
-  {
     "CNTR_CODE": "FR",
     "CNTR_LAU_CODE": "",
     "LAU_LABEL": "Saint-Barthélémy"
@@ -224921,51 +224738,6 @@
     "CNTR_CODE": "FR",
     "CNTR_LAU_CODE": "FR14366",
     "LAU_LABEL": "Lisieux"
-  },
-  {
-    "CNTR_CODE": "FR",
-    "CNTR_LAU_CODE": "FRD121",
-    "LAU_LABEL": "Saint-Lô"
-  },
-  {
-    "CNTR_CODE": "FR",
-    "CNTR_LAU_CODE": "FRD222",
-    "LAU_LABEL": "Saâne Valley"
-  },
-    {
-    "CNTR_CODE": "FR",
-    "CNTR_LAU_CODE": "FRD112",
-    "LAU_LABEL": "Estuaire de l'Orne"
-  },
-   {
-    "CNTR_CODE": "FR",
-    "CNTR_LAU_CODE": "FRD113",
-    "LAU_LABEL": "Cingal-Suisse Normandy"
-  },
-  {
-    "CNTR_CODE": "FR",
-    "CNTR_LAU_CODE": "FRD111",
-    "LAU_LABEL": "Cœur de Nacre Business Park"
-  },
-  {
-    "CNTR_CODE": "FR",
-    "CNTR_LAU_CODE": "FRD114",
-    "LAU_LABEL": "Ablon"
-  },
-  {
-    "CNTR_CODE": "FR",
-    "CNTR_LAU_CODE": "FRD122",
-    "LAU_LABEL": "Val-de-Saire"
-  },
-  {
-    "CNTR_CODE": "FR",
-    "CNTR_LAU_CODE": "FRD123",
-    "LAU_LABEL": "Dragey Dunes / Claire-Douve Marshes"
-  },
-  {
-    "CNTR_CODE": "FR",
-    "CNTR_LAU_CODE": "FRD211",
-    "LAU_LABEL": "Pâtures wetland (Le Vaudreuil)"
   },
   {
     "CNTR_CODE": "FR",

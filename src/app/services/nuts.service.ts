@@ -1,6 +1,8 @@
 import { Injectable } from '@angular/core';
 import nutsJSON from '../../assets/nuts-labels-sorted.json';
 import nutsJSONFeatures from '../../assets/NUTS_LB_2021_3035.json';
+// RESIST pilot sites: custom points (not Eurostat NUTS). Add new pilot locations here, not in NUTS_LB.
+import pilotPointsJSON from '../../assets/pilot_points.json';
 
 import nutsLevel0 from '../../assets/NUTS_RG_01M_2021_4326_LEVL_0.json';
 import nutsLevel1 from '../../assets/NUTS_RG_01M_2021_4326_LEVL_1.json';
@@ -43,6 +45,9 @@ export class NutsService {
   nuts3GeometryHash = {};
 
   lauNamesHash = {};
+
+  pilotPoints: any = pilotPointsJSON;
+  pilotPointsHash = {};
 
   constructor() {
 
@@ -100,6 +105,13 @@ export class NutsService {
       this.lauNamesHash[f.CNTR_LAU_CODE] = f.LAU_LABEL;
     });
 
+    // Pilot sites: point for the map, and the name shown in the location text.
+    this.pilotPoints.features.forEach(f => {
+      const id = f.properties.NUTS_ID;
+      this.pilotPointsHash[id] = f;
+      this.lauNamesHash[id] = f.properties.NAME_LATN || f.properties.NUTS_NAME;
+    });
+
   }
 
   addGeometriesToHash() {
@@ -122,6 +134,9 @@ export class NutsService {
 
 
   getFeatureByNUTSID(nutsID): any { // Feature is a point
+    if (this.pilotPointsHash[nutsID]) {
+      return this.pilotPointsHash[nutsID];
+    }
     let nuts = null;
     this.nutsFeatures.features.forEach(n => {
       if (n.properties.NUTS_ID === nutsID) {

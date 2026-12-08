@@ -1793,7 +1793,7 @@
     "tools": [
       {
         "name": "Turku's Blue Green Factor (BGF)",
-        "description": "The Blue Green Factor is a factor-based policy instrument to ensure and maintain desired levels of green and blue in new development projects. The blue-green coefficient is a checking tool for designers who make yard plans in an urban area.",
+        "description": "The Blue Green Factor is a factor-based policy instrument to ensure and maintain desired levels of green and blue in new development projects. The blue-green coefficient is a checking tool for designers who make yard plans in an urban area. External resource developed by the City of Turku (Southwest Finland); used as the basis for the Normandy BGF.",
         "contact": "Via contact form",
         "link": "https://www.turku.fi/rakentaminen/rakentamisen-ohjeet-ja-lomakkeet/siniviherkerroin"
       },
@@ -1866,14 +1866,14 @@
         "link": "https://ofb.gouv.fr/life-artisan/documentation-life-artisan/nouvel-outil-interactif-pour-adapter-nos"
       },
       {
-        "name": "Climate Expert Tool - GIZ",
-        "description": "Excel-based tool to assess climate change related risks and opportunities.",
+        "name": "Climate Expert Tool (GIZ / adelphi)",
+        "description": "Excel-based tool to assess climate change related risks and opportunities. External resource used for the Normandy CBA.",
         "contact": "Via contact form",
         "link": "https://www.climate-expert.org/en/home/"
       },
       {
         "name": "Toolkit to conduct CBA analysis of Nature-based solutions",
-        "description": "Solution developed in Normandy as part of the RESIST project designed to assist local authorities in Normandy in carrying out a cost-benefit analysis when planning the implementation of nature-based solutions, as well as to help identify the benefits of such projects. Still under development; to be published in 2027.",
+        "description": "Toolkit developed by the French Office for Biodiversity (OFB) as part of the RESIST project to assist local authorities in Normandy in carrying out a cost-benefit analysis when planning the implementation of nature-based solutions, and to help identify the benefits of such projects. Still under development; to be published in 2027.",
         "contact": "Via contact form",
         "link": ""
       }
