@@ -285,7 +285,7 @@
                         </div>
                     </div>
                     <div *ngIf="cs.allFilteredCases" [ngClass]="listMapVisible === 1 ? 'col-md-6' : 'col-md-12'"
-                        class="text-center resist-list" [ngStyle]="{'display':listMapVisible !== 2 ? 'block' : 'none'}">
+                        id="resistList" class="text-center resist-list" [ngStyle]="{'display':listMapVisible !== 2 ? 'block' : 'none'}">
                         <button *ngIf="listMapVisible === 1" type="button"
                             class="btn btn-default btn-sm btn-outline-default btn-icon mb-2"
                             (click)="setListMapVisible(0)" placement="top" ngbTooltip="Show list full screen">
@@ -346,9 +346,16 @@
                                 </div>
                             </a>
                         </div>
-                        <div *ngIf="cs.filteredCases && cs.filteredCases.length > 3" class="col-md-12"
+                        <!-- No solutions left after filtering -->
+                        <div *ngIf="cs.filteredCases && cs.filteredCases.length === 0" class="empty-state">
+                            <i class="fa fa-search"></i>
+                            <p class="empty-title">No solutions match these filters</p>
+                            <p class="empty-text">Try removing a filter or a search word, or start again.</p>
+                            <button type="button" class="empty-btn" (click)="clearAllFromList()"><i class="fa fa-times"></i> Clear all filters</button>
+                        </div>
+                        <div *ngIf="cs.filteredCases && cs.filteredCases.length > pageLength"
                             class="text-center mt-2">
-                            <ngb-pagination [collectionSize]="cs.filteredCases.length" [(page)]="cs.pagination"
+                            <ngb-pagination [collectionSize]="cs.filteredCases.length" [(page)]="cs.pagination" (pageChange)="scrollListToTop()"
                                 [maxSize]="3" [pageSize]="pageLength" [rotate]="true">
                             </ngb-pagination>
                         </div>
@@ -358,7 +365,7 @@
 
         </div>
         <div class="row" style="margin: auto;">
-            v1.4
+            v2.0
         </div>
     </div>
 </div>

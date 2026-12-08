@@ -48,7 +48,7 @@ export class MainComponent implements OnInit, AfterViewInit {
   // Selected case indices and pagination
   selectedCaseMap = -1;
   selectedIndex = -1;
-  pageLength = 3;
+  pageLength = 3;   // solutions per list page
   // The pinned solution lives in CasesService (so Clear all filters can remove it); these keep the template unchanged.
   get pinnedCase(): any { return this.cs.pinnedCase; }
   set pinnedCase(value: any) { this.cs.pinnedCase = value; }
@@ -334,6 +334,20 @@ export class MainComponent implements OnInit, AfterViewInit {
       attribution: '© <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a> contributors'
     }).addTo(this.map);
 
+    // Country borders, drawn as thin lines above the background map and below the pins.
+    // assets/country_borders.json is a simplified copy of NUTS_RG_01M_2021_4326_LEVL_0.json (Eurostat),
+    // made so panning stays smooth. Display only: clicks pass through to the map.
+    fetch('assets/country_borders.json')
+      .then(res => res.json())
+      .then(borders => {
+        L.geoJSON(borders, {
+          interactive: false,
+          style: () => ({ color: '#4a5560', weight: 0.7, opacity: 0.7, fill: false }),
+          attribution: '© EuroGeographics for the administrative boundaries'
+        } as any).addTo(this.map);
+      })
+      .catch(() => { /* borders are optional: the map works without them */ });
+
     // Once the user drags, scrolls or clicks in the map, stop re-fitting the first view.
     const container = this.map.getContainer();
     ['mousedown', 'wheel', 'touchstart'].forEach(ev =>
@@ -464,6 +478,23 @@ window.addEventListener('resize', () => {
       return controlDiv;
     };
     zoomToCaseControl.addTo(this.map);
+  }
+
+  /** After changing list page, bring the top of the list into view (only if it has scrolled out of sight). */
+  scrollListToTop(): void {
+    setTimeout(() => {
+      const el = document.getElementById('resistList');
+      const top = el ? el.getBoundingClientRect().top : 0;
+      if (el && top < 0) {
+        // Instant jump: a smooth scroll gets cut off while the new cards are being drawn
+        window.scrollTo({ top: window.scrollY + top - 8, behavior: 'auto' });
+      }
+    }, 50);
+  }
+
+  /** "Clear all filters" button shown in the list when nothing matches. */
+  clearAllFromList(): void {
+    this.filtersComponent.resetAllFilters();
   }
 
   // --- Map marker settings: change colours / zoom levels here --- //
