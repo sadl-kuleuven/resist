@@ -172,14 +172,20 @@
                         </div>
                         <ul *ngIf="pinShow === 'data'" class="pin-list">
                             <li *ngFor="let d of pin.data">
-                                <a *ngIf="d.link; else dataName" [href]="d.link" target="_blank" rel="noopener">{{ d.type || 'Data source' }} <i class="fa fa-external-link"></i></a>
+                                <ng-container *ngIf="linksOf(d.link).length; else dataName">
+                                    <a [href]="linksOf(d.link)[0]" target="_blank" rel="noopener">{{ d.type || 'Data source' }} <i class="fa fa-external-link"></i></a>
+                                    <a *ngFor="let url of linksOf(d.link).slice(1)" [href]="url" target="_blank" rel="noopener" class="pin-extra-link">{{ linkLabel(url, linksOf(d.link)) }} <i class="fa fa-external-link"></i></a>
+                                </ng-container>
                                 <ng-template #dataName>{{ d.type || 'Data source' }}</ng-template>
                                 <span *ngIf="d.provider" class="pin-list-sub">{{ d.provider }}</span>
                             </li>
                         </ul>
                         <ul *ngIf="pinShow === 'tools'" class="pin-list">
                             <li *ngFor="let t of pin.tools">
-                                <a *ngIf="t.link; else toolName" [href]="t.link" target="_blank" rel="noopener">{{ t.name || 'Tool' }} <i class="fa fa-external-link"></i></a>
+                                <ng-container *ngIf="linksOf(t.link).length; else toolName">
+                                    <a [href]="linksOf(t.link)[0]" target="_blank" rel="noopener">{{ t.name || 'Tool' }} <i class="fa fa-external-link"></i></a>
+                                    <a *ngFor="let url of linksOf(t.link).slice(1)" [href]="url" target="_blank" rel="noopener" class="pin-extra-link">{{ linkLabel(url, linksOf(t.link)) }} <i class="fa fa-external-link"></i></a>
+                                </ng-container>
                                 <ng-template #toolName>{{ t.name || 'Tool' }}</ng-template>
                             </li>
                         </ul>
@@ -462,7 +468,10 @@
             <div *ngFor="let d of sel.data" class="sd-item">
                 <div class="sd-item-head">
                     <span class="sd-item-title">{{ d.type }}</span>
-                    <a *ngIf="d.link" [href]="d.link" target="_blank" rel="noopener" class="sd-open">Open data <i class="fa fa-external-link"></i></a>
+                    <span class="sd-links">
+                        <a *ngFor="let url of linksOf(d.link)" [href]="url" target="_blank" rel="noopener" class="sd-open"
+                            [ngbTooltip]="url" placement="top">{{ linksOf(d.link).length > 1 ? linkLabel(url, linksOf(d.link)) : 'Open data' }} <i class="fa fa-external-link"></i></a>
+                    </span>
                 </div>
                 <div class="sd-item-meta">
                     <span *ngIf="d.format"><i class="fa fa-file-o"></i> {{ d.format }}</span>
@@ -480,7 +489,10 @@
             <div *ngFor="let t of sel.tools; let ti = index" class="sd-item">
                 <div class="sd-item-head">
                     <span class="sd-item-title">{{ t.name }}</span>
-                    <a *ngIf="t.link" [href]="t.link" target="_blank" rel="noopener" class="sd-open">Open tool <i class="fa fa-external-link"></i></a>
+                    <span class="sd-links">
+                        <a *ngFor="let url of linksOf(t.link)" [href]="url" target="_blank" rel="noopener" class="sd-open"
+                            [ngbTooltip]="url" placement="top">{{ linksOf(t.link).length > 1 ? linkLabel(url, linksOf(t.link)) : 'Open tool' }} <i class="fa fa-external-link"></i></a>
+                    </span>
                 </div>
                 <p *ngIf="t.description" class="sd-item-desc">
                     {{ expandedTools[ti] ? t.description : shortText(t.description, 160) }}

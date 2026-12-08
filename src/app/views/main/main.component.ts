@@ -856,6 +856,30 @@ window.addEventListener('resize', () => {
     return String(name || '').split(',').map(p => p.trim()).filter(Boolean).join(', ');
   }
 
+  /** Web addresses of a tool or data source. The data stores either one text or a list (sometimes several). */
+  linksOf(link: any): string[] {
+    const list = Array.isArray(link) ? link : [link];
+    return list
+      .reduce((all: string[], l: any) => all.concat(String(l || '').split(/[\s,;]+/)), [])
+      .map((l: string) => l.trim())
+      .filter((l: string) => /^https?:\/\//i.test(l));
+  }
+
+  /** Label for one of several links: the site name, plus the page name when two links share a site (e.g. "hec.usace.army.mil/hec-ras"). */
+  linkLabel(url: string, all: string[]): string {
+    const host = this.linkHost(url);
+    if (all.filter(u => this.linkHost(u) === host).length < 2) { return host; }
+    try {
+      const page = new URL(url).pathname.split('/').filter(Boolean).pop();
+      return page ? host + '/' + page : host;
+    } catch (e) { return host; }
+  }
+
+  /** Short label for a link, e.g. "qgis.org". */
+  linkHost(url: string): string {
+    try { return new URL(url).hostname.replace(/^www\./, ''); } catch (e) { return 'Link'; }
+  }
+
   goalText(goal: any): string {
     return this.tas.solutionGoalExpanded?.[String(goal)] || '';
   }
@@ -976,9 +1000,9 @@ window.addEventListener('resize', () => {
         list(c.tools_platforms),
         (c.data || []).map(d =>
           [d.type && `Type: ${d.type}`, d.format && `Format: ${d.format}`, d.provider && `Provider: ${d.provider}`,
-           d.contact && `Contact: ${d.contact}`, d.link && `Link: ${d.link}`].filter(Boolean).join(', ')).join(' | '),
+           d.contact && `Contact: ${d.contact}`, this.linksOf(d.link).length && `Link: ${this.linksOf(d.link).join(' ')}`].filter(Boolean).join(', ')).join(' | '),
         (c.tools || []).map(t =>
-          [t.name, t.link && `Link: ${t.link}`, t.contact && `Contact: ${t.contact}`].filter(Boolean).join(', ')).join(' | ')
+          [t.name, this.linksOf(t.link).length && `Link: ${this.linksOf(t.link).join(' ')}`, t.contact && `Contact: ${t.contact}`].filter(Boolean).join(', ')).join(' | ')
       ].map(q).join(',');
     });
 

@@ -181,7 +181,7 @@ export class OptionsService {
     '1.1': 'Flood prevention',
     '1.2': 'Groundwater protection',
     '1.3': 'Hydrological balance',
-    '1.4': 'Water quality enhancemen',
+    '1.4': 'Water quality enhancement',
     '2': ' Community Engagement and Advocacy',
     '2.1': 'Advocacy and awareness',
     '2.2': 'Community engagement',
