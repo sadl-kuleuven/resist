@@ -224944,6 +224944,31 @@
   },
   {
     "CNTR_CODE": "FR",
+    "CNTR_LAU_CODE": "FRD111",
+    "LAU_LABEL": "Cœur de Nacre Business Park"
+  },
+  {
+    "CNTR_CODE": "FR",
+    "CNTR_LAU_CODE": "FRD114",
+    "LAU_LABEL": "Ablon"
+  },
+  {
+    "CNTR_CODE": "FR",
+    "CNTR_LAU_CODE": "FRD122",
+    "LAU_LABEL": "Val-de-Saire"
+  },
+  {
+    "CNTR_CODE": "FR",
+    "CNTR_LAU_CODE": "FRD123",
+    "LAU_LABEL": "Dragey Dunes / Claire-Douve Marshes"
+  },
+  {
+    "CNTR_CODE": "FR",
+    "CNTR_LAU_CODE": "FRD211",
+    "LAU_LABEL": "Pâtures wetland (Le Vaudreuil)"
+  },
+  {
+    "CNTR_CODE": "FR",
     "CNTR_LAU_CODE": "FR14367",
     "LAU_LABEL": "Lison"
   },

@@ -81,20 +81,7 @@
             "link": "https://www.ilmatieteenlaitos.fi/"
           }
         ],
-      "tools_platforms": [
-         ["Web map application",
-          "Web portal"
-          
-         ],
-         ["Software"
-          
-         ],
-         [
-          
-         ],
-         [
-         ]
-        ],
+      "tools_platforms": [["Web map application", "Web portal"], ["Software"], [], ["Sensor network"]],
       "tools": [
           {
             "name": "Vesi.fi",
@@ -125,6 +112,12 @@
             "description": "SWAT and watershed modeling for NbS performance evaluation and stakeholder engagement enables the identification of climate risks through climate scenario testing and supports the selection of tailored climate change adaptation methods for specific cases. The model is constructed and validated with spatial and climatic datasets.",
             "contact":"Via contact form",
             "link": "https://swat.tamu.edu/"
+          },
+          {
+            "name": "Real-time environmental monitoring platform (Turku AMK)",
+            "description": "Grafana dashboards created by Turku University of Applied Sciences that make the monitoring data gathered at the RESIST pilot sites (water volumes and quality, weather) available in real time.",
+            "contact": "",
+            "link": ""
           }
             
         ]
@@ -205,17 +198,7 @@
             "link": "https://www.ilmatieteenlaitos.fi/"
           }
         ],
-        "tools_platforms": [
-          [
-            "Web map application",
-            "Web portal"
-          ],
-          [],
-          [],
-          [
-            "Data portal"
-          ]
-          ],
+        "tools_platforms": [["Web map application", "Web portal"], [], [], ["Data portal", "Sensor network"]],
       "tools": [
           {
             "name": "Climateguide.fi",
@@ -246,6 +229,12 @@
             "description": "Scalgo Live is a commercial surface flow analysis software that empowers users to analyze surface flow accumulation and flooding.",
             "contact":"info@scalgo.com",
             "link": "https://scalgo.com/"
+          },
+          {
+            "name": "Real-time environmental monitoring platform (Turku AMK)",
+            "description": "Grafana dashboards created by Turku University of Applied Sciences that make the monitoring data gathered at the RESIST pilot sites (water volumes and quality, weather) available in real time.",
+            "contact": "",
+            "link": ""
           }
         ]  
   },
@@ -335,17 +324,7 @@
           "link": "https://www.maanmittauslaitos.fi/en/maps-and-spatial-data/expert-users/product-descriptions/elevation-model-10-m"
         }
       ],
-      "tools_platforms": [
-        [
-          "Web map application",
-          "Web portal"
-        ],
-        ["Software"],
-        [],
-        [
-          "Data portal"
-        ]
-        ],
+      "tools_platforms": [["Web map application", "Web portal"], ["Software"], [], ["Data portal", "Sensor network"]],
     "tools": [
         {
           "name": "Climateguide.fi",
@@ -382,6 +361,12 @@
           "description": "Software for hydraulic modeling, flood modeling, sediment transport computations, and water quality modeling.",
           "contact":"Webmaster-HEC@usace.army.mil",
           "link": "https://www.hec.usace.army.mil/software/hec-ras/"
+        },
+        {
+          "name": "Real-time environmental monitoring platform (Turku AMK)",
+          "description": "Grafana dashboards created by Turku University of Applied Sciences that make the monitoring data gathered at the RESIST pilot sites (water volumes and quality, weather) available in real time.",
+          "contact": "",
+          "link": ""
         }
       ] 
   },
@@ -876,7 +861,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "In Development",
+    "solution_status" : "Implemented",
    "data_categories": ["Hydrography", "Geology", "Land use", "Land cover", "Meteorological geographical features", "Population distribution - demography"],
     "data": [
         {
@@ -950,7 +935,7 @@
         "$oid": "9"
     },
     "solution_name": "Watershed Modelling",
-    "pilot_name":"Rauvolanlahti",
+    "pilot_name":"Savijoki, Rauvolanlahti",
     "region_name": "Southwest Finland",
     "region_hazard_level": ["Floods", "Droughts", "Heatwaves", "Soil Erosion"],
     "description": "SWAT+ watershed modelling supports climate risk identification through scenario testing and helps in selecting appropriate climate change adaptation methods. The model is constructed and validated using spatial and climatic datasets. It provides insight into potential benefits before implementation, increasing acceptance among decision-makers and landowners.",
@@ -1025,16 +1010,7 @@
           "link": "https://www.maanmittauslaitos.fi/en/maps-and-spatial-data/expert-users/product-descriptions/elevation-model-10-m"
         }
       ],
-    "tools_platforms": [
-        ["Web portal",
-          "Web map application"
-        ],
-        ["Software"],
-        [],
-        [
-          "Data portal"
-        ]
-        ],
+    "tools_platforms": [["Web portal", "Web map application"], ["Software"], [], ["Data portal", "Sensor network"]],
     "tools": [
         {
           "name": "Climateguide.fi",
@@ -1071,6 +1047,12 @@
           "description": "Software for hydraulic modeling, flood modeling, sediment transport computations, and water quality modeling.",
           "contact":"Webmaster-HEC@usace.army.mil",
           "link": "https://www.hec.usace.army.mil/software/hec-ras/"
+        },
+        {
+          "name": "Real-time environmental monitoring platform (Turku AMK)",
+          "description": "Grafana dashboards created by Turku University of Applied Sciences that make the monitoring data gathered at the RESIST pilot sites (water volumes and quality, weather) available in real time.",
+          "contact": "",
+          "link": ""
         }
        
       ] 
@@ -1206,453 +1188,16 @@
 
   {
     "_id": {
-        "$oid": "11"
+      "$oid": "11"
     },
-    "solution_name":"Renaturation and Desealing Targeting Methodology",
-    "pilot_name":"Barentin",
+    "solution_name": "Methodological Tool for Desealing and Renaturation",
+    "pilot_name": "City of Barentin",
     "region_name": "Normandy",
-    "region_hazard_level": ["Floods", "Soil Erosion"],
-    "description": "A methodological approach was implemented in Barentin to support the identification of areas with potential for renaturation and desealing. Cerema’s methodology, supported by hydrological modelling, was used to identify and target suitable areas for Nature-based Solutions (NbS). The results support local authorities in identifying and evaluating suitable adaptation measures.",
-    "geographic_extent": [
-        [
-            "FR",
-            "FRD",
-            "FRD2",
-            "FRD22",
-            "FR76057"
-        ]
+    "region_hazard_level": [
+      "Floods",
+      "Soil Erosion"
     ],
-    
-    "solution_type": ["Physical and Technological"] ,
-    "solution_goals": [
-      1.1,
-      1.3,
-      2.1,
-      2.2,
-      2.6,
-      3.1,
-      3.3
-    ],
-    "ecosystem_service": [
-      [ "Flood Protection"
-      ],
-      [],
-      ["Education and Information",
-       "Reduction in Damage Costs"]
-
-    ],
-    "project_affiliation" : "RESIST",
-    "solution_status" : "Implemented",
-    "data_categories": ["Hydrography", "Transport networks", "Meteorological geographical features", "Buildings", "Elevation"],
-    "data": [
-        {
-          "type": "Inland waters",
-          "format": "Numeric",
-          "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
-          "contact":"Via contact form",
-          "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "Numeric (CSV)",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://meteo.data.gouv.fr/"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "API",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://portail-api.meteofrance.fr/web/en/"
-        },
-        {
-          "type": "Public data (buildings, roads)",
-          "format": "Vector (SHP)",
-          "provider": "IGN (National Institute of Geographic and Forest Information)",
-          "contact":"Via contact form",
-          "link": "https://geoservices.ign.fr/bdtopo/"
-        },
-        {
-          "type": "Digital Elevation Model",
-          "format": "Digital (Raster)",
-          "provider": "IGN (National Institute of Geographic and Forest Information)",
-          "contact":"Via contact form",
-          "link": "https://geoservices.ign.fr/rgealti"
-        }
-      ],
-      "tools_platforms": [["Web portal"], ["Hydrological design tool"], ["Support program", "Master plan/ Action plan"], []],
-    "tools": [
-      {
-        "name": "SDAGE for Normandy (2022-2027)",
-        "description": "Planning tool for water resource and aquatic ecosystem management, providing fundamental guidelines, objectives, and provisions for sustainable water management in the Seine basin and coastal rivers of Normandy. It ensures compatibility with regional planning documents and administrative decisions in the water sector.",
-        "contact":"Via contact form",
-        "link": "https://www.eau-seine-normandie.fr/domaines-d-action/sdage"
-      },
-      {
-        "name": "Norman Coastline, Tomorrow’s Water in Normandy, Territorial Strategy and Climate",
-        "description": "Concrete support program launched after the adoption of the action plan by the Regional Council in July 2023.",
-        "contact":"Via contact form",
-        "link": ""
-      },
-      {
-        "name": "SfN (Nature-based Solution) guide",
-        "description": "This guide provides a concise overview of regulatory, planning, financial, and implementation tools available for communities to undertake Nature-based Solution projects in water management. It identifies water stakeholders for community engagement and highlights existing resources.",
-        "contact":"Via contact form",
-        "link": "https://www.partenariat-francais-eau.fr/wp-content/uploads/2021/03/PFE_SFNsimple.pdf"
-      },
-      {
-        "name": "Climadiag Commune",
-        "description": "Climadiag Commune offers a platform providing climate indicators tailored for municipalities, aiding in adaptation to climate changes. Indicators cover weather, natural risks, health, agriculture, and tourism, based on reference climate projections. Users can download a summary in PDF format or select additional indicators for detailed insights.",
-        "contact":"service_clients.crc@meteo.fr",
-        "link": "https://meteofrance.com/climadiag-commune"
-      },
-      {
-        "name": "Oasis",
-        "description": "Oasis is a hydrological design tool for sizing and designing structures to manage rainfall infiltration, supporting efficient urban hydrology and environmental management.",
-        "contact":"Via contact form",
-        "link": "https://oasis.cerema.fr/"
-      }
-       
-
-      ]
-  },
-  {
-    "_id": {
-        "$oid": "12"
-    },
-    "solution_name":"Hydrological Modelling and NbS Scenario Assessment",
-    "pilot_name":"Barentin",
-    "region_name": "Normandy",
-    "region_hazard_level": ["Floods", "Soil Erosion"],
-    "description": "Hydrological modelling is being developed in Barentin to simulate different rainfall events and assess the effects of potential NbS implementation scenarios on runoff and flooding. The results will support the evaluation of NbS for reducing flood risk and are expected to be completed by 2027.",
-    "geographic_extent": [
-        [
-            "FR",
-            "FRD",
-            "FRD2",
-            "FRD22",
-            "FR76057"
-        ]
-    ],
-    
-    "solution_type": ["Physical and Technological"] ,
-    "solution_goals": [
-      1.1,
-      1.3,
-      3.1,
-      3.3
-    ],
-    "ecosystem_service": [
-      [ "Flood Protection"],
-      [],
-      ["Reduction in Damage Costs"]
-
-    ],
-    "project_affiliation" : "RESIST",
-    "solution_status" : "In Development",
-    "data_categories": ["Hydrography", "Transport networks", "Meteorological geographical features", "Buildings", "Elevation"],
-    "data": [
-        {
-          "type": "Inland waters",
-          "format": "Numeric",
-          "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
-          "contact":"Via contact form",
-          "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "Numeric (CSV)",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://meteo.data.gouv.fr/"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "API",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://portail-api.meteofrance.fr/web/en/"
-        },
-        {
-          "type": "Public data (buildings, roads)",
-          "format": "Vector (SHP)",
-          "provider": "IGN (National Institute of Geographic and Forest Information)",
-          "contact":"Via contact form",
-          "link": "https://geoservices.ign.fr/bdtopo/"
-        },
-        {
-          "type": "Digital Elevation Model",
-          "format": "Digital (Raster)",
-          "provider": "IGN (National Institute of Geographic and Forest Information)",
-          "contact":"Via contact form",
-          "link": "https://geoservices.ign.fr/rgealti"
-        }
-      ],
-      "tools_platforms": [["Web portal"], ["Hydrological design tool"], ["Support program", "Master plan/ Action plan"], []],
-    "tools": [
-      {
-        "name": "SDAGE for Normandy (2022-2027)",
-        "description": "Planning tool for water resource and aquatic ecosystem management, providing fundamental guidelines, objectives, and provisions for sustainable water management in the Seine basin and coastal rivers of Normandy. It ensures compatibility with regional planning documents and administrative decisions in the water sector.",
-        "contact":"Via contact form",
-        "link": "https://www.eau-seine-normandie.fr/domaines-d-action/sdage"
-      },
-      {
-        "name": "Norman Coastline, Tomorrow’s Water in Normandy, Territorial Strategy and Climate",
-        "description": "Concrete support program launched after the adoption of the action plan by the Regional Council in July 2023.",
-        "contact":"Via contact form",
-        "link": ""
-      },
-      {
-        "name": "SfN (Nature-based Solution) guide",
-        "description": "This guide provides a concise overview of regulatory, planning, financial, and implementation tools available for communities to undertake Nature-based Solution projects in water management. It identifies water stakeholders for community engagement and highlights existing resources.",
-        "contact":"Via contact form",
-        "link": "https://www.partenariat-francais-eau.fr/wp-content/uploads/2021/03/PFE_SFNsimple.pdf"
-      },
-      {
-        "name": "Climadiag Commune",
-        "description": "Climadiag Commune offers a platform providing climate indicators tailored for municipalities, aiding in adaptation to climate changes. Indicators cover weather, natural risks, health, agriculture, and tourism, based on reference climate projections. Users can download a summary in PDF format or select additional indicators for detailed insights.",
-        "contact":"service_clients.crc@meteo.fr",
-        "link": "https://meteofrance.com/climadiag-commune"
-      },
-      {
-        "name": "Oasis",
-        "description": "Oasis is a hydrological design tool for sizing and designing structures to manage rainfall infiltration, supporting efficient urban hydrology and environmental management.",
-        "contact":"Via contact form",
-        "link": "https://oasis.cerema.fr/"
-      }
-       
-
-      ]
-  },
-  {
-    "_id": {
-        "$oid": "13"
-    },
-    "solution_name":"Renaturation of Stream Riverbank and House Relocation",
-    "pilot_name":"Lisieux (Petit Lieu river bank)",
-    "region_name": "Normandy",
-    "region_hazard_level": ["Floods", "Soil Erosion"],
-    "description": "The solution focuses on the reopening and renaturation of the “Petit Lieu” stream in Lisieux to reduce flood risk. Modelling is used to demonstrate the potential effects of the proposed intervention. Different scenarios can also be explored, including changes in upstream land-use practices, to illustrate how such measures could influence downstream flood risk and support communication and awareness among local stakeholders.",
-    "geographic_extent": [
-        [
-            "FR",
-            "FRD",
-            "FRD1",
-            "FRD11",
-            "FR14366"
-        ]
-    ],
-    
-    "solution_type": ["Nature Based Solutions and Ecosystem-based Approaches", "Governance and Institutional"] ,
-    "solution_goals": [
-      1.1,
-      2.3,
-      3.1,
-      4.6
-    ],
-    "ecosystem_service": [
-      [ "Flood Protection",
-        "Maintenance of Nursery Population and Habitat",
-        "Water Retention"
-      ],
-      [],
-      []
-
-    ],
-    "project_affiliation" : "RESIST",
-    "solution_status" : "In Development",
-    "data_categories": ["Hydrography", "Transport networks", "Meteorological geographical features", "Buildings", "Elevation"],
-    "data": [
-        {
-          "type": "Inland waters",
-          "format": "Numeric",
-          "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
-          "contact":"Via contact form",
-          "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "Numeric (CSV)",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://meteo.data.gouv.fr/"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "API",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://portail-api.meteofrance.fr/web/en/"
-        },
-        {
-          "type": "Public data (buildings, roads)",
-          "format": "Vector (SHP)",
-          "provider": "IGN (National Institute of Geographic and Forest Information)",
-          "contact":"Via contact form",
-          "link": "https://geoservices.ign.fr/bdtopo/"
-        },
-        {
-          "type": "Digital Elevation Model",
-          "format": "Digital (Raster)",
-          "provider": "IGN (National Institute of Geographic and Forest Information)",
-          "contact":"Via contact form",
-          "link": "https://geoservices.ign.fr/rgealti"
-        }
-      ],
-      "tools_platforms": [["Web portal"], ["Software"], ["Support program", "Master plan/ Action plan"], []],
-    "tools": [
-      {
-        "name": "SDAGE for Normandy (2022-2027)",
-        "description": "Planning tool for water resource and aquatic ecosystem management, providing fundamental guidelines, objectives, and provisions for sustainable water management in the Seine basin and coastal rivers of Normandy. It ensures compatibility with regional planning documents and administrative decisions in the water sector.",
-        "contact":"Via contact form",
-        "link": "https://www.eau-seine-normandie.fr/domaines-d-action/sdage"
-      },
-      {
-        "name": "Norman Coastline, Tomorrow’s Water in Normandy, Territorial Strategy and Climate",
-        "description": "Concrete support program launched after the adoption of the action plan by the Regional Council in July 2023.",
-        "contact":"Via contact form",
-        "link": ""
-      },
-      {
-        "name": "SfN (Nature-based Solution) guide",
-        "description": "This guide provides a concise overview of regulatory, planning, financial, and implementation tools available for communities to undertake Nature-based Solution projects in water management. It identifies water stakeholders for community engagement and highlights existing resources.",
-        "contact":"Via contact form",
-        "link": "https://www.partenariat-francais-eau.fr/wp-content/uploads/2021/03/PFE_SFNsimple.pdf"
-      },
-      {
-        "name": "Climadiag Commune",
-        "description": "Climadiag Commune offers a platform providing climate indicators tailored for municipalities, aiding in adaptation to climate changes. Indicators cover weather, natural risks, health, agriculture, and tourism, based on reference climate projections. Users can download a summary in PDF format or select additional indicators for detailed insights.",
-        "contact":"service_clients.crc@meteo.fr",
-        "link": "https://meteofrance.com/climadiag-commune"
-      },
-      {
-        "name": "HEC-RAS",
-        "description": "HEC-RAS is used for hydraulic modeling to analyze the potential impact of climate change on the Petit Lieux stream and its surrounding areas. This model simulates various scenarios of heavy rainfall, examining how climate-induced changes might affect flood patterns and flow dynamics.",
-        "contact": "Via contact form",
-        "link": "https://www.hec.usace.army.mil/software/hec-ras/"
-      }
-       
-
-    ]
-  },
-  {
-    "_id": {
-        "$oid": "14"
-    },
-    "solution_name":"Planting Hedgerows with Local Species",
-    "pilot_name":"Saint-Lô Agglo (Intermunicipality)",
-    "region_name": "Normandy",
-    "region_hazard_level": ["Floods", "Soil Erosion"],
-    "description": "Planting and managing hedgerows provides a cost-effective Nature-based Solution for reducing runoff, soil erosion, and flooding in rural Normandy. Hedgerows enhance water infiltration, improve soil quality, store carbon, protect crops and livestock, and strengthen biodiversity. In Saint-Lô Agglo, hedgerow preservation is integrated into urban planning documents, supported by recovery, valorisation, and community planting actions to reinforce the bocage landscape.",
-    "geographic_extent": [
-        [
-            "FR",
-            "FRD",
-            "FRD1",
-            "FRD12",
-            "FRD121"
-        ]
-    ],
-    
-    "solution_type": ["Nature Based Solutions and Ecosystem-based Approaches"] ,
-    "solution_goals": [
-      1.1,
-      2.1,
-      3.3,
-      4.2,
-      5.2
-    ],
-    "ecosystem_service": [
-      [ "Flood Protection",
-        "Maintenance of Nursery Population and Habitat",
-        "Water Retention",
-        "Water Purification",
-        "Microclimate Regulation",
-        "Global Climate Regulation (terrestrial)"
-      ],
-      [],
-      []
-
-    ],
-    "project_affiliation" : "RESIST",
-    "solution_status" : "In Development",
-    "data_categories": ["Hydrography", "Meteorological geographical features", "Elevation"],
-    "data": [
-        {
-          "type": "Inland waters",
-          "format": "Numeric",
-          "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
-          "contact":"Via contact form",
-          "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "Numeric (CSV)",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://meteo.data.gouv.fr/"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "API",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://portail-api.meteofrance.fr/web/en/"
-        },
-        {
-          "type": "Digital Elevation Model",
-          "format": "Digital (Raster)",
-          "provider": "IGN (National Institute of Geographic and Forest Information)",
-          "contact":"Via contact form",
-          "link": "https://geoservices.ign.fr/rgealti"
-        }
-      ],
-      "tools_platforms": [["Web portal"], [], ["Support program", "Master plan/ Action plan"], []],
-    "tools": [
-      {
-        "name": "SDAGE for Normandy (2022-2027)",
-        "description": "Planning tool for water resource and aquatic ecosystem management, providing fundamental guidelines, objectives, and provisions for sustainable water management in the Seine basin and coastal rivers of Normandy. It ensures compatibility with regional planning documents and administrative decisions in the water sector.",
-        "contact":"Via contact form",
-        "link": "https://www.eau-seine-normandie.fr/domaines-d-action/sdage"
-      },
-      {
-        "name": "Norman Coastline, Tomorrow’s Water in Normandy, Territorial Strategy and Climate",
-        "description": "Concrete support program launched after the adoption of the action plan by the Regional Council in July 2023.",
-        "contact":"Via contact form",
-        "link": ""
-      },
-      {
-        "name": "SfN (Nature-based Solution) guide",
-        "description": "This guide provides a concise overview of regulatory, planning, financial, and implementation tools available for communities to undertake Nature-based Solution projects in water management. It identifies water stakeholders for community engagement and highlights existing resources.",
-        "contact":"Via contact form",
-        "link": "https://www.partenariat-francais-eau.fr/wp-content/uploads/2021/03/PFE_SFNsimple.pdf"
-      },
-      {
-        "name": "Climadiag Commune",
-        "description": "Climadiag Commune offers a platform providing climate indicators tailored for municipalities, aiding in adaptation to climate changes. Indicators cover weather, natural risks, health, agriculture, and tourism, based on reference climate projections. Users can download a summary in PDF format or select additional indicators for detailed insights.",
-        "contact":"service_clients.crc@meteo.fr",
-        "link": "https://meteofrance.com/climadiag-commune"
-      },
-      {
-        "name": "OFB Technical Portal",
-        "description": "It provides access to scientific and technical (S&T) resources for professionals involved in biodiversity.",
-        "contact":"Via contact form",
-        "link": "https://professionnels.ofb.fr/en"
-      }
-       
-
-    ]
-  },
-  {
-    "_id": {
-        "$oid": "15"
-    },
-    "solution_name":"Blue-Green Factor (BGF)",
-    "pilot_name":"Barentin",
-    "region_name": "Normandy",
-    "region_hazard_level": ["Floods", "Soil Erosion"],
-    "description": "The Blue-Green Factor (BGF) is a policy tool that guides territorial planning by ensuring sufficient green-blue infrastructure in new developments. In Normandy, the transferred BGF method supports awareness-raising among local authorities and helps integrate NbS into land-use planning, supported by methodological guidance from Finnish pilots.",
+    "description": "This methodological tool, developed by Cerema for the City of Barentin, aims to identify the potential for renaturation and desealing in urban areas. It evaluates the permeability capacity of surfaces, identifies multi-issue areas affected by runoff, flooding and heatwaves, and spatialises the green–blue framework to assess the potential for renaturation under climate change, whilst taking into account the challenges of adapting to climate change. The results are meant to be integrated into a graphical digital twin to support decision-making and prioritisation of NbS implementation.",
     "geographic_extent": [
       [
         "FR",
@@ -1660,104 +1205,262 @@
         "FRD2",
         "FRD22",
         "FR76057"
-    ]
+      ]
     ],
-    
-    "solution_type": ["Governance and Institutional"] ,
+    "solution_type": [
+      "Physical and Technological",
+      "Knowledge and Behavioural Change"
+    ],
     "solution_goals": [
       1.1,
-      3.1,
+      2.2,
+      2.3,
+      2.4,
       3.3,
-      4.3
+      4.4,
+      4.7,
+      8.3
     ],
     "ecosystem_service": [
-      [ "Flood Protection",
-        "Maintenance of Nursery Population and Habitat",
-        "Microclimate Regulation"
+      [
+        "Flood Protection",
+        "Water Purification",
+        "Water Retention",
+        "Control of Erosion Risk",
+        "Hazard Mitigation"
+      ],
+      [],
+      [
+        "Education and Information",
+        "Reduction in Damage Costs"
+      ]
+    ],
+    "project_affiliation": "RESIST",
+    "solution_status": "Implemented",
+    "data_categories": [
+      "Hydrography",
+      "Transport networks",
+      "Meteorological geographical features",
+      "Buildings",
+      "Elevation"
+    ],
+    "data": [
+      {
+        "type": "Climate data",
+        "format": "Numeric",
+        "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
+        "contact": "Via contact form",
+        "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
+      },
+      {
+        "type": "Meteorological data",
+        "format": "Numeric (CSV)",
+        "provider": "Météo-France",
+        "contact": "Via contact form",
+        "link": "https://meteo.data.gouv.fr/"
+      },
+      {
+        "type": "Meteorological data",
+        "format": "API",
+        "provider": "Météo-France",
+        "contact": "Via contact form",
+        "link": "https://portail-api.meteofrance.fr/web/en/"
+      },
+      {
+        "type": "Public data (buildings, roads)",
+        "format": "Vector (SHP)",
+        "provider": "IGN (National Institute of Geographic and Forest Information)",
+        "contact": "Via contact form",
+        "link": "https://geoservices.ign.fr/bdtopo/"
+      },
+      {
+        "type": "Digital Elevation Model",
+        "format": "Digital (Raster)",
+        "provider": "IGN (National Institute of Geographic and Forest Information)",
+        "contact": "Via contact form",
+        "link": "https://geoservices.ign.fr/rgealti"
+      }
+    ],
+    "tools_platforms": [
+      [],
+      [
+        "Decision support tool"
       ],
       [],
       []
-
     ],
-    "project_affiliation" : "RESIST",
-    "solution_status" : "In Development",
-    "data_categories": ["Hydrography", "Transport networks", "Meteorological geographical features", "Buildings", "Elevation"],
-    "data": [
-        {
-          "type": "Inland waters",
-          "format": "Numeric",
-          "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
-          "contact":"Via contact form",
-          "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "Numeric (CSV)",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://meteo.data.gouv.fr/"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "API",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://portail-api.meteofrance.fr/web/en/"
-        },
-        {
-          "type": "Public data (buildings, roads)",
-          "format": "Vector (SHP)",
-          "provider": "IGN (National Institute of Geographic and Forest Information)",
-          "contact":"Via contact form",
-          "link": "https://geoservices.ign.fr/bdtopo/"
-        },
-        {
-          "type": "Digital Elevation Model",
-          "format": "Digital (Raster)",
-          "provider": "IGN (National Institute of Geographic and Forest Information)",
-          "contact":"Via contact form",
-          "link": "https://geoservices.ign.fr/rgealti"
-        }
-      ],
-      "tools_platforms": [["Web portal"], [], ["Support program", "Master plan/ Action plan"], []],
     "tools": [
       {
-        "name": "SDAGE for Normandy (2022-2027)",
-        "description": "Planning tool for water resource and aquatic ecosystem management, providing fundamental guidelines, objectives, and provisions for sustainable water management in the Seine basin and coastal rivers of Normandy. It ensures compatibility with regional planning documents and administrative decisions in the water sector.",
-        "contact":"Via contact form",
-        "link": "https://www.eau-seine-normandie.fr/domaines-d-action/sdage"
-      },
-      {
-        "name": "Norman Coastline, Tomorrow’s Water in Normandy, Territorial Strategy and Climate",
-        "description": "Concrete support program launched after the adoption of the action plan by the Regional Council in July 2023.",
-        "contact":"Via contact form",
-        "link": ""
-      },
-      {
-        "name": "SfN (Nature-based Solution) guide",
-        "description": "This guide provides a concise overview of regulatory, planning, financial, and implementation tools available for communities to undertake Nature-based Solution projects in water management. It identifies water stakeholders for community engagement and highlights existing resources.",
-        "contact":"Via contact form",
-        "link": "https://www.partenariat-francais-eau.fr/wp-content/uploads/2021/03/PFE_SFNsimple.pdf"
-      },
-      {
-        "name": "Climadiag Commune",
-        "description": "Climadiag Commune offers a platform providing climate indicators tailored for municipalities, aiding in adaptation to climate changes. Indicators cover weather, natural risks, health, agriculture, and tourism, based on reference climate projections. Users can download a summary in PDF format or select additional indicators for detailed insights.",
-        "contact":"service_clients.crc@meteo.fr",
-        "link": "https://meteofrance.com/climadiag-commune"
+        "name": "Methodological Tool for Desealing and Renaturation",
+        "description": "Website detailing the full methodology used in the study at the Barentin pilot site and providing mapping resources highlighting the potential for reducing impervious surfaces and restoring natural ecosystems across the city.",
+        "contact": "Via contact form",
+        "link": "https://app-nc.cerema.fr/barentin_verte_permeable/"
       }
-       
-
     ]
   },
   {
     "_id": {
-        "$oid": "16"
+      "$oid": "12"
     },
-    "solution_name":"Cost Benefit Analysis (CBA) of Nature-based Solutions",
-    "pilot_name":"Lisieux",
+    "solution_name": "Hydrological and Hydraulic Modelling for Desealing and Renaturation",
+    "pilot_name": "City of Barentin; Petit Lieu stream (City of Lisieux)",
     "region_name": "Normandy",
-    "region_hazard_level": ["Floods", "Soil Erosion"],
-    "description": "Cost-Benefit Analysis (CBA) is used to assess the societal value and long-term cost-effectiveness of Nature-based Solutions. In Normandy, CBA supports local authorities in comparing NbS options and strengthens decision-making for renaturation and stormwater projects transferred from Southwest Finland.",
+    "region_hazard_level": [
+      "Floods",
+      "Soil Erosion"
+    ],
+    "description": "Hydrological and hydraulic models are being developed to simulate heavy rainfall scenarios in two pilot sites, taking into account their increase in intensity due to climate change. Cerema is using the HEC-RAS model to develop and run these models and to explore the implementation of Nature-based Solutions (NbS) to mitigate flood risks in both the Lisieux and Barentin pilot sites.",
+    "geographic_extent": [
+      [
+        "FR",
+        "FRD",
+        "FRD2",
+        "FRD22",
+        "FR76057"
+      ],
+      [
+        "FR",
+        "FRD",
+        "FRD1",
+        "FRD11",
+        "FR14366"
+      ]
+    ],
+    "solution_type": [
+      "Physical and Technological"
+    ],
+    "solution_goals": [
+      1.1,
+      1.3,
+      2.1,
+      2.4,
+      3.3,
+      4.4,
+      4.6,
+      8.3
+    ],
+    "ecosystem_service": [
+      [
+        "Flood Protection",
+        "Control of Erosion Risk",
+        "Hazard Mitigation"
+      ],
+      [],
+      [
+        "Education and Information",
+        "Reduction in Damage Costs"
+      ]
+    ],
+    "project_affiliation": "RESIST",
+    "solution_status": "In Development",
+    "data_categories": [
+      "Hydrography",
+      "Transport networks",
+      "Meteorological geographical features",
+      "Buildings",
+      "Elevation"
+    ],
+    "data": [
+      {
+        "type": "Climate data",
+        "format": "Numeric",
+        "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
+        "contact": "Via contact form",
+        "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
+      },
+      {
+        "type": "Meteorological data",
+        "format": "Numeric (CSV)",
+        "provider": "Météo-France",
+        "contact": "Via contact form",
+        "link": "https://meteo.data.gouv.fr/"
+      },
+      {
+        "type": "Meteorological data",
+        "format": "API",
+        "provider": "Météo-France",
+        "contact": "Via contact form",
+        "link": "https://portail-api.meteofrance.fr/web/en/"
+      },
+      {
+        "type": "Public data (buildings, roads)",
+        "format": "Vector (SHP)",
+        "provider": "IGN (National Institute of Geographic and Forest Information)",
+        "contact": "Via contact form",
+        "link": "https://geoservices.ign.fr/bdtopo/"
+      },
+      {
+        "type": "Digital Elevation Model",
+        "format": "Digital (Raster)",
+        "provider": "IGN (National Institute of Geographic and Forest Information)",
+        "contact": "Via contact form",
+        "link": "https://geoservices.ign.fr/rgealti"
+      }
+    ],
+    "tools_platforms": [
+      [
+        "Web portal"
+      ],
+      [
+        "Software"
+      ],
+      [
+        "Master plan/ Action plan",
+        "Support program"
+      ],
+      []
+    ],
+    "tools": [
+      {
+        "name": "SDAGE for Normandy (2022-2027)",
+        "description": "Planning tool for water resource and aquatic ecosystem management, providing fundamental guidelines, objectives, and provisions for sustainable water management in the Seine basin and coastal rivers of Normandy. It ensures compatibility with regional planning documents and administrative decisions in the water sector.",
+        "contact": "Via contact form",
+        "link": "https://www.eau-seine-normandie.fr/domaines-d-action/sdage"
+      },
+      {
+        "name": "Regional strategy and programs for Water and Coastline management",
+        "description": "Webpage presenting the Our Coastline for Tomorrow and Water for Tomorrow in Normandy support programmes, launched to help local authorities in Normandy adapt to climate change.",
+        "contact": "Via contact form",
+        "link": "https://www.normandie.fr/eau-et-littoral"
+      },
+      {
+        "name": "Interactive tool: Nature-based Solutions for climate change adaptation",
+        "description": "An interactive tool, integrating a special publication for elected representatives and a toolkit for staff, designed to support local authorities in implementing Nature-based Solutions (NbS) and adapt their territories to climate challenges.",
+        "contact": "Via contact form",
+        "link": "https://ofb.gouv.fr/life-artisan/documentation-life-artisan/nouvel-outil-interactif-pour-adapter-nos"
+      },
+      {
+        "name": "Climadiag Commune",
+        "description": "Climadiag Commune offers a platform providing climate indicators tailored for municipalities, aiding in adaptation to climate changes. Indicators cover weather, natural risks, health, agriculture, and tourism, based on reference climate projections. Users can download a summary in PDF format or select additional indicators for detailed insights.",
+        "contact": "Via contact form",
+        "link": "https://meteofrance.com/climadiag-commune"
+      },
+      {
+        "name": "GIEC Normand",
+        "description": "GIEC Normand comprising regional climate experts, translates global IPCC forecasts for the area and consolidates local scientific research. Its aim is to prepare for climate change impacts and ensure readiness of the territory, stakeholders, and residents.",
+        "contact": "Via contact form",
+        "link": "https://www.normandie.fr/giec-normand"
+      },
+      {
+        "name": "HEC-RAS",
+        "description": "HEC-RAS is used for hydraulic modeling to analyze the potential impact of climate change on the Petit Lieu stream and its surrounding areas. This model simulates various scenarios of heavy rainfall, examining how climate-induced changes might affect flood patterns and flow dynamics.",
+        "contact": "Via contact form",
+        "link": "https://www.hec.usace.army.mil/software/hec-ras/"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "13"
+    },
+    "solution_name": "Studies for the Reopening and Renaturation of a Stream Riverbank and House Relocation",
+    "pilot_name": "Petit Lieu stream (City of Lisieux)",
+    "region_name": "Normandy",
+    "region_hazard_level": [
+      "Floods",
+      "Soil Erosion"
+    ],
+    "description": "Studies focus on the reopening and renaturation of the Petit Lieu riverbank in Lisieux, leading to the redevelopment of the entire neighbourhood. Following the 2019 extreme rainfall event and the flooding, several scenarios were simulated to reopen the stream, requiring house demolition and NbS implementation to reduce flood risks. The studies will enable the pilot site to refine the plan and draw up an action plan for the implementation of this project. The results are meant to be integrated into a graphical digital twin to support decision-making and prioritisation of NbS implementation.",
     "geographic_extent": [
       [
         "FR",
@@ -1765,224 +1468,504 @@
         "FRD1",
         "FRD11",
         "FR14366"
-    ]
+      ]
     ],
-    
-    "solution_type": ["Economic and Finance"] ,
+    "solution_type": [
+      "Nature Based Solutions and Ecosystem-based Approaches",
+      "Governance and Institutional"
+    ],
     "solution_goals": [
       1.1,
+      1.3,
+      2.2,
+      2.3,
       2.4,
-      4.1,
+      2.5,
+      3.3,
+      4.6
+    ],
+    "ecosystem_service": [
+      [
+        "Flood Protection",
+        "Water Retention",
+        "Control of Erosion Risk",
+        "Hazard Mitigation",
+        "Global Climate Regulation (terrestrial)"
+      ],
+      [],
+      [
+        "Education and Information",
+        "Reduction in Damage Costs"
+      ]
+    ],
+    "project_affiliation": "RESIST",
+    "solution_status": "In Development",
+    "data_categories": [
+      "Hydrography",
+      "Transport networks",
+      "Meteorological geographical features",
+      "Buildings",
+      "Elevation"
+    ],
+    "data": [
+      {
+        "type": "Climate data",
+        "format": "Numeric",
+        "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
+        "contact": "Via contact form",
+        "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
+      },
+      {
+        "type": "Meteorological data",
+        "format": "Numeric (CSV)",
+        "provider": "Météo-France",
+        "contact": "Via contact form",
+        "link": "https://meteo.data.gouv.fr/"
+      },
+      {
+        "type": "Meteorological data",
+        "format": "API",
+        "provider": "Météo-France",
+        "contact": "Via contact form",
+        "link": "https://portail-api.meteofrance.fr/web/en/"
+      },
+      {
+        "type": "Public data (buildings, roads)",
+        "format": "Vector (SHP)",
+        "provider": "IGN (National Institute of Geographic and Forest Information)",
+        "contact": "Via contact form",
+        "link": "https://geoservices.ign.fr/bdtopo/"
+      },
+      {
+        "type": "Digital Elevation Model",
+        "format": "Digital (Raster)",
+        "provider": "IGN (National Institute of Geographic and Forest Information)",
+        "contact": "Via contact form",
+        "link": "https://geoservices.ign.fr/rgealti"
+      }
+    ],
+    "tools_platforms": [
+      [
+        "Web portal"
+      ],
+      [],
+      [
+        "Master plan/ Action plan",
+        "Support program"
+      ],
+      []
+    ],
+    "tools": [
+      {
+        "name": "SDAGE for Normandy (2022-2027)",
+        "description": "Planning tool for water resource and aquatic ecosystem management, providing fundamental guidelines, objectives, and provisions for sustainable water management in the Seine basin and coastal rivers of Normandy. It ensures compatibility with regional planning documents and administrative decisions in the water sector.",
+        "contact": "Via contact form",
+        "link": "https://www.eau-seine-normandie.fr/domaines-d-action/sdage"
+      },
+      {
+        "name": "Regional strategy and programs for Water and Coastline management",
+        "description": "Webpage presenting the Our Coastline for Tomorrow and Water for Tomorrow in Normandy support programmes, launched to help local authorities in Normandy adapt to climate change.",
+        "contact": "Via contact form",
+        "link": "https://www.normandie.fr/eau-et-littoral"
+      },
+      {
+        "name": "Interactive tool: Nature-based Solutions for climate change adaptation",
+        "description": "An interactive tool, integrating a special publication for elected representatives and a toolkit for staff, designed to support local authorities in implementing Nature-based Solutions (NbS) and adapt their territories to climate challenges.",
+        "contact": "Via contact form",
+        "link": "https://ofb.gouv.fr/life-artisan/documentation-life-artisan/nouvel-outil-interactif-pour-adapter-nos"
+      },
+      {
+        "name": "GIEC Normand",
+        "description": "GIEC Normand comprising regional climate experts, translates global IPCC forecasts for the area and consolidates local scientific research. Its aim is to prepare for climate change impacts and ensure readiness of the territory, stakeholders, and residents.",
+        "contact": "Via contact form",
+        "link": "https://www.normandie.fr/giec-normand"
+      },
+      {
+        "name": "Climadiag Commune",
+        "description": "Climadiag Commune offers a platform providing climate indicators tailored for municipalities, aiding in adaptation to climate changes. Indicators cover weather, natural risks, health, agriculture, and tourism, based on reference climate projections. Users can download a summary in PDF format or select additional indicators for detailed insights.",
+        "contact": "Via contact form",
+        "link": "https://meteofrance.com/climadiag-commune"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "14"
+    },
+    "solution_name": "Promoting strategies for planting and preserving hedgerows using local species",
+    "pilot_name": "Saint-Lô Agglo (conurbation authority)",
+    "region_name": "Normandy",
+    "region_hazard_level": [
+      "Floods",
+      "Soil Erosion"
+    ],
+    "description": "Hedgerows and bocage are very typical of Normandy's environmental features and enhance water infiltration, improve soil quality, store carbon, protect crops and livestock, and strengthen biodiversity. They are a key Nature-based Solution that should be implemented and preserved to adapt Normandy to the effects of climate change. In Saint-Lô Agglo, the local authority has been implementing a strong strategy to preserve hedgerows, through planting and restoration actions and the integration of hedgerows into urban planning documents.",
+    "geographic_extent": [
+      [
+        "FR",
+        "FRD",
+        "FRD1",
+        "FRD12",
+        "FRD121"
+      ]
+    ],
+    "solution_type": [
+      "Nature Based Solutions and Ecosystem-based Approaches"
+    ],
+    "solution_goals": [
+      1.1,
+      2.1,
+      2.3,
+      3.1,
+      3.3,
+      4.2,
+      5.2
+    ],
+    "ecosystem_service": [
+      [
+        "Flood Protection",
+        "Water Purification",
+        "Water Retention",
+        "Microclimate Regulation",
+        "Control of Erosion Risk",
+        "Global Climate Regulation (terrestrial)",
+        "Hazard Mitigation",
+        "Maintenance of Nursery Population and Habitat"
+      ],
+      [],
+      [
+        "Education and Information",
+        "Reduction in Damage Costs"
+      ]
+    ],
+    "project_affiliation": "RESIST",
+    "solution_status": "In Development",
+    "data_categories": [
+      "Hydrography",
+      "Transport networks",
+      "Meteorological geographical features",
+      "Buildings",
+      "Elevation"
+    ],
+    "data": [
+      {
+        "type": "Climate data",
+        "format": "Numeric",
+        "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
+        "contact": "Via contact form",
+        "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
+      },
+      {
+        "type": "Meteorological data",
+        "format": "Numeric (CSV)",
+        "provider": "Météo-France",
+        "contact": "Via contact form",
+        "link": "https://meteo.data.gouv.fr/"
+      },
+      {
+        "type": "Meteorological data",
+        "format": "API",
+        "provider": "Météo-France",
+        "contact": "Via contact form",
+        "link": "https://portail-api.meteofrance.fr/web/en/"
+      },
+      {
+        "type": "Public data (buildings, roads)",
+        "format": "Vector (SHP)",
+        "provider": "IGN (National Institute of Geographic and Forest Information)",
+        "contact": "Via contact form",
+        "link": "https://geoservices.ign.fr/bdtopo/"
+      },
+      {
+        "type": "Digital Elevation Model",
+        "format": "Digital (Raster)",
+        "provider": "IGN (National Institute of Geographic and Forest Information)",
+        "contact": "Via contact form",
+        "link": "https://geoservices.ign.fr/rgealti"
+      }
+    ],
+    "tools_platforms": [
+      [
+        "Web portal"
+      ],
+      [],
+      [
+        "Support program",
+        "Master plan/ Action plan"
+      ],
+      []
+    ],
+    "tools": [
+      {
+        "name": "Operation Normandie Haies",
+        "description": "Regional strategy for the conservation and restoration of biodiversity and natural heritage in Normandy including the program Opération Normandie Haies, supporting local initiatives aimed at protecting and preserving hedgerows, which are a defining feature of Normandy's biodiversity and act as a genuine green shield against climate change.",
+        "contact": "Via contact form",
+        "link": "https://www.normandie.fr/preserver-et-restaurer-la-biodiversite-et-le-patrimoine-naturel"
+      },
+      {
+        "name": "SDAGE for Normandy (2022-2027)",
+        "description": "Planning tool for water resource and aquatic ecosystem management, providing fundamental guidelines, objectives, and provisions for sustainable water management in the Seine basin and coastal rivers of Normandy. It ensures compatibility with regional planning documents and administrative decisions in the water sector.",
+        "contact": "Via contact form",
+        "link": "https://www.eau-seine-normandie.fr/domaines-d-action/sdage"
+      },
+      {
+        "name": "Interactive tool: Nature-based Solutions for climate change adaptation",
+        "description": "An interactive tool, integrating a special publication for elected representatives and a toolkit for staff, designed to support local authorities in implementing Nature-based Solutions (NbS) and adapt their territories to climate challenges.",
+        "contact": "Via contact form",
+        "link": "https://ofb.gouv.fr/life-artisan/documentation-life-artisan/nouvel-outil-interactif-pour-adapter-nos"
+      },
+      {
+        "name": "GIEC Normand",
+        "description": "GIEC Normand comprising regional climate experts, translates global IPCC forecasts for the area and consolidates local scientific research. Its aim is to prepare for climate change impacts and ensure readiness of the territory, stakeholders, and residents.",
+        "contact": "Via contact form",
+        "link": "https://www.normandie.fr/giec-normand"
+      },
+      {
+        "name": "Climadiag Commune",
+        "description": "Climadiag Commune offers a platform providing climate indicators tailored for municipalities, aiding in adaptation to climate changes. Indicators cover weather, natural risks, health, agriculture, and tourism, based on reference climate projections. Users can download a summary in PDF format or select additional indicators for detailed insights.",
+        "contact": "Via contact form",
+        "link": "https://meteofrance.com/climadiag-commune"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "15"
+    },
+    "solution_name": "Blue-Green Factor (BGF)",
+    "pilot_name": "Coeur de Nacre Business Park (C2N community of municipalities)",
+    "region_name": "Normandy",
+    "region_hazard_level": [
+      "Floods",
+      "Soil Erosion"
+    ],
+    "description": "The Blue-Green Factor (BGF) is a policy tool that guides territorial planning by ensuring sufficient green-blue infrastructure in new urban development projects. In Normandy, the transferred BGF method helps integrate NbS into land-use planning and aims at raising awareness among local stakeholders facing runoff issues. A website has been developed for local authorities and urban development planners, providing a user-friendly interface that makes it easier to use the BGF. As this is a solution transferred from Southwest Finland, methodological support will be provided by the Finnish partners.",
+    "geographic_extent": [
+      [
+        "FR",
+        "FRD",
+        "FRD1",
+        "FRD11",
+        "FRD111"
+      ]
+    ],
+    "solution_type": [
+      "Physical and Technological",
+      "Knowledge and Behavioural Change"
+    ],
+    "solution_goals": [
+      1.1,
+      2.1,
+      3.1,
+      3.3,
+      4.5,
       7.2
     ],
     "ecosystem_service": [
-      [ "Flood Protection",
-        "Water Retention",
+      [
+        "Flood Protection",
         "Water Purification",
-        "Microclimate Regulation"
+        "Water Retention",
+        "Microclimate Regulation",
+        "Control of Erosion Risk",
+        "Global Climate Regulation (terrestrial)",
+        "Hazard Mitigation",
+        "Maintenance of Nursery Population and Habitat"
+      ],
+      [],
+      [
+        "Education and Information",
+        "Reduction in Damage Costs"
+      ]
+    ],
+    "project_affiliation": "RESIST",
+    "solution_status": "In Development",
+    "data_categories": [],
+    "data": [],
+    "tools_platforms": [
+      [],
+      [
+        "Decision support tool"
       ],
       [],
       []
-
     ],
-    "project_affiliation" : "RESIST",
-    "solution_status" : "Planned",
-    "data_categories": ["Hydrography", "Transport networks", "Meteorological geographical features", "Buildings", "Elevation"],
-    "data": [
-        {
-          "type": "Inland waters",
-          "format": "Numeric",
-          "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
-          "contact":"Via contact form",
-          "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "Numeric (CSV)",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://meteo.data.gouv.fr/"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "API",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://portail-api.meteofrance.fr/web/en/"
-        },
-        {
-          "type": "Public data (buildings, roads)",
-          "format": "Vector (SHP)",
-          "provider": "IGN (National Institute of Geographic and Forest Information)",
-          "contact":"Via contact form",
-          "link": "https://geoservices.ign.fr/bdtopo/"
-        },
-        {
-          "type": "Digital Elevation Model",
-          "format": "Digital (Raster)",
-          "provider": "IGN (National Institute of Geographic and Forest Information)",
-          "contact":"Via contact form",
-          "link": "https://geoservices.ign.fr/rgealti"
-        }
-      ],
-      "tools_platforms": [["Web portal"], [], ["Support program", "Master plan/ Action plan"], []],
     "tools": [
       {
-        "name": "SDAGE for Normandy (2022-2027)",
-        "description": "Planning tool for water resource and aquatic ecosystem management, providing fundamental guidelines, objectives, and provisions for sustainable water management in the Seine basin and coastal rivers of Normandy. It ensures compatibility with regional planning documents and administrative decisions in the water sector.",
-        "contact":"Via contact form",
-        "link": "https://www.eau-seine-normandie.fr/domaines-d-action/sdage"
+        "name": "Turku's Blue Green Factor (BGF)",
+        "description": "The Blue Green Factor is a factor-based policy instrument to ensure and maintain desired levels of green and blue in new development projects. The blue-green coefficient is a checking tool for designers who make yard plans in an urban area.",
+        "contact": "Via contact form",
+        "link": "https://www.turku.fi/rakentaminen/rakentamisen-ohjeet-ja-lomakkeet/siniviherkerroin"
       },
       {
-        "name": "Norman Coastline, Tomorrow’s Water in Normandy, Territorial Strategy and Climate",
-        "description": "Concrete support program launched after the adoption of the action plan by the Regional Council in July 2023.",
-        "contact":"Via contact form",
-        "link": ""
-      },
-      {
-        "name": "SfN (Nature-based Solution) guide",
-        "description": "This guide provides a concise overview of regulatory, planning, financial, and implementation tools available for communities to undertake Nature-based Solution projects in water management. It identifies water stakeholders for community engagement and highlights existing resources.",
-        "contact":"Via contact form",
-        "link": "https://www.partenariat-francais-eau.fr/wp-content/uploads/2021/03/PFE_SFNsimple.pdf"
-      },
-      {
-        "name": "Climadiag Commune",
-        "description": "Climadiag Commune offers a platform providing climate indicators tailored for municipalities, aiding in adaptation to climate changes. Indicators cover weather, natural risks, health, agriculture, and tourism, based on reference climate projections. Users can download a summary in PDF format or select additional indicators for detailed insights.",
-        "contact":"service_clients.crc@meteo.fr",
-        "link": "https://meteofrance.com/climadiag-commune"
+        "name": "Blue Green Factor (BGF)",
+        "description": "Web-based version of Turku's Blue Green Factor. In addition to the online module, the website provides a great deal of information on the methodology used, practical examples of its application, and the RESIST project.",
+        "contact": "Via contact form",
+        "link": "https://app-nc.cerema.fr/bgf/"
       }
-       
-
     ]
   },
   {
     "_id": {
-        "$oid": "17"
+      "$oid": "16"
     },
-    "solution_name":"Raingarden Catalogue",
-    "pilot_name":"Lisieux, Barentin",
+    "solution_name": "Cost Benefit Analysis (CBA) of Nature-based Solutions",
+    "pilot_name": "Petit Lieu stream (City of Lisieux); Pâtures wetland (Seine Eure Conurbation Authority); Ablon (Honfleur Beuzeville community of municipalities)",
     "region_name": "Normandy",
-    "region_hazard_level": ["Floods", "Soil Erosion"],
-    "description": "Raingardens are a Nature-based Solution that reduce stormwater runoff, flooding, and soil erosion while enhancing groundwater recharge and biodiversity. The transferred raingarden approach in Normandy focuses on implementation in public areas, identifying success factors, and supporting local authorities with governance and decision-making tools for integrating NbS into adaptation strategies.",
+    "region_hazard_level": [
+      "Floods",
+      "Soil Erosion"
+    ],
+    "description": "Cost-Benefit Analysis (CBA) is used to assess the societal value and long-term cost-effectiveness of Nature-based Solutions. In Normandy, CBA supports local authorities in comparing NbS options and strengthens decision-making for renaturation and stormwater projects transferred from Southwest Finland.",
+    "geographic_extent": [["FR", "FRD", "FRD1", "FRD11", "FR14366"], ["FR", "FRD", "FRD2", "FRD21", "FRD211"], ["FR", "FRD", "FRD1", "FRD11", "FRD114"]],
+    "solution_type": [
+      "Economic and Finance",
+      "Knowledge and Behavioural Change"
+    ],
+    "solution_goals": [
+      1.1,
+      2.4,
+      3.1,
+      3.3,
+      4.5,
+      4.7
+    ],
+    "ecosystem_service": [
+      [
+        "Flood Protection",
+        "Water Purification",
+        "Water Retention",
+        "Hazard Mitigation",
+        "Global Climate Regulation (terrestrial)"
+      ],
+      [],
+      [
+        "Education and Information",
+        "Reduction in Damage Costs"
+      ]
+    ],
+    "project_affiliation": "RESIST",
+    "solution_status": "In Development",
+    "data_categories": [],
+    "data": [],
+    "tools_platforms": [
+      [],
+      [
+        "Decision support tool"
+      ],
+      [
+        "Support program"
+      ],
+      []
+    ],
+    "tools": [
+      {
+        "name": "Interactive tool: Nature-based Solutions for climate change adaptation",
+        "description": "An interactive tool, integrating a special publication for elected representatives and a toolkit for staff, designed to support local authorities in implementing Nature-based Solutions (NbS) and adapt their territories to climate challenges.",
+        "contact": "Via contact form",
+        "link": "https://ofb.gouv.fr/life-artisan/documentation-life-artisan/nouvel-outil-interactif-pour-adapter-nos"
+      },
+      {
+        "name": "Climate Expert Tool - GIZ",
+        "description": "Excel-based tool to assess climate change related risks and opportunities.",
+        "contact": "Via contact form",
+        "link": "https://www.climate-expert.org/en/home/"
+      },
+      {
+        "name": "Toolkit to conduct CBA analysis of Nature-based solutions",
+        "description": "Solution developed in Normandy as part of the RESIST project designed to assist local authorities in Normandy in carrying out a cost-benefit analysis when planning the implementation of nature-based solutions, as well as to help identify the benefits of such projects. Still under development; to be published in 2027.",
+        "contact": "Via contact form",
+        "link": ""
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "17"
+    },
+    "solution_name": "Raingarden implementation guide",
+    "pilot_name": "Normandy",
+    "region_name": "Normandy",
+    "region_hazard_level": [
+      "Floods",
+      "Soil Erosion"
+    ],
+    "description": "Raingardens are a Nature-based Solution reducing stormwater runoff, flooding and soil erosion while enhancing groundwater recharge and biodiversity. The transferred raingarden approach in Normandy focuses on implementation in public areas, identifying success factors, and supporting local authorities with governance and decision-making tools for integrating NbS into adaptation strategies.",
     "geographic_extent": [
       [
         "FR",
-        "FRD",
-        "FRD1",
-        "FRD11",
-        "FR14366"
+        "FRD"
+      ]
     ],
-    [
-      "FR",
-      "FRD",
-      "FRD2",
-      "FRD22",
-      "FR76057"
-    ]
+    "solution_type": [
+      "Nature Based Solutions and Ecosystem-based Approaches",
+      "Knowledge and Behavioural Change"
     ],
-    
-    "solution_type": ["Nature Based Solutions and Ecosystem-based Approaches","Knowledge and Behavioural Change"] ,
     "solution_goals": [
       1.1,
+      1.2,
+      1.3,
       1.4,
-      4.1,
-      4.3
+      2.1,
+      3.3,
+      7.2
     ],
     "ecosystem_service": [
-      [ "Flood Protection",
-        "Water Retention",
+      [
+        "Flood Protection",
         "Water Purification",
+        "Water Retention",
         "Microclimate Regulation"
       ],
-      [],
-      []
-
-    ],
-    "project_affiliation" : "RESIST",
-    "solution_status" : "In Development",
-    "data_categories": ["Hydrography", "Transport networks", "Meteorological geographical features", "Buildings", "Elevation"],
-    "data": [
-        {
-          "type": "Inland waters",
-          "format": "Numeric",
-          "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
-          "contact":"Via contact form",
-          "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "Numeric (CSV)",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://meteo.data.gouv.fr/"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "API",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://portail-api.meteofrance.fr/web/en/"
-        },
-        {
-          "type": "Public data (buildings, roads)",
-          "format": "Vector (SHP)",
-          "provider": "IGN (National Institute of Geographic and Forest Information)",
-          "contact":"Via contact form",
-          "link": "https://geoservices.ign.fr/bdtopo/"
-        },
-        {
-          "type": "Digital Elevation Model",
-          "format": "Digital (Raster)",
-          "provider": "IGN (National Institute of Geographic and Forest Information)",
-          "contact":"Via contact form",
-          "link": "https://geoservices.ign.fr/rgealti"
-        }
+      [
+        "Biomass Growing"
       ],
-      "tools_platforms": [["Web portal"], ["Hydrological design tool"], ["Support program", "Master plan/ Action plan"], []],
+      [
+        "Education and Information",
+        "Reduction in Damage Costs"
+      ]
+    ],
+    "project_affiliation": "RESIST",
+    "solution_status": "In Development",
+    "data_categories": [],
+    "data": [],
+    "tools_platforms": [
+      [],
+      [
+        "Decision support tool"
+      ],
+      [
+        "Support program"
+      ],
+      []
+    ],
     "tools": [
       {
-        "name": "SDAGE for Normandy (2022-2027)",
-        "description": "Planning tool for water resource and aquatic ecosystem management, providing fundamental guidelines, objectives, and provisions for sustainable water management in the Seine basin and coastal rivers of Normandy. It ensures compatibility with regional planning documents and administrative decisions in the water sector.",
-        "contact":"Via contact form",
-        "link": "https://www.eau-seine-normandie.fr/domaines-d-action/sdage"
+        "name": "Interactive tool: Nature-based Solutions for climate change adaptation",
+        "description": "An interactive tool, integrating a special publication for elected representatives and a toolkit for staff, designed to support local authorities in implementing Nature-based Solutions (NbS) and adapt their territories to climate challenges.",
+        "contact": "Via contact form",
+        "link": "https://ofb.gouv.fr/life-artisan/documentation-life-artisan/nouvel-outil-interactif-pour-adapter-nos"
       },
       {
-        "name": "Norman Coastline, Tomorrow’s Water in Normandy, Territorial Strategy and Climate",
-        "description": "Concrete support program launched after the adoption of the action plan by the Regional Council in July 2023.",
-        "contact":"Via contact form",
+        "name": "Guide for raingarden implementation in Normandy",
+        "description": "Guide supporting local authorities in Normandy with the implementation of raingardens in public areas, identifying success factors and providing governance and decision-making support for integrating NbS into adaptation strategies. Still under development; to be published in 2027.",
+        "contact": "Via contact form",
         "link": ""
-      },
-      {
-        "name": "SfN (Nature-based Solution) guide",
-        "description": "This guide provides a concise overview of regulatory, planning, financial, and implementation tools available for communities to undertake Nature-based Solution projects in water management. It identifies water stakeholders for community engagement and highlights existing resources.",
-        "contact":"Via contact form",
-        "link": "https://www.partenariat-francais-eau.fr/wp-content/uploads/2021/03/PFE_SFNsimple.pdf"
-      },
-      {
-        "name": "Climadiag Commune",
-        "description": "Climadiag Commune offers a platform providing climate indicators tailored for municipalities, aiding in adaptation to climate changes. Indicators cover weather, natural risks, health, agriculture, and tourism, based on reference climate projections. Users can download a summary in PDF format or select additional indicators for detailed insights.",
-        "contact":"service_clients.crc@meteo.fr",
-        "link": "https://meteofrance.com/climadiag-commune"
-      },
-      {
-        "name": "Oasis",
-        "description": "Oasis is a hydrological design tool for sizing and designing structures to manage rainfall infiltration, supporting efficient urban hydrology and environmental management.",
-        "contact":"Via contact form",
-        "link": "https://oasis.cerema.fr/"
       }
-       
-
     ]
   },
   {
     "_id": {
-        "$oid": "18"
+      "$oid": "18"
     },
-    "solution_name":"Basse Saâne 2050 Territorial Project",
-    "pilot_name":"Saâne valley",
+    "solution_name": "Basse Saâne 2050 Territorial Project",
+    "pilot_name": "The Saâne Valley (Longueil, Quiberville-sur-Mer and Sainte-Marguerite-sur-Mer municipalities)",
     "region_name": "Normandy",
-    "region_hazard_level": ["Floods", "Soil Erosion"],
-    "description": "Basse Sanne 2050, part of the PACCo initiative funded primarily by the European Regional Development Fund through the Interreg France (Channel) England program, aims to adapt the lower Saâne valley (coastal area) to climate change. Activities include promoting Saâne flow, addressing marine submersion risks, incorporating socio-economic needs, and improving environmental quality through wetland restoration and landscape enhancement.",
+    "region_hazard_level": [
+      "Floods",
+      "Soil Erosion"
+    ],
+    "description": "Basse Saâne 2050, part of the PACCo initiative funded primarily by the European Regional Development Fund through the Interreg France (Channel) England programme, aims to adapt the lower Saâne valley (coastal area) to climate change. Activities include promoting the Saâne flow, addressing marine submersion risks, incorporating socio-economic needs, and improving environmental quality through wetland restoration and landscape enhancement.",
     "geographic_extent": [
       [
         "FR",
@@ -1992,105 +1975,107 @@
         "FRD222"
       ]
     ],
-    
-    "solution_type": ["Nature Based Solutions and Ecosystem-based Approaches"],
+    "solution_type": [
+      "Nature Based Solutions and Ecosystem-based Approaches"
+    ],
     "solution_goals": [
       1.1,
       2.2,
       3.1
     ],
     "ecosystem_service": [
-      [ "Flood Protection",
+      [
+        "Flood Protection",
         "Maintenance of Nursery Population and Habitat",
         "Coastal Protection"
       ],
       [],
       []
-
     ],
-    "project_affiliation" : "Non-RESIST",
-    "solution_status" : "Implemented",
-    "data_categories": ["Hydrography", "Meteorological geographical features", "Elevation"],
+    "project_affiliation": "Non-RESIST",
+    "solution_status": "Implemented",
+    "data_categories": [
+      "Hydrography",
+      "Transport networks",
+      "Meteorological geographical features",
+      "Buildings",
+      "Elevation"
+    ],
     "data": [
-        {
-          "type": "Climate data",
-          "format": "Numeric",
-          "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
-          "contact":"Via contact form",
-          "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
-        },
-        {
-          "type": "Inland waters",
-          "format": "Numeric",
-          "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
-          "contact":"Via contact form",
-          "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "Numeric (CSV)",
-          "provider": "Météo-France",
-          "contact":"tietosuojaSyke@syke.fi",
-          "link": "https://meteo.data.gouv.fr/"
-        },
-        {
-          "type": "Digital Elevation Model",
-          "format": "Digital (Raster)",
-          "provider": "IGN (National Institute of Geographic and Forest Information)",
-          "contact":"Via contact form",
-          "link": "https://geoservices.ign.fr/rgealti"
-        }
-      ],
-      "tools_platforms": [
-        ["Web portal"],
-        [],
-        ["Support program", "Master plan/ Action plan"],
-        ["Project website"]
-        ],
-    "tools": [
-        {
-          "name": "Basse Saâne 2050 territorial project website",
-          "description": "The project website offers concise yet comprehensive details, including project descriptions, regional history, site specifics, and project objectives.",
-          "contact":"C.SIMON2@conservatoire-du-littoral.fr",
-          "link": "https://basse-saane-2050.com/#projet"
-        },
-        {
-          "name": "SDAGE for Normandy (2022-2027)",
-          "description": "Planning tool for water resource and aquatic ecosystem management, providing fundamental guidelines, objectives, and provisions for sustainable water management in the Seine basin and coastal rivers of Normandy. It ensures compatibility with regional planning documents and administrative decisions in the water sector.",
-          "contact":"Via contact form",
-          "link": "https://www.eau-seine-normandie.fr/domaines-d-action/sdage"
-        },
-        {
-          "name": "Climadiag Commune",
-          "description": "Climadiag Commune offers a platform providing climate indicators tailored for municipalities, aiding in adaptation to climate changes. Indicators cover weather, natural risks, health, agriculture, and tourism, based on reference climate projections. Users can download a summary in PDF format or select additional indicators for detailed insights.",
-          "contact":"service_clients.crc@meteo.fr",
-          "link": "https://meteofrance.com/climadiag-commune"
-        },
-        {
-          "name": "Norman Coastline, Tomorrow’s Water in Normandy, Territorial Strategy and Climate",
-          "description": "Concrete support program launched after the adoption of the action plan by the Regional Council in July 2023.",
-          "contact":"Via contact form",
-          "link": ""
-        }
+      {
+        "type": "Climate data",
+        "format": "Numeric",
+        "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
+        "contact": "Via contact form",
+        "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
+      },
+      {
+        "type": "Meteorological data",
+        "format": "Numeric (CSV)",
+        "provider": "Météo-France",
+        "contact": "Via contact form",
+        "link": "https://meteo.data.gouv.fr/"
+      },
+      {
+        "type": "Meteorological data",
+        "format": "API",
+        "provider": "Météo-France",
+        "contact": "Via contact form",
+        "link": "https://portail-api.meteofrance.fr/web/en/"
+      },
+      {
+        "type": "Public data (buildings, roads)",
+        "format": "Vector (SHP)",
+        "provider": "IGN (National Institute of Geographic and Forest Information)",
+        "contact": "Via contact form",
+        "link": "https://geoservices.ign.fr/bdtopo/"
+      },
+      {
+        "type": "Digital Elevation Model",
+        "format": "Digital (Raster)",
+        "provider": "IGN (National Institute of Geographic and Forest Information)",
+        "contact": "Via contact form",
+        "link": "https://geoservices.ign.fr/rgealti"
+      }
+    ],
+    "tools_platforms": [
+      [],
+      [],
+      [],
+      [
+        "Project website"
       ]
+    ],
+    "tools": [
+      {
+        "name": "Basse Saâne 2050 territorial project website",
+        "description": "The project website offers concise yet comprehensive details, including project descriptions, regional history, site specifics, and project objectives.",
+        "contact": "C.SIMON2@conservatoire-du-littoral.fr",
+        "link": "https://basse-saane-2050.com/#projet"
+      }
+    ]
   },
   {
     "_id": {
-        "$oid": "19"
+      "$oid": "19"
     },
-    "solution_name":"GIEC Normand Action Plan",
-    "pilot_name":"Normandy",
+    "solution_name": "GIEC Normand Action Plan",
+    "pilot_name": "Normandy",
     "region_name": "Normandy",
-    "region_hazard_level": ["Floods", "Soil Erosion"],
+    "region_hazard_level": [
+      "Floods",
+      "Soil Erosion"
+    ],
     "description": "Action plan with 34 proposals aiming at mitigating and adapting to climate change in Normandy, covering topics such as renewable energies, energy efficiency, research, and development.",
     "geographic_extent": [
-        [
-            "FR",
-            "FRD"
-        ]
+      [
+        "FR",
+        "FRD"
+      ]
     ],
-    
-    "solution_type": ["Governance and Institutional"],
+    "solution_type": [
+      "Governance and Institutional"
+    ],
     "solution_goals": [
       1.1,
       2.1,
@@ -2099,73 +2084,74 @@
       4.7
     ],
     "ecosystem_service": [
-      [ "Flood Protection",
+      [
+        "Flood Protection",
         "Microclimate Regulation",
         "Coastal Protection"
-  
       ],
       [],
-      ["Education and Information"]
-
-    ],
-    "project_affiliation" : "Non-RESIST",
-    "solution_status" : "Implemented",
-    "data_categories": ["Hydrography","Meteorological geographical features"],
-    "data": [
-        {
-          "type": "Climate data",
-          "format": "Numeric",
-          "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
-          "contact":"Via contact form",
-          "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
-        },
-        {
-          "type": "Inland waters",
-          "format": "Numeric",
-          "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
-          "contact":"Via contact form",
-          "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "Numeric (CSV)",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://meteo.data.gouv.fr/"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "API",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://portail-api.meteofrance.fr/web/en/"
-        }
-      ],
-      "tools_platforms": [
-        ["Web portal"],
-        [],
-        [],
-        []
-        ],
-    "tools": [
-        {
-          "name": "GIEC Normand",
-          "description": "GIEC Normand comprising regional climate experts, translates global IPCC forecasts for the area and consolidates local scientific research. Its aim is to prepare for climate change impacts and ensure readiness of the territory, stakeholders, and residents.",
-          "contact":"Via contact form",
-          "link": "https://www.normandie.fr/giec-normand"
-        }
-
+      [
+        "Education and Information"
       ]
+    ],
+    "project_affiliation": "Non-RESIST",
+    "solution_status": "Proposed",
+    "data_categories": [
+      "Hydrography",
+      "Meteorological geographical features"
+    ],
+    "data": [
+      {
+        "type": "Climate data",
+        "format": "Numeric",
+        "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
+        "contact": "Via contact form",
+        "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
+      },
+      {
+        "type": "Meteorological data",
+        "format": "Numeric (CSV)",
+        "provider": "Météo-France",
+        "contact": "Via contact form",
+        "link": "https://meteo.data.gouv.fr/"
+      },
+      {
+        "type": "Meteorological data",
+        "format": "API",
+        "provider": "Météo-France",
+        "contact": "Via contact form",
+        "link": "https://portail-api.meteofrance.fr/web/en/"
+      }
+    ],
+    "tools_platforms": [
+      [],
+      [],
+      [
+        "Support program"
+      ],
+      []
+    ],
+    "tools": [
+      {
+        "name": "GIEC Normand",
+        "description": "GIEC Normand comprising regional climate experts, translates global IPCC forecasts for the area and consolidates local scientific research. Its aim is to prepare for climate change impacts and ensure readiness of the territory, stakeholders, and residents.",
+        "contact": "Via contact form",
+        "link": "https://www.normandie.fr/giec-normand"
+      }
+    ]
   },
   {
     "_id": {
-        "$oid": "20"
+      "$oid": "20"
     },
-    "solution_name":"ADAPTO Project",
-    "pilot_name":"Estuaire de l'Orne",
+    "solution_name": "Restoration of the Orne Estuary",
+    "pilot_name": "Estuaire de l'Orne",
     "region_name": "Normandy",
-    "region_hazard_level": ["Floods", "Soil Erosion"],
-    "description": "This initiative delves into strategies addressing climate change effects on coastal areas, such as rising sea levels and more frequent extreme weather occurrences. It is led by the Conservatoire du littoral and receives support from the European Union via the LIFE program. (https://www.lifeadapto.eu/)",
+    "region_hazard_level": [
+      "Floods",
+      "Soil Erosion"
+    ],
+    "description": "This initiative delves into strategies addressing climate change effects on coastal areas, such as rising sea levels and more frequent extreme weather occurrences. It is led by the Conservatoire du littoral and receives support from the European Union via the LIFE programme (ADAPTO, ADAPTO+) and the Interreg North Sea programme (MANABAS COAST).",
     "geographic_extent": [
       [
         "FR",
@@ -2175,8 +2161,9 @@
         "FRD112"
       ]
     ],
-    
-    "solution_type": ["Nature Based Solutions and Ecosystem-based Approaches"],
+    "solution_type": [
+      "Nature Based Solutions and Ecosystem-based Approaches"
+    ],
     "solution_goals": [
       1.1,
       2.1,
@@ -2184,173 +2171,286 @@
       3.4
     ],
     "ecosystem_service": [
-      [ "Flood Protection",
-        "Microclimate Regulation",
+      [
+        "Flood Protection",
+        "Maintenance of Nursery Population and Habitat",
         "Coastal Protection",
-        "Maintenance of Nursery Population and Habitat"
-  
+        "Microclimate Regulation"
       ],
       [],
       []
-
     ],
-    "project_affiliation" : "Non-RESIST",
-    "solution_status" : "In Development",
-    "data_categories": ["Hydrography", "Meteorological geographical features", "Elevation"],
+    "project_affiliation": "Non-RESIST",
+    "solution_status": "In Development",
+    "data_categories": [
+      "Hydrography",
+      "Transport networks",
+      "Meteorological geographical features",
+      "Buildings",
+      "Elevation"
+    ],
     "data": [
-        {
-          "type": "Climate data",
-          "format": "Numeric",
-          "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
-          "contact":"Via contact form",
-          "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
-        },
-        {
-          "type": "Inland waters",
-          "format": "Numeric",
-          "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
-          "contact":"Via contact form",
-          "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "Numeric (CSV)",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://meteo.data.gouv.fr/"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "API",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://portail-api.meteofrance.fr/web/en/"
-        },
-        {
-          "type": "Digital Elevation Model",
-          "format": "Digital (Raster)",
-          "provider": "IGN (National Institute of Geographic and Forest Information)",
-          "contact":"Via contact form",
-          "link": "https://geoservices.ign.fr/rgealti"
-        }
-      ],
-      "tools_platforms": [["Web portal"], [], ["Support program"], []],
-    "tools": [
-        {
-          "name": "OFB Technical Portal",
-          "description": "It provides access to scientific and technical (S&T) resources for professionals involved in biodiversity.",
-          "contact":"Via contact form",
-          "link": "https://professionnels.ofb.fr/en"
-        },
-        {
-          "name": "Norman Coastline, Tomorrow’s Water in Normandy, Territorial Strategy and Climate",
-          "description": "Concrete support program launched after the adoption of the action plan by the Regional Council in July 2023.",
-          "contact":"Via contact form",
-          "link": ""
-        }
-
-
-      ]
-  },
-  {
-    "_id": {
-        "$oid": "21"
-    },
-    "solution_name":"MANABAS COAST (MAinstreaming NAture BAsed Solutions through COASTal systems)",
-    "pilot_name":"Estuaire de l'Orne",
-    "region_name": "Normandy",
-    "region_hazard_level": ["Floods", "Soil Erosion"],
-    "description": "Building upon the achievements of the INTERREG NSR Building with Nature project, MANABAS COAST aims to pave the way for implementing Nature-based Solutions (NbS) in the North Sea region. Co-funded by the European Union, the project involves collaboration among partners who were engaged in the Building with Nature initiative. MANABAS COAST is scheduled to run from 2022 to 2027. (https://www.interregnorthsea.eu/manabas-coast)",
-    "geographic_extent": [
-      [
-        "FR",
-        "FRD",
-        "FRD1",
-        "FRD11",
-        "FRD112"
-      ]
-    ],
-    
-    "solution_type": ["Nature Based Solutions and Ecosystem-based Approaches"],
-    "solution_goals": [
-      1.1,
-      1.2
-    ],
-    "ecosystem_service": [
-      [ "Flood Protection",
-        "Microclimate Regulation",
-        "Maintenance of Nursery Population and Habitat"
-  
-      ],
-      [],
-      ["Education and Information"]
-
-    ],
-    "project_affiliation" : "Non-RESIST",
-    "solution_status" : "In Development",
-    "data_categories": ["Meteorological geographical features", "Elevation"],
-    "data": [
-        {
-          "type": "Meteorological data",
-          "format": "Numeric (CSV)",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://meteo.data.gouv.fr/"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "API",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://portail-api.meteofrance.fr/web/en/"
-        },
-        {
-          "type": "Climate data",
-          "format": "Numeric",
-          "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
-          "contact":"Via contact form",
-          "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
-        },
-        {
-          "type": "Digital Elevation Model",
-          "format": "Digital (Raster)",
-          "provider": "IGN (National Institute of Geographic and Forest Information)",
-          "contact":"Via contact form",
-          "link": "https://geoservices.ign.fr/rgealti"
-        }
-      ],
-      "tools_platforms": [
-        [],
-        [],
-        ["Support program"],
-        []
-        ],
-    "tools": [
       {
-        "name": "SfN (Nature-based Solution) guide",
-        "description": "This guide provides a concise overview of regulatory, planning, financial, and implementation tools available for communities to undertake Nature-based Solution projects in water management. It identifies water stakeholders for community engagement and highlights existing resources.",
-        "contact":"Via contact form",
-        "link": "https://www.partenariat-francais-eau.fr/wp-content/uploads/2021/03/PFE_SFNsimple.pdf"
+        "type": "Climate data",
+        "format": "Numeric",
+        "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
+        "contact": "Via contact form",
+        "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
       },
       {
-        "name": "Norman Coastline, Tomorrow’s Water in Normandy, Territorial Strategy and Climate",
-        "description": "Concrete support program launched after the adoption of the action plan by the Regional Council in July 2023.",
-        "contact":"Via contact form",
-        "link": ""
+        "type": "Meteorological data",
+        "format": "Numeric (CSV)",
+        "provider": "Météo-France",
+        "contact": "Via contact form",
+        "link": "https://meteo.data.gouv.fr/"
+      },
+      {
+        "type": "Meteorological data",
+        "format": "API",
+        "provider": "Météo-France",
+        "contact": "Via contact form",
+        "link": "https://portail-api.meteofrance.fr/web/en/"
+      },
+      {
+        "type": "Public data (buildings, roads)",
+        "format": "Vector (SHP)",
+        "provider": "IGN (National Institute of Geographic and Forest Information)",
+        "contact": "Via contact form",
+        "link": "https://geoservices.ign.fr/bdtopo/"
+      },
+      {
+        "type": "Digital Elevation Model",
+        "format": "Digital (Raster)",
+        "provider": "IGN (National Institute of Geographic and Forest Information)",
+        "contact": "Via contact form",
+        "link": "https://geoservices.ign.fr/rgealti"
       }
-
-
+    ],
+    "tools_platforms": [
+      [],
+      [],
+      [
+        "Support program"
+      ],
+      []
+    ],
+    "tools": [
+      {
+        "name": "ADAPTO, ADAPTO+ projects",
+        "description": "The website offers concise yet comprehensive details on the ADAPTO project and its successor, the ADAPTO+ project. This includes many resources related to both projects and demonstration sites descriptions all over France, including the Orne Estuary, Val-de-Saire, the Dragey Dunes / Claire-Douve Marshes locations.",
+        "contact": "Via contact form",
+        "link": "https://lifeadaptoplus.eu/fr/"
+      },
+      {
+        "name": "MANABAS COAST",
+        "description": "The website offers concise yet comprehensive details on the MANABAS Coast project. This includes many resources related to the project and demonstration sites descriptions all over Europe, including the Orne Estuary.",
+        "contact": "Via contact form",
+        "link": "https://www.interregnorthsea.eu/manabas-coast/about-us"
+      }
     ]
   },
   {
     "_id": {
-        "$oid": "22"
+      "$oid": "21"
     },
-    "solution_name":"LIFE ARTISAN Project",
-    "pilot_name":"Community of communes Cingal-Suisse Normandy",
+    "solution_name": "Climate change adaptation in coastal areas: Val-de-Saire",
+    "pilot_name": "Val-de-Saire",
     "region_name": "Normandy",
-    "region_hazard_level": ["Floods", "Soil Erosion"],
-    "description": "The ARTISAN Life Project, led by the French Office for Biodiversity and funded by the European Commission, aims to demonstrate and enhance the potential of Nature-based Adaptation Solutions (SafN). Over an 8-year period, the project will implement nearly a hundred actions to create a framework conducive to deploying SafN at all scales. It includes a demonstrator program with pilot sites across diverse territories, regional networks to involve local stakeholders, a national network of actors, and resources development for SafN implementation. (https://www.ofb.gouv.fr/le-projet-life-integre-artisan)",
+    "region_hazard_level": [
+      "Floods",
+      "Soil Erosion"
+    ],
+    "description": "This initiative delves into strategies addressing climate change effects on coastal areas, such as rising sea levels and more frequent extreme weather occurrences. It is led by the Conservatoire du littoral and receives support from the European Union via the LIFE programme (ADAPTO, ADAPTO+).",
+    "geographic_extent": [["FR", "FRD", "FRD1", "FRD12", "FRD122"]],
+    "solution_type": [
+      "Nature Based Solutions and Ecosystem-based Approaches"
+    ],
+    "solution_goals": [
+      1.1,
+      2.1,
+      2.2,
+      3.4
+    ],
+    "ecosystem_service": [
+      [
+        "Flood Protection",
+        "Maintenance of Nursery Population and Habitat",
+        "Coastal Protection",
+        "Microclimate Regulation"
+      ],
+      [],
+      []
+    ],
+    "project_affiliation": "Non-RESIST",
+    "solution_status": "In Development",
+    "data_categories": [
+      "Hydrography",
+      "Transport networks",
+      "Meteorological geographical features",
+      "Buildings",
+      "Elevation"
+    ],
+    "data": [
+      {
+        "type": "Climate data",
+        "format": "Numeric",
+        "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
+        "contact": "Via contact form",
+        "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
+      },
+      {
+        "type": "Meteorological data",
+        "format": "Numeric (CSV)",
+        "provider": "Météo-France",
+        "contact": "Via contact form",
+        "link": "https://meteo.data.gouv.fr/"
+      },
+      {
+        "type": "Meteorological data",
+        "format": "API",
+        "provider": "Météo-France",
+        "contact": "Via contact form",
+        "link": "https://portail-api.meteofrance.fr/web/en/"
+      },
+      {
+        "type": "Public data (buildings, roads)",
+        "format": "Vector (SHP)",
+        "provider": "IGN (National Institute of Geographic and Forest Information)",
+        "contact": "Via contact form",
+        "link": "https://geoservices.ign.fr/bdtopo/"
+      },
+      {
+        "type": "Digital Elevation Model",
+        "format": "Digital (Raster)",
+        "provider": "IGN (National Institute of Geographic and Forest Information)",
+        "contact": "Via contact form",
+        "link": "https://geoservices.ign.fr/rgealti"
+      }
+    ],
+    "tools_platforms": [
+      [],
+      [],
+      [
+        "Support program"
+      ],
+      []
+    ],
+    "tools": [
+      {
+        "name": "ADAPTO, ADAPTO+ projects",
+        "description": "The website offers concise yet comprehensive details on the ADAPTO project and its successor, the ADAPTO+ project. This includes many resources related to both projects and demonstration sites descriptions all over France, including the Orne Estuary, Val-de-Saire, the Dragey Dunes / Claire-Douve Marshes locations.",
+        "contact": "Via contact form",
+        "link": "https://lifeadaptoplus.eu/fr/"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "106"
+    },
+    "solution_name": "Climate change adaptation in coastal areas: Dragey Dunes / Claire-Douve Marshes",
+    "pilot_name": "Dragey Dunes / Claire-Douve Marshes",
+    "region_name": "Normandy",
+    "region_hazard_level": [
+      "Floods",
+      "Soil Erosion"
+    ],
+    "description": "This initiative delves into strategies addressing climate change effects on coastal areas, such as rising sea levels and more frequent extreme weather occurrences. It is led by the Conservatoire du littoral and receives support from the European Union via the LIFE programme (ADAPTO, ADAPTO+).",
+    "geographic_extent": [["FR", "FRD", "FRD1", "FRD12", "FRD123"]],
+    "solution_type": [
+      "Nature Based Solutions and Ecosystem-based Approaches"
+    ],
+    "solution_goals": [
+      1.1,
+      2.1,
+      2.2,
+      3.4
+    ],
+    "ecosystem_service": [
+      [
+        "Flood Protection",
+        "Maintenance of Nursery Population and Habitat",
+        "Coastal Protection",
+        "Microclimate Regulation"
+      ],
+      [],
+      []
+    ],
+    "project_affiliation": "Non-RESIST",
+    "solution_status": "In Development",
+    "data_categories": [
+      "Hydrography",
+      "Transport networks",
+      "Meteorological geographical features",
+      "Buildings",
+      "Elevation"
+    ],
+    "data": [
+      {
+        "type": "Climate data",
+        "format": "Numeric",
+        "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
+        "contact": "Via contact form",
+        "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
+      },
+      {
+        "type": "Meteorological data",
+        "format": "Numeric (CSV)",
+        "provider": "Météo-France",
+        "contact": "Via contact form",
+        "link": "https://meteo.data.gouv.fr/"
+      },
+      {
+        "type": "Meteorological data",
+        "format": "API",
+        "provider": "Météo-France",
+        "contact": "Via contact form",
+        "link": "https://portail-api.meteofrance.fr/web/en/"
+      },
+      {
+        "type": "Public data (buildings, roads)",
+        "format": "Vector (SHP)",
+        "provider": "IGN (National Institute of Geographic and Forest Information)",
+        "contact": "Via contact form",
+        "link": "https://geoservices.ign.fr/bdtopo/"
+      },
+      {
+        "type": "Digital Elevation Model",
+        "format": "Digital (Raster)",
+        "provider": "IGN (National Institute of Geographic and Forest Information)",
+        "contact": "Via contact form",
+        "link": "https://geoservices.ign.fr/rgealti"
+      }
+    ],
+    "tools_platforms": [
+      [],
+      [],
+      [
+        "Support program"
+      ],
+      []
+    ],
+    "tools": [
+      {
+        "name": "ADAPTO, ADAPTO+ projects",
+        "description": "The website offers concise yet comprehensive details on the ADAPTO project and its successor, the ADAPTO+ project. This includes many resources related to both projects and demonstration sites descriptions all over France, including the Orne Estuary, Val-de-Saire, the Dragey Dunes / Claire-Douve Marshes locations.",
+        "contact": "Via contact form",
+        "link": "https://lifeadaptoplus.eu/fr/"
+      }
+    ]
+  },
+  {
+    "_id": {
+      "$oid": "22"
+    },
+    "solution_name": "Resilient bocage in Normandy",
+    "pilot_name": "Community of communes Cingal-Suisse Normandy",
+    "region_name": "Normandy",
+    "region_hazard_level": [
+      "Floods",
+      "Soil Erosion"
+    ],
+    "description": "This project is part of the ARTISAN Life Project, led by the French Office for Biodiversity and funded by the European Commission, which aims to demonstrate and enhance the potential of Nature-based Adaptation Solutions (SafN). Over an 8-year period, the project will implement nearly a hundred actions to create a framework for the deployment of NbS at all scales.",
     "geographic_extent": [
       [
         "FR",
@@ -2360,71 +2460,90 @@
         "FRD113"
       ]
     ],
-    
-    "solution_type": ["Nature Based Solutions and Ecosystem-based Approaches"],
+    "solution_type": [
+      "Nature Based Solutions and Ecosystem-based Approaches"
+    ],
     "solution_goals": [
+      1.1,
       2.1,
-      2.2,
       2.3,
-      3.3
+      3.1,
+      3.3,
+      4.2,
+      5.2
     ],
     "ecosystem_service": [
-      [ "Microclimate Regulation",
-        "Maintenance of Nursery Population and Habitat"
-  
+      [
+        "Maintenance of Nursery Population and Habitat",
+        "Microclimate Regulation"
       ],
       [],
-      ["Education and Information"]
-
+      [
+        "Education and Information"
+      ]
     ],
-    "project_affiliation" : "Non-RESIST",
-    "solution_status" : "In Development",
-    "data_categories": ["Hydrography","Meteorological geographical features"],
+    "project_affiliation": "Non-RESIST",
+    "solution_status": "Implemented",
+    "data_categories": [
+      "Hydrography",
+      "Transport networks",
+      "Meteorological geographical features",
+      "Buildings",
+      "Elevation"
+    ],
     "data": [
-        {
-          "type": "Meteorological data",
-          "format": "Numeric (CSV)",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://meteo.data.gouv.fr/"
-        },
-        {
-          "type": "Meteorological data",
-          "format": "API",
-          "provider": "Météo-France",
-          "contact":"Via contact form",
-          "link": "https://portail-api.meteofrance.fr/web/en/"
-        },
-        {
-          "type": "Climate data",
-          "format": "Numeric",
-          "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
-          "contact":"Via contact form",
-          "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
-        }
-      ],
-      "tools_platforms": [
-        ["Web portal"],
-        [],
-        ["Support program"],
-        []
-        ],
-    "tools": [
       {
-        "name": "OFB Technical Portal",
-        "description": "It provides access to scientific and technical (S&T) resources for professionals involved in biodiversity.",
-        "contact":"Via contact form",
-        "link": "https://professionnels.ofb.fr/en"
+        "type": "Climate data",
+        "format": "Numeric",
+        "provider": "IPSL, CERFACS, CNRM (French climate modelling laboratories)",
+        "contact": "Via contact form",
+        "link": "https://drias-prod.meteo.fr/okapi/accueil/okapiWebDrias/index.jsp?lang=UK"
       },
       {
-        "name": "SfN (Nature-based Solution) guide",
-        "description": "This guide provides a concise overview of regulatory, planning, financial, and implementation tools available for communities to undertake Nature-based Solution projects in water management. It identifies water stakeholders for community engagement and highlights existing resources.",
-        "contact":"Via contact form",
-        "link": "https://www.partenariat-francais-eau.fr/wp-content/uploads/2021/03/PFE_SFNsimple.pdf"
+        "type": "Meteorological data",
+        "format": "Numeric (CSV)",
+        "provider": "Météo-France",
+        "contact": "Via contact form",
+        "link": "https://meteo.data.gouv.fr/"
+      },
+      {
+        "type": "Meteorological data",
+        "format": "API",
+        "provider": "Météo-France",
+        "contact": "Via contact form",
+        "link": "https://portail-api.meteofrance.fr/web/en/"
+      },
+      {
+        "type": "Public data (buildings, roads)",
+        "format": "Vector (SHP)",
+        "provider": "IGN (National Institute of Geographic and Forest Information)",
+        "contact": "Via contact form",
+        "link": "https://geoservices.ign.fr/bdtopo/"
+      },
+      {
+        "type": "Digital Elevation Model",
+        "format": "Digital (Raster)",
+        "provider": "IGN (National Institute of Geographic and Forest Information)",
+        "contact": "Via contact form",
+        "link": "https://geoservices.ign.fr/rgealti"
       }
-
-
-      ]
+    ],
+    "tools_platforms": [
+      [],
+      [],
+      [
+        "Support program"
+      ],
+      []
+    ],
+    "tools": [
+      {
+        "name": "LIFE ARTISAN Project",
+        "description": "The website offers concise yet comprehensive details on the LIFE ARTISAN project. This includes many resources related to the project and demonstration sites descriptions all over France, including the resilient bocage project conducted in Cingal-Suisse Normande.",
+        "contact": "Via contact form",
+        "link": "https://ofb.gouv.fr/life-artisan"
+      }
+    ]
   },
   {
     "_id": {
@@ -2539,7 +2658,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "Planned",
+    "solution_status" : "In Development",
     "data_categories": ["Natural risk zones","Elevation", "Atmospheric conditions", "Environmental monitoring facilities"],
     "data": [
       {
@@ -2669,7 +2788,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "Planned",
+    "solution_status" : "In Development",
     "data_categories": [
       "Natural risk zones",
       "Land cover",
@@ -4134,7 +4253,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "Planned",
+    "solution_status" : "In Development",
     "data_categories": [
       "Land cover",
       "Land use",
@@ -4265,7 +4384,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "Planned",
+    "solution_status" : "In Development",
     "data_categories": [
       "Natural risk zones",
       "Land cover",
@@ -5834,6 +5953,61 @@
   },
   {
     "_id": {
+      "$oid": "105"
+    },
+    "solution_name": "Handbook for Climate Change Adaptation Officials",
+    "pilot_name": "Central Denmark",
+    "region_name": "Central Denmark",
+    "region_hazard_level": [
+      "Floods"
+    ],
+    "description": "A handbook for climate change adaptation (CCA) officials, developed by Central Denmark Region and tailored to the needs of the RESIST twinning regions. It builds on needs-finding interviews with municipal workers and project managers in the twinning regions (RESIST deliverable D3.13).",
+    "geographic_extent": [
+      [
+        "DK",
+        "DK0",
+        "DK04"
+      ]
+    ],
+    "solution_type": [
+      "Knowledge and Behavioural Change",
+      "Governance and Institutional"
+    ],
+    "solution_goals": [
+      2.1,
+      2.5,
+      2.6
+    ],
+    "ecosystem_service": [
+      [],
+      [],
+      [
+        "Education and Information"
+      ]
+    ],
+    "project_affiliation": "RESIST",
+    "solution_status": "In Development",
+    "data_categories": [],
+    "data": [],
+    "tools_platforms": [
+      [
+        "Web portal"
+      ],
+      [],
+      [],
+      []
+    ],
+    "tools": [
+      {
+        "name": "Klimatilpasning.dk",
+        "description": "The Danish portal for Climate Adaptation presents the existing knowledge on climate change and climate change adaptation within a number of areas",
+        "contact": "klimatilpasning@mst.dk",
+        "link": "https://en.klimatilpasning.dk/"
+      }
+    ]
+  },
+  {
+    "_id": {
         "$oid": "50"
     },
     "solution_name": "Climate Tech Tour (CTT)",
@@ -6493,7 +6667,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "Planned",
+    "solution_status" : "In Development",
     "data_categories": ["Hydrography","Meteorological geographical features", "Elevation", "Orthoimagery", "Transport networks", "Land use", "Land cover"],
     "data": [
         {
@@ -7102,7 +7276,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "Planned",
+    "solution_status" : "In Development",
     "data_categories": ["Hydrography","Meteorological geographical features", "Natural risk zones", "Atmospheric conditions", "Geology"],
     "data": [
       {
@@ -7200,7 +7374,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "Planned",
+    "solution_status" : "In Development",
     "data_categories": ["Hydrography","Meteorological geographical features", "Natural risk zones", "Atmospheric conditions", "Geology"],
     "data": [
       {
@@ -7266,7 +7440,7 @@
         "$oid": "65"
     },
     "solution_name": "Guidelines on Hydrological/Hydraulic Modelling & NbS Simulation",
-    "pilot_name": "Zemgales Planosanas Regions",
+    "pilot_name": "Zemgales Planosanas Regions, Iecava river basin, Bauska industrial park",
     "region_name": "Zemgale",
     "region_hazard_level": ["Floods"],
     "description": "This solution provides step-by-step guidance on building and applying coupled hydrological and hydraulic models (HEC-HMS & HEC-RAS) to simulate the effectiveness of Nature-based Solutions (NbS) in mitigating floods. It supports model calibration, validation, and scenario testing under climate change, helping stakeholders make informed decisions on NbS placement and performance.",
@@ -7297,7 +7471,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "Planned",
+    "solution_status" : "In Development",
     "data_categories": ["Hydrography","Meteorological geographical features", "Natural risk zones", "Atmospheric conditions", "Geology"],
     "data": [
       {
@@ -7330,12 +7504,7 @@
       }
 
       ],
-    "tools_platforms": [
-        ["Web map application"],
-        [],
-        [],
-        ["Data portal"]
-        ],
+    "tools_platforms": [["Web map application"], ["Software"], [], ["Data portal"]],
     "tools": [
       {
         "name": "LEGMC (Latvian Environment, Geology and Meteorology Centre)",
@@ -7354,6 +7523,12 @@
         "description": "It is a real-time flood risk information system used for civil defense and territory planning, offering digital cartographic materials to integrate flood risk into planning documents and coordinate flood response actions effectively.",
         "contact":"lvgmc@lvgmc.lv",
         "link": "https://videscentrs.lvgmc.lv/iebuvets/pludu-riska-informacijas-sistema"
+      },
+      {
+        "name": "FLO-2D",
+        "description": "Coupled 1D-2D flood-routing model, used to build the first pluvial flood model of the Bauska industrial park.",
+        "contact": "Via contact form",
+        "link": "https://flo-2d.com/"
       }
 
     ]
@@ -7696,7 +7871,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "In Development",
+    "solution_status" : "Implemented",
     "data_categories": ["Population distribution - demography","Hydrography","Meteorological geographical features", "Natural risk zones", "Elevation","Land use","Land cover","Atmospheric conditions","Transport networks"],
     "data": [
       {
@@ -9137,7 +9312,7 @@
         "$oid": "79"
     },
     "solution_name": "AIGP: Integrated Areas for Landscape Management",
-    "pilot_name": "Contenda farm",
+    "pilot_name": "Herdade da Contenda",
     "region_name": "Baixo Alentejo",
     "region_hazard_level": ["Floods","Droughts", "Wildfire", "Heatwaves"],
     "description": "This solution is a planning and management tool designed to promote the shared use of agroforestry spaces with high fire risk. It combines landscape planning, forest management, and community engagement to enhance resilience to fires, boost natural capital, and support the rural economy. In this region it includssupport for crop reconversion operations (e.g. reconversion to species that are more adapted and resilient to water scarcity and high temperatures such as the arbutus tree) and actions that promote the enhancement and revitalisation of the territory.",
@@ -9308,7 +9483,7 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "In Development",
-    "data_categories": ["Population distribution - demography","Land use","Geology","Elevation","Orthoimagery", "Meteorological geographical features"],
+    "data_categories": ["Population distribution - demography", "Land use", "Geology", "Elevation", "Orthoimagery", "Meteorological geographical features", "Atmospheric conditions"],
     "data": [
       {
         "type": "Statistical Data, Population Data",
@@ -9351,6 +9526,13 @@
         "provider": "ARPA Puglia",
         "contact":"info@arpa.puglia.it",
         "link": "http://www.webgis.arpa.puglia.it/meteo/index.php"
+      },
+      {
+        "type": "Physiological Equivalent Temperature (PET) and Urban Heat Maps",
+        "format": "Raster (high resolution; 10 m air temperature)",
+        "provider": "Meteoblue",
+        "contact": "Via contact form",
+        "link": "https://www.meteoblue.com/"
       }
 
 
@@ -9416,7 +9598,7 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "In Development",
-    "data_categories": ["Population distribution - demography","Land use","Geology","Elevation","Orthoimagery", "Meteorological geographical features"],
+    "data_categories": ["Population distribution - demography", "Land use", "Geology", "Elevation", "Orthoimagery", "Meteorological geographical features", "Atmospheric conditions"],
     "data": [
       {
         "type": "Statistical Data, Population Data",
@@ -9459,6 +9641,13 @@
         "provider": "ARPA Puglia",
         "contact":"info@arpa.puglia.it",
         "link": "http://www.webgis.arpa.puglia.it/meteo/index.php"
+      },
+      {
+        "type": "Physiological Equivalent Temperature (PET) and Urban Heat Maps",
+        "format": "Raster (high resolution; 10 m air temperature)",
+        "provider": "Meteoblue",
+        "contact": "Via contact form",
+        "link": "https://www.meteoblue.com/"
       }
 
 
@@ -10147,7 +10336,7 @@
         "$oid": "88"
     },
     "solution_name": "AIGP: Integrated Areas for Landscape Management",
-    "pilot_name": "Medio Tejo Region, Coimbra Region",
+    "pilot_name": "Médio Tejo (Mação–Queixoperra, Sardoal), Coimbra Region",
     "region_name": "Centro Portugal",
     "region_hazard_level": ["Wildfire"],
     "description": "AIGP, implemented by OIGP, presents an innovative approach to large-scale land management (over 100 hectares) focused on reducing wildfire risks and increasing resilience to climate change. These initiatives include landscape transformation, species conversion, and territorial revitalization, all supported by clear financial and operational frameworks. The responsibility rests with the landowners, complemented by participatory engagement strategies that strengthen governance and support implementation across case study areas in the pilot sites.",
@@ -10970,7 +11159,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "In Development",
+    "solution_status" : "Discontinued",
     "data_categories": ["Land cover", "Meteorological geographical features", "Population distribution - demography"],
     "data": [
       {
@@ -11399,7 +11588,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "In Development",
+    "solution_status" : "Discontinued",
     "data_categories": ["Land cover","Meteorological geographical features", "Orthoimagery", "Transport networks", "Hydrography", "Population distribution - demography", "Atmospheric conditions"],
     "data": [
       {
@@ -11520,7 +11709,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "In Development",
+    "solution_status" : "Discontinued",
     "data_categories": ["Meteorological geographical features", "Orthoimagery", "Transport networks", "Hydrography", "Atmospheric conditions"],
     "data": [
       {

@@ -42,7 +42,7 @@ export class OptionsService {
     Planned: false,
     Proposed: false,
     Pilot: false,
-    Deprecated: false
+    Discontinued: false
  };
 
   

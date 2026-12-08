@@ -28211,6 +28211,94 @@
             "geometry": {
                 "type": "Point",
                 "coordinates": [
+                    0.28875,
+                    49.40125
+                ]
+            },
+            "properties": {
+                "NUTS_ID": "FRD114",
+                "LEVL_CODE": 3,
+                "CNTR_CODE": "FR",
+                "NAME_LATN": "Ablon",
+                "NUTS_NAME": "Ablon",
+                "MOUNT_TYPE": 4,
+                "URBN_TYPE": 3,
+                "COAST_TYPE": 3,
+                "FID": "FRD114"
+            },
+            "id": "FRD114"
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -1.2883784,
+                    49.6872264
+                ]
+            },
+            "properties": {
+                "NUTS_ID": "FRD122",
+                "LEVL_CODE": 3,
+                "CNTR_CODE": "FR",
+                "NAME_LATN": "Val-de-Saire",
+                "NUTS_NAME": "Val-de-Saire",
+                "MOUNT_TYPE": 4,
+                "URBN_TYPE": 3,
+                "COAST_TYPE": 3,
+                "FID": "FRD122"
+            },
+            "id": "FRD122"
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    -1.513741,
+                    48.7297895
+                ]
+            },
+            "properties": {
+                "NUTS_ID": "FRD123",
+                "LEVL_CODE": 3,
+                "CNTR_CODE": "FR",
+                "NAME_LATN": "Dragey Dunes / Claire-Douve Marshes",
+                "NUTS_NAME": "Dragey Dunes / Claire-Douve Marshes",
+                "MOUNT_TYPE": 4,
+                "URBN_TYPE": 3,
+                "COAST_TYPE": 3,
+                "FID": "FRD123"
+            },
+            "id": "FRD123"
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    1.20625,
+                    49.25125
+                ]
+            },
+            "properties": {
+                "NUTS_ID": "FRD211",
+                "LEVL_CODE": 3,
+                "CNTR_CODE": "FR",
+                "NAME_LATN": "Pâtures wetland (Le Vaudreuil)",
+                "NUTS_NAME": "Pâtures wetland (Le Vaudreuil)",
+                "MOUNT_TYPE": 4,
+                "URBN_TYPE": 3,
+                "COAST_TYPE": 3,
+                "FID": "FRD211"
+            },
+            "id": "FRD211"
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
                     -0.4745541,
                     48.9842352
                 ]

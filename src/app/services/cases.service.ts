@@ -193,7 +193,7 @@ export class CasesService {
       Planned: 0,
       Proposed: 0,
       Pilot: 0,
-      Deprecated: 0
+      Discontinued: 0
     },
 
 
@@ -442,8 +442,8 @@ this.addMarkersCollection();
         this.solutionStatusFilter = 'Proposed';
       } else if (this.tas.solutionStatus.Pilot) {
         this.solutionStatusFilter = 'Pilot';
-      } else if (this.tas.solutionStatus.Deprecated) {
-        this.solutionStatusFilter = 'Deprecated';
+      } else if (this.tas.solutionStatus.Discontinued) {
+        this.solutionStatusFilter = 'Discontinued';
       }
     } else {
       this.tas.solutionStatus.Implemented = (status === 'Implemented');
@@ -451,7 +451,7 @@ this.addMarkersCollection();
       this.tas.solutionStatus.Planned = (status === 'Planned');
       this.tas.solutionStatus.Proposed = (status === 'Proposed');
       this.tas.solutionStatus.Pilot = (status === 'Pilot');
-      this.tas.solutionStatus.Deprecated = (status === 'Deprecated');
+      this.tas.solutionStatus.Discontinued = (status === 'Discontinued');
       
       this.solutionStatusFilter = status;
     }
@@ -1247,7 +1247,7 @@ return toFilter;
         Planned: 0,
         Proposed: 0,
         Pilot: 0,
-        Deprecated: 0
+        Discontinued: 0
       };
 
 
@@ -1590,8 +1590,8 @@ return toFilter;
         this.resultCases.solutionStatus.Proposed++;
       } else if (c.solution_status === 'Pilot') {
         this.resultCases.solutionStatus.Pilot++;
-      } else if (c.solution_status === 'Deprecated') {
-        this.resultCases.solutionStatus.Deprecated++;
+      } else if (c.solution_status === 'Discontinued') {
+        this.resultCases.solutionStatus.Discontinued++;
       }
     });
 

@@ -67,7 +67,7 @@ export class FiltersMenuComponent implements OnInit, AfterViewInit {
     this.tas.solutionStatus.Planned = false;
     this.tas.solutionStatus.Proposed = false;
     this.tas.solutionStatus.Pilot = false;
-    this.tas.solutionStatus.Deprecated = false;
+    this.tas.solutionStatus.Discontinued = false;
     this.cs.resetMapView.next(true);
 
     // The "All" radio buttons are not bound to the model, so tick them again by hand.
@@ -432,8 +432,8 @@ export class FiltersMenuComponent implements OnInit, AfterViewInit {
             'value': this.cs.listCounts.solutionStatus.Pilot
           },
           {
-            'name': 'Deprecated',
-            'value': this.cs.listCounts.solutionStatus.Deprecated
+            'name': 'Discontinued',
+            'value': this.cs.listCounts.solutionStatus.Discontinued
           }
         ]
       }
@@ -707,8 +707,8 @@ export class FiltersMenuComponent implements OnInit, AfterViewInit {
               'value': this.cs.listCounts.solutionStatus.Pilot
             },
             {
-              'name': 'Deprecated',
-              'value': this.cs.listCounts.solutionStatus.Deprecated
+              'name': 'Discontinued',
+              'value': this.cs.listCounts.solutionStatus.Discontinued
             }
           ]
         }
@@ -1039,8 +1039,8 @@ export class FiltersMenuComponent implements OnInit, AfterViewInit {
       params += 'solutionStatus.Proposed&';
     } else if (this.tas.solutionStatus.Pilot) {
       params += 'solutionStatus.Pilot&';
-    } else if (this.tas.solutionStatus.Deprecated) {
-      params += 'solutionStatus.Deprecated&';
+    } else if (this.tas.solutionStatus.Discontinued) {
+      params += 'solutionStatus.Discontinued&';
     }
 
 
