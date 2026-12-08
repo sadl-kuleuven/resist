@@ -11,15 +11,43 @@
     margin-top: -15px;
     margin-left: 10px;
 }
+/* Clear all filters button: full width, light blue; solid blue on hover; paler when nothing to clear */
 .btn-custom {
-    background-color: #a6cef5; 
-    border-color: #004488; 
-    color: #090909; 
+    display: block;
+    width: 100%;
+    padding: 9px 12px;
+    margin-top: 10px;
+    background-color: #a6cef5;
+    border: 1px solid #1f6fc5;
+    border-radius: 6px;
+    color: #0b3d75;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
 }
-
-.btn-custom:hover {
-    background-color: #063a72; /* Change this hex code to a darker shade for hover effect */
-    border-color: #003366; /* Set hover border color if needed */
+.btn-custom:hover:not(:disabled) {
+    background-color: #1f6fc5;
+    border-color: #1f6fc5;
+    color: #fff;
+}
+.btn-custom:disabled {
+    background-color: #e3effb;
+    border-color: #b9d5f2;
+    color: #6b8fb8;
+    opacity: 1;
+    cursor: default;
+}
+.btn-custom .filter-count {
+    display: inline-block;
+    min-width: 18px;
+    margin-left: 6px;
+    padding: 0 5px;
+    border-radius: 9px;
+    background-color: #d62b2b;
+    color: #fff;
+    font-size: 11px;
+    line-height: 18px;
+    text-align: center;
 }
 
 .smaller-text {
@@ -77,6 +105,7 @@
 .color14{
     color:#c5d4d7;
 }
+
 
 
 

@@ -111,7 +111,7 @@ export class OptionsService {
     { name: 'Species distribution', active: false, icon: 'globe', result: 'd31', class: 'color11' },
     { name: 'Sea regions', active: false, icon: 'map', result: 'd32', class: 'color12' },
     { name: 'Statistical units', active: false, icon: 'bar-chart', result: 'd33', class: 'color13' },
-    { name: 'Utility and governmental servicess', active: false, icon: 'circle-o', result: 'd34', class: 'color14' }
+    { name: 'Utility and governmental services', active: false, icon: 'circle-o', result: 'd34', class: 'color14' }
   
   ];
 

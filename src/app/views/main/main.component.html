@@ -3,302 +3,46 @@
     <div class="container-fluid">
 
         <div class="row resist-header">
-            <div class="col-md-10">
-                <br>
-                <h3 style="margin-bottom: 5px;font-size: 2.2em;">
-                    <span style="font-weight: bold;color: #444;">
-                        InnoAdapt –
-                        </span>
-                        <span style=" color: #0056b3;">
-                         <a href="https://resist-project.eu/" target="_blank" rel="noopener noreferrer" style="text-decoration: none; font-weight: bold; color: inherit;">
-                            RESIST
-                        </a>
-                    </span>
-                    <span style="font-weight: normal; color: #444;">
-                    Platform for Climate Change Adaptation Solutions
-                    </span>
-                </h3>
-                    <p style="font-size: 1.8em; color: #555; margin-top: 0; margin-bottom: 0;">
-                         Solutions, Data, and Tools
-                    </p>
-                
-               
+            <div class="col-lg-8">
+                <h1 class="app-title">
+                    <span class="app-name">InnoAdapt</span>
+                    <span class="app-dot">·</span>
+                    <a class="app-resist" href="https://resist-project.eu/" target="_blank" rel="noopener noreferrer"
+                        ngbTooltip="Visit the RESIST project website (opens in a new tab)" placement="bottom">RESIST</a>
+                    <span class="app-rest">Platform for Climate Change Adaptation Solutions</span>
+                </h1>
+                <p class="app-subtitle">Explore climate change adaptation <b>solutions</b>, together with the <b>data</b> and <b>tools</b> behind them.</p>
             </div>
-            <div class="col-md-2 text-right" style="margin-top: 40px !important;">
-                <ng-template #tipContent>
-                    Choose format to download current selection of cases:
-                    <br>
-                    <b>
-                        <a href="#" (click)="dowloadCasesCSV()">CSV</a> &nbsp;&nbsp;&nbsp;
-                        <a href="#" (click)="dowloadCasesJSON()">JSON</a>
-                    </b>
-                </ng-template>
-                <h6>
-                    <a href="#" triggers="click" [autoClose]="'inside'" [ngbTooltip]="tipContent"><i class="fa fa-download x-large"> </i>
-                    </a>
-                    <a href="#" (click)="shareState()" [ngbTooltip]="tooltipMsg"><i class="fa fa-share-alt x-large">
-                        </i> </a>
-                    <a href="#" (click)="openModalAbout(contentAbout)" ngbTooltip="More Information about this tool"><i class="fa fa-info-circle x-large"> </i> </a>
-                </h6>
-                <span *ngIf="showCopiedMsg" style="margin-right: 5px; color: #128570"><b> Copied! </b></span>
-                <span *ngIf="showDownloadMsg" style="margin-right: 5px; color: #128570"><b> Check your downloads folder!
-                    </b></span>
-
+            <div class="col-lg-4 text-right app-actions">
+                <!-- Download / Share / About: labelled buttons -->
+                <div class="app-btns">
+                    <div ngbDropdown placement="bottom-right bottom-left bottom" class="d-inline-block">
+                        <button type="button" class="app-btn" ngbDropdownToggle
+                            [attr.aria-label]="cs.selectedCase ? 'Download the selected solution' : 'Download the solutions in the current list'">
+                            <i class="fa fa-download"></i> Download
+                        </button>
+                        <div ngbDropdownMenu class="app-menu">
+                            <div class="app-menu-note">{{ cs.selectedCase ? 'The selected solution' : 'All ' + (cs.filteredCases?.length || 0) + ' solutions in the current list' }}</div>
+                            <button ngbDropdownItem type="button" (click)="dowloadCasesCSV()"><i class="fa fa-file-excel-o"></i> CSV <span>for Excel</span></button>
+                            <button ngbDropdownItem type="button" (click)="dowloadCasesJSON()"><i class="fa fa-file-code-o"></i> JSON <span>for developers</span></button>
+                        </div>
+                    </div>
+                    <button type="button" class="app-btn" (click)="shareState()" placement="bottom"
+                        ngbTooltip="Copy a link to this view (filters, map and selected solution)">
+                        <i class="fa" [class.fa-share-alt]="!showCopiedMsg" [class.fa-check]="showCopiedMsg"></i> {{ showCopiedMsg ? 'Link copied' : 'Share' }}
+                    </button>
+                    <button type="button" class="app-btn" (click)="openModalAbout(contentAbout)" placement="bottom"
+                        ngbTooltip="About this platform">
+                        <i class="fa fa-info-circle"></i> About
+                    </button>
+                </div>
+                <div *ngIf="showDownloadMsg" class="app-msg"><i class="fa fa-check"></i> Check your downloads folder</div>
             </div>
         </div>
 
         
         <div class="row">
-            <div *ngIf="cs.selectedCase"
-                [ngClass]="!pinnedCase ? 'col-md-10 offset-md-1 card' : 'col-md-5 offset-md-1 card'">
-                <div class="card-body">
-                    <!-- Tabbed interface -->
-                    <ul class="nav nav-tabs" id="myTab" role="tablist">
-                        <li class="nav-item">
-                            <a class="nav-link active" id="solution-tab" data-toggle="tab" href="#solution" role="tab" aria-controls="solution" aria-selected="true">Solution Details</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" id="data-tab" data-toggle="tab" href="#data" role="tab" aria-controls="data" aria-selected="false">Data Information</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" id="tools-tab" data-toggle="tab" href="#tools" role="tab" aria-controls="tools" aria-selected="false">Tools/Platforms Information</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" id="delineation-tab" data-toggle="tab" href="#delineation" role="tab" aria-controls="delineation" aria-selected="false">View Delineation</a>
-                        </li>
-                    </ul>
-
-                    <!-- Tab content sections -->
-                    <!-- Solution Details Tab Content -->
-                    <div class="tab-content" id="myTabContent">
-                        <div class="tab-pane fade show active" id="solution" role="tabpanel" aria-labelledby="solution-tab">
-                            <!-- Close and Pin Buttons -->
-                            <button type="button" class="btn btn-outline-default btn-sm float-right"
-                                (click)="cs.selectedCase = null; updateMarkerSel(); selectedIndex = -1" placement="bottom"
-                                ngbTooltip="Close this item.">
-                                <i class="fa fa-times" aria-hidden="true"></i>
-                            </button>
-                            <button type="button" class="btn btn-outline-default btn-sm float-right"
-                                (click)="openModalWarning(contentWarning);" placement="bottom"
-                                ngbTooltip="Pin this item.">
-                                <i class="fa fa-thumb-tack" aria-hidden="true"></i>
-                            </button>
-                    
-                            <!-- Title -->
-                            <div class="tim-title">
-                                <h3>{{cs.selectedCase.solution_name}}</h3>
-                            </div>
-                    
-                            <!-- Pilot and Region Information -->
-                            <p *ngIf="cs.selectedCase.project_affiliation || cs.selectedCase.solution_status" class="data-label">
-                                {{cs.selectedCase.project_affiliation}}
-                                <span *ngIf="cs.selectedCase.solution_status"> ({{cs.selectedCase.solution_status}})</span>
-                            </p>
-                            <p *ngIf="cs.selectedCase.pilot_name" class="text-left">Pilot: {{cs.selectedCase.pilot_name}}</p>
-                            <p *ngIf="cs.selectedCase.region_name" class="text-left">Region: {{cs.selectedCase.region_name}}</p>
-                            <p *ngIf="cs.selectedCase.region_hazard_level" class="data-label">Region-specific hazard: {{cs.selectedCase.region_hazard_level}}</p>
-                            
-                    
-                            <!-- Region-specific Hazard 
-                            <p *ngIf="cs.selectedCase.region_hazard_level === 1" class="data-label">Region-specific hazard: Floods</p>
-                            <p *ngIf="cs.selectedCase.region_hazard_level === 2" class="data-label">Region-specific hazard: Droughts</p>
-                            <p *ngIf="cs.selectedCase.region_hazard_level === 3" class="data-label">Region-specific hazard: Wildfire</p>
-                            <p *ngIf="cs.selectedCase.region_hazard_level === 4" class="data-label">Region-specific hazard: Heatwaves</p>
-                            <p *ngIf="cs.selectedCase.region_hazard_level === 5" class="data-label">Region-specific hazard: Soil Erosion</p>
-                            
-
-                            <p *ngIf="cs.selectedCase.region_hazard_level.length > 0" class="label-description">Region-specific hazard</p>
-                            <span *ngFor="let haz of cs.selectedCase.region_hazard_level">
-                                <span placement="bottom" class="label label-icon label-warning">
-                                      <i class="fa fa-{{iconsHazard[haz]}}"></i>{{haz}}
-                                </span>
-                            </span>
--->
-                            
-                            <!-- Description -->
-                            <p *ngIf="collapseSelDesc" style="white-space: break-spaces;">
-                                {{cs.selectedCase.description | slice:0:150}} [...]
-                                <a href="#" (click)="collapseSelDesc = !collapseSelDesc">Show more</a>
-                            </p>
-                            <p *ngIf="!collapseSelDesc" style="white-space: break-spaces;">
-                                {{cs.selectedCase.description}}
-                                <a href="#" (click)="collapseSelDesc = !collapseSelDesc">Show less</a>
-                            </p>
-                            <br>
-
-                            <p *ngIf="cs.selectedCase.solution_type?.length" class="text-right data-label">
-                                <strong>Solution Type:</strong>
-                                <span *ngFor="let type of cs.selectedCase.solution_type; let i = index">
-                                  {{type | titlecase}}{{i < cs.selectedCase.solution_type.length - 1 ? ', ' : ''}}
-                                </span>
-                              </p>
-                            
-                            <span *ngIf="collapseLocSelDesc">
-                                <p *ngFor="let extent of cs.selectedCase.geographic_extent | slice:0:3" class="text-right text-muted">
-                                    <span *ngFor="let item of extent">
-                                        <span *ngIf="item.length == 2">
-                                            {{ns.nuts0GeometryHash[item].properties.NAME_LATN}}
-                                        </span>
-                                        <span *ngIf="ns.nuts1GeometryHash[item]">, </span>
-                                        <span *ngIf="item.length == 3">
-                                            {{ns.nuts1GeometryHash[item].properties.NAME_LATN}}
-                                        </span>
-                                        <span *ngIf="ns.nuts2GeometryHash[item]">, </span>
-                                        <span *ngIf="item.length == 4">
-                                            {{ns.nuts2GeometryHash[item].properties.NAME_LATN}}
-                                        </span>
-                                        <span *ngIf="ns.nuts3GeometryHash[item]">, </span>
-                                        <span *ngIf="item.length == 5">
-                                            {{ns.nuts3GeometryHash[item].properties.NAME_LATN}}
-                                        </span>
-                                        <span *ngIf="ns.lauNamesHash[item.trim()]">, </span>
-                                        <span *ngIf="item.length > 5">
-                                            {{ns.lauNamesHash[item.trim()]}}
-                                        </span>
-                                    </span>
-                                </p>
-                                <p class="text-right">
-                                    <a *ngIf="cs.selectedCase.geographic_extent.length > 2" href="#" (click)="collapseLocSelDesc = !collapseLocSelDesc">
-                                        Show more
-                                    </a>
-                                </p>
-                            </span>
-
-                            <span *ngIf="!collapseLocSelDesc">
-                                <p *ngFor="let extent of cs.selectedCase.geographic_extent" class="text-right text-muted">
-                                    <span *ngFor="let item of extent">
-                                        <span *ngIf="item.length == 2">
-                                            {{ns.nuts0GeometryHash[item].properties.NAME_LATN}}
-                                        </span>
-                                        <span *ngIf="ns.nuts1GeometryHash[item]">, </span>
-                                        <span *ngIf="item.length == 3">
-                                            {{ns.nuts1GeometryHash[item].properties.NAME_LATN}}
-                                        </span>
-                                        <span *ngIf="ns.nuts2GeometryHash[item]">, </span>
-                                        <span *ngIf="item.length == 4">
-                                            {{ns.nuts2GeometryHash[item].properties.NAME_LATN}}
-                                        </span>
-                                        <span *ngIf="ns.nuts3GeometryHash[item]">, </span>
-                                        <span *ngIf="item.length == 5">
-                                            {{ns.nuts3GeometryHash[item].properties.NAME_LATN}}
-                                        </span>
-                                        <span *ngIf="ns.lauNamesHash[item.trim()]">, </span>
-                                        <span *ngIf="item.length > 5">
-                                            {{ns.lauNamesHash[item.trim()]}}
-                                        </span>
-                                    </span>
-                                </p>
-                                <p class="text-right">
-                                    <a href="#" (click)="collapseLocSelDesc = !collapseLocSelDesc" class="text-right">Show less</a>
-                                </p>
-                            </span>
-                            
-                            <!-- Solution Goals -->
-                            <p *ngIf="cs.selectedCase.solution_goals && cs.selectedCase.solution_goals.length > 0" class="label-description">
-                                Solution Goals
-                            </p>
-                            <span *ngFor="let sol of cs.selectedCase.solution_goals">
-                                <span placement="bottom" class="label label-icon label-warning">
-                                    {{sol}} - {{tas.solutionGoalExpanded[sol.toString()]}}
-                                </span>
-                            </span>
-                            
-                            <!-- Supported Ecosystem Services -->
-                            <p class="label-description">Supported Ecosystem Services</p>
-                            <span *ngFor="let eco of cs.selectedCase.ecosystem_service[0]" class="label label-secondary">REG/{{eco}}</span>
-                            <span *ngFor="let eco of cs.selectedCase.ecosystem_service[1]" class="label label-secondary">PRO/{{eco}}</span>
-                            <span *ngFor="let eco of cs.selectedCase.ecosystem_service[2]" class="label label-secondary">CUL/{{eco}}</span>
-
-                            
-                             <!-- Tools/Platforms -->
-                            <p class="label-description">Tools/Platforms</p>
-                            <span *ngFor="let too of cs.selectedCase.tools_platforms[0]" class="label label-secondary">MAP/{{too}}</span>
-                            <span *ngFor="let too of cs.selectedCase.tools_platforms[1]" class="label label-secondary">SOFT/{{too}}</span>
-                            <span *ngFor="let too of cs.selectedCase.tools_platforms[2]" class="label label-secondary">PLAN/{{too}}</span>
-                            <span *ngFor="let too of cs.selectedCase.tools_platforms[3]" class="label label-secondary">DATA/{{too}}</span>
-
-                            <!-- Data Categories -->
-                            <p *ngIf="cs.selectedCase.data_categories.length > 0" class="label-description">Data Categories</p>
-                            <span *ngFor="let dat of cs.selectedCase.data_categories">
-                                <span placement="bottom" class="label label-icon label-warning">
-                                      <i class="fa fa-{{iconsData[dat]}}"></i>{{dat}}
-                                </span>
-                            </span>
-                        </div>
-                      
-
-
-
-                       
-
-                        
-                    
-                        <!-- Data tab -->
-                        <div class="tab-pane fade show active" id="data" role="tabpanel" aria-labelledby="data-tab">
-                            <!-- Data table -->
-                            <div *ngIf="cs.selectedCase?.data">
-                                <h4>Data Information</h4>
-                                <table class="table table-bordered">
-                                    <thead>
-                                        <tr>
-                                            <th>Data Type</th>
-                                            <th>Format</th>
-                                            <th>Data Source Providers</th>
-                                            <th>Contact Information</th>
-                                            <th>Access to Data</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-                                        <tr *ngFor="let dataItem of cs.selectedCase.data">
-                                            <td>{{ dataItem.type }}</td>
-                                            <td>{{ dataItem.format }}</td>
-                                            <td>{{ dataItem.provider }}</td>
-                                            <td>{{ dataItem.contact }}</td>
-                                            <td><a href="{{ dataItem.link }}" target="_blank">Link</a></td>
-                                        </tr>
-                                    </tbody>
-                                </table>
-                            </div>
-                        </div>
-
-                        <!-- Tools tab -->
-                                                           
-                        <div class="tab-pane fade show active" id="tools" role="tabpanel" aria-labelledby="tools-tab">
-                            <!-- Tools table -->
-                            <div *ngIf="cs.selectedCase?.tools">
-                                <h4>Tools/Platforms Information</h4>
-                                <table class="table table-bordered">
-                                    <thead>
-                                        <tr>
-                                            <th>Tool Name</th>
-                                            <th>Description</th>
-                                            <th>Contact Information</th>
-                                            <th>Acess to Tool/Platform</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-                                        <tr *ngFor="let toolItem of cs.selectedCase.tools">
-                                            <td>{{ toolItem.name }}</td>
-                                            <td>{{ toolItem.description }}</td>
-                                            <td>{{ toolItem.contact}}</td>
-                                            <td><a href="{{ toolItem.link }}" target="_blank">Link</a></td>
-                                        </tr>
-                                    </tbody>
-                                </table>
-                            </div>
-                        </div>
-
-                        <div class="tab-pane fade" id="delineation" role="tabpanel" aria-labelledby="delineation-tab">
-                            <h4>Delineation Details</h4>
-                            <p>Click the link below to view the delineation for this solution.</p>
-                            <a [routerLink]="['/delineation', cs.selectedCase._id.$oid]" class="btn btn-primary">
-                                View Delineation
-                            </a>
-                        </div>
-
-                    </div>
-                </div>
-            </div>
+            <!-- The selected solution now opens in the side panel (see the end of this file) -->
 
         
 
@@ -389,139 +133,72 @@
             </div>
 -->
 
-            <div *ngIf="pinnedCase"
-                [ngClass]="!cs.selectedCase ? 'col-md-5 offset-md-6 card' : 'col-md-5 offset-md-1 card'">
-                <div class="card-body">
+            <!-- ===================== Pinned solution (for comparison) ===================== -->
+            <div *ngIf="pinnedCase as pin" class="col-12">
+            <!-- While the side panel is open, the pinned panel moves to its left (one column) so the two are read side by side -->
+            <section class="pin-panel" [class.pin-narrow]="cs.selectedCase" [style.margin-right.px]="cs.selectedCase ? detailPanelWidth : null" aria-label="Pinned solution">
+                <header class="pin-head">
+                    <span class="pin-badge"><i class="fa fa-thumb-tack"></i> Pinned for comparison</span>
+                    <button type="button" class="sd-btn sd-close" (click)="pinnedCase = null; updateMarkerSel()" placement="bottom"
+                        ngbTooltip="Unpin" aria-label="Unpin"><i class="fa fa-times"></i></button>
+                </header>
+                <h3 class="sd-title">{{ pin.solution_name }}</h3>
+                <ng-container *ngTemplateOutlet="solPlace; context: { $implicit: pin }"></ng-container>
 
-                    <button type="button" class="btn btn-outline-default btn-sm float-right"
-                        (click)="pinnedCase = null; updateMarkerSel()" placement="bottom"
-                        ngbTooltip="Close this item."><i class="fa fa-times" aria-hidden="true"></i></button>
-                    <button type="button" class="btn btn-outline-default btn-link btn-sm float-right" disabled>
-                        <i class="fa fa-thumb-tack" aria-hidden="true"></i></button>
-                    <div class="tim-title ">
-                        <h3>{{pinnedCase.solution_name}}  </h3>
+                <div class="pin-grid">
+                    <div class="pin-col">
+                        <div *ngIf="pin.solution_type?.length" class="sc-row sc-types">
+                            <span *ngFor="let type of pin.solution_type" class="sc-type-tag">
+                                <i class="fa fa-{{ solutionTypeIcon(type) }}"></i> {{ type }}
+                            </span>
+                        </div>
+                        <p *ngIf="pin.description" class="sd-desc">
+                            {{ collapsePinDesc ? shortText(pin.description, 320) : pin.description }}
+                            <button *ngIf="pin.description.length > 320" type="button" class="sd-more"
+                                (click)="collapsePinDesc = !collapsePinDesc">{{ collapsePinDesc ? 'more' : 'less' }}</button>
+                        </p>
+                        <!-- Data sources and tools: names with links, collapsed until clicked -->
+                        <div class="pin-counts">
+                            <button type="button" class="pin-toggle" [class.open]="pinShow === 'data'" [disabled]="!pin.data?.length"
+                                (click)="pinShow = pinShow === 'data' ? null : 'data'" [attr.aria-expanded]="pinShow === 'data'">
+                                <i class="fa fa-database"></i> {{ pin.data?.length || 0 }} data sources
+                                <i *ngIf="pin.data?.length" class="fa" [class.fa-chevron-down]="pinShow !== 'data'" [class.fa-chevron-up]="pinShow === 'data'"></i>
+                            </button>
+                            <button type="button" class="pin-toggle" [class.open]="pinShow === 'tools'" [disabled]="!pin.tools?.length"
+                                (click)="pinShow = pinShow === 'tools' ? null : 'tools'" [attr.aria-expanded]="pinShow === 'tools'">
+                                <i class="fa fa-wrench"></i> {{ pin.tools?.length || 0 }} tools
+                                <i *ngIf="pin.tools?.length" class="fa" [class.fa-chevron-down]="pinShow !== 'tools'" [class.fa-chevron-up]="pinShow === 'tools'"></i>
+                            </button>
+                        </div>
+                        <ul *ngIf="pinShow === 'data'" class="pin-list">
+                            <li *ngFor="let d of pin.data">
+                                <a *ngIf="d.link; else dataName" [href]="d.link" target="_blank" rel="noopener">{{ d.type || 'Data source' }} <i class="fa fa-external-link"></i></a>
+                                <ng-template #dataName>{{ d.type || 'Data source' }}</ng-template>
+                                <span *ngIf="d.provider" class="pin-list-sub">{{ d.provider }}</span>
+                            </li>
+                        </ul>
+                        <ul *ngIf="pinShow === 'tools'" class="pin-list">
+                            <li *ngFor="let t of pin.tools">
+                                <a *ngIf="t.link; else toolName" [href]="t.link" target="_blank" rel="noopener">{{ t.name || 'Tool' }} <i class="fa fa-external-link"></i></a>
+                                <ng-template #toolName>{{ t.name || 'Tool' }}</ng-template>
+                            </li>
+                        </ul>
                     </div>
-
-                    <p *ngIf="pinnedCase.region_hazard_level" class="text-right label-description"> {{pinnedCase.region_hazard_level}} </p>
-                    
-                    <!--
-                    <p *ngIf="pinnedCase.region_hazard_level === 1" class="text-muted"> Floods
-                        
-                    </p>
-                    <p *ngIf="pinnedCase.region_hazard_level === 2" class="text-muted"> Droughts
-                        
-                    </p>
-                    <p *ngIf="pinnedCase.region_hazard_level === 3" class="text-muted"> Wildfire
-                        
-                    </p>
-                    <p *ngIf="pinnedCase.region_hazard_level === 4" class="text-muted"> Heatwaves
-                        
-                    </p>
-                    <p *ngIf="pinnedCase.region_hazard_level === 5" class="text-muted"> Soil Erosion
-                        
-                    </p>
-                   
-
-                   <p *ngIf="pinnedCase.region_hazard_level.length > 0" class="label-description">Region-specific hazard
-                   </p>
-                   <span *ngFor="let dat of pinnedCase.region_hazard_level">
-                    <span placement="bottom" class="label label-icon label-warning"><i
-                            class="fa fa-{{iconsHazard[haz]}}"></i>{{haz}}</span>
-                    </span>
-                    -->
-                   
-                    <p *ngIf="collapsePinDesc" style="white-space: break-spaces;">
-                        {{pinnedCase.description |slice:0:150}} [...]
-                        <a href="#" (click)="collapsePinDesc = !collapsePinDesc"> Show more </a>
-                    </p>
-                    <p *ngIf="!collapsePinDesc" style="white-space: break-spaces;">
-                        {{pinnedCase.description}}
-                        <a href="#" (click)="collapsePinDesc = !collapsePinDesc"> Show less </a>
-                    </p>
-                    <br>
-                    <p *ngIf="pinnedCase.solution_type" class="text-right label-description"> {{pinnedCase.solution_type | titlecase}}
-                    </p>
-
-                    <span *ngIf="collapseLocPinDesc">
-                        <p *ngFor="let extent of pinnedCase.geographic_extent | slice:0:3"
-                            class="text-right text-muted">
-                            <span *ngFor="let item of extent">
-                                <span *ngIf="item.length == 2">
-                                    {{ns.nuts0GeometryHash[item].properties.NAME_LATN}}</span>
-                                <span *ngIf="ns.nuts1GeometryHash[item]">, </span>
-                                <span *ngIf="item.length == 3">
-                                    {{ns.nuts1GeometryHash[item].properties.NAME_LATN}}</span>
-                                <span *ngIf="ns.nuts2GeometryHash[item]">, </span>
-                                <span *ngIf="item.length == 4">
-                                    {{ns.nuts2GeometryHash[item].properties.NAME_LATN}}</span>
-                                <span *ngIf="ns.nuts3GeometryHash[item]">, </span>
-                                <span *ngIf="item.length == 5">
-                                    {{ns.nuts3GeometryHash[item].properties.NAME_LATN}}</span>
-                                <span *ngIf="ns.lauNamesHash[item.trim()]">, </span>
-                                <span *ngIf="item.length > 5"> {{ns.lauNamesHash[item.trim()]}} </span>
-                            </span>
-                        </p>
-                        <p class="text-right">
-                            <a *ngIf="pinnedCase.geographic_extent.length > 2" href="#"
-                                (click)="collapseLocPinDesc = !collapseLocPinDesc"> Show more </a>
-                        </p>
-                    </span>
-                    <span *ngIf="!collapseLocPinDesc">
-                        <p *ngFor="let extent of pinnedCase.geographic_extent" class="text-right text-muted">
-                            <span *ngFor="let item of extent">
-                                <span *ngIf="item.length == 2">
-                                    {{ns.nuts0GeometryHash[item].properties.NAME_LATN}}</span>
-                                <span *ngIf="ns.nuts1GeometryHash[item]">, </span>
-                                <span *ngIf="item.length == 3">
-                                    {{ns.nuts1GeometryHash[item].properties.NAME_LATN}}</span>
-                                <span *ngIf="ns.nuts2GeometryHash[item]">, </span>
-                                <span *ngIf="item.length == 4">
-                                    {{ns.nuts2GeometryHash[item].properties.NAME_LATN}}</span>
-                                <span *ngIf="ns.nuts3GeometryHash[item]">, </span>
-                                <span *ngIf="item.length == 5">
-                                    {{ns.nuts3GeometryHash[item].properties.NAME_LATN}}</span>
-                                <span *ngIf="ns.lauNamesHash[item.trim()]">, </span>
-                                <span *ngIf="item.length > 5"> {{ns.lauNamesHash[item.trim()]}} </span>
-                            </span>
-                        </p>
-                        <p class="text-right">
-                            <a href="#" (click)="collapseLocPinDesc = !collapseLocPinDesc" class="text-right"> Show less
-                            </a>
-                        </p>
-                    </span>
-
-                    <p *ngIf="cs.selectedCase.solution_goals && cs.selectedCase.solution_goals.length > 0 " class="label-description">
-                        Solution Goals </p>
-                    <span *ngFor="let sol of pinnedCase.solution_goals">
-                        <span placement="bottom" class="label label-icon label-warning">
-                            {{sol}} - {{tas.solutionGoalExpanded[sol.toString()]}}</span>
-                    </span>
-                    <p class="label-description">Supported Ecosystem Services</p>
-                    <span *ngFor="let eco of cs.selectedCase.ecosystem_service[0]" class="label label-secondary">REG/{{eco}}</span>
-                    <span *ngFor="let eco of cs.selectedCase.ecosystem_service[1]" class="label label-secondary">PRO/{{eco}}</span>
-                    <span *ngFor="let eco of cs.selectedCase.ecosystem_service[2]" class="label label-secondary">CUL/{{eco}}</span>
-
-                    <p class="label-description">Tools/Platforms </p>
-                    <span *ngFor="let too of cs.selectedCase.tools_platforms[0]" class="label label-secondary">MAP/ {{too}}</span>
-                    <span *ngFor="let too of cs.selectedCase.tools_platforms[1]" class="label label-secondary">SOFT/ {{too}}</span>
-                    <span *ngFor="let too of cs.selectedCase.tools_platforms[2]" class="label label-secondary">PLAN/ {{too}}</span> 
-                    <span *ngFor="let too of cs.selectedCase.tools_platforms[3]" class="label label-secondary">DATA/ {{too}}</span> 
-
-
-                    <p *ngIf="pinnedCase.data_categories.length > 0" class="label-description">Data Categories
-                    </p>
-                    <span *ngFor="let dat of pinnedCase.data_categories">
-                        <span placement="bottom" class="label label-icon label-warning"><i
-                                class="fa fa-{{iconsData[dat]}}"></i>{{dat}}</span>
-                    </span>
-
+                    <div class="pin-col">
+                        <ng-container *ngTemplateOutlet="solSections; context: { $implicit: pin }"></ng-container>
+                    </div>
                 </div>
+            </section>
             </div>
         </div>
+
         <div class="row">
 
-            <div *ngIf="cs.allFilteredCases" class="col-md-3 mt-4 resist-filters">
-                <span style="font-weight: bold;">Total results: {{cs.allFilteredCases.length}}</span>
+            <div *ngIf="cs.allFilteredCases" class="col-md-3 resist-filters">
+                <!-- Same height as the Maximise buttons, so the search box lines up with the map and the first card -->
+                <div class="filters-header">
+                    <span class="total-label">Total results</span><span class="total-count">{{cs.allFilteredCases.length}}</span><span *ngIf="cs.selectedCase" class="selected-note"><i class="fa fa-map-marker"></i> 1 selected</span>
+                </div>
                 <app-filters-menu></app-filters-menu>
             </div>
             <div class="col-md-9">
@@ -591,29 +268,32 @@
                         class="text-center resist-map" [ngStyle]="{'display':listMapVisible !== 0 ? 'block' : 'none'}">
                         <button *ngIf=" listMapVisible === 1" type="button"
                             class="btn btn-default btn-sm btn-outline-default btn-icon mb-2"
-                            (click)="listMapVisible = 2;" placement="top" ngbTooltip="Show map full screen">
+                            (click)="setListMapVisible(2)" placement="top" ngbTooltip="Show map full screen">
                             Maximise Map
                             <i class="fa fa-chevron-right">
                             </i>
                         </button>
                         <button *ngIf="cs.allFilteredCases && listMapVisible != 1" type="button"
                             class="btn btn-default btn-sm btn-outline-default btn-icon mb-2"
-                            (click)="listMapVisible = 1;" placement="top" ngbTooltip="Show map and list">
+                            (click)="setListMapVisible(1)" placement="top" ngbTooltip="Show map and list">
                             Minimise Map <i class="fa fa-chevron-left"> </i>
                         </button>
                         <h6 *ngIf="loadingMap"> Loading Map ...</h6>
-                        <div id="mapContainer" style="height: 80vh; width: 100%;"></div>
+                        <!-- The map stays in view while the list scrolls -->
+                        <div class="map-sticky">
+                            <div id="mapContainer" style="height: 80vh; width: 100%;"></div>
+                        </div>
                     </div>
                     <div *ngIf="cs.allFilteredCases" [ngClass]="listMapVisible === 1 ? 'col-md-6' : 'col-md-12'"
                         class="text-center resist-list" [ngStyle]="{'display':listMapVisible !== 2 ? 'block' : 'none'}">
                         <button *ngIf="listMapVisible === 1" type="button"
                             class="btn btn-default btn-sm btn-outline-default btn-icon mb-2"
-                            (click)="listMapVisible = 0;" placement="top" ngbTooltip="Show list full screen">
+                            (click)="setListMapVisible(0)" placement="top" ngbTooltip="Show list full screen">
                             Maximise List <i class="fa fa-chevron-left"></i>
                         </button>
                         <button *ngIf="listMapVisible != 1" type="button"
                             class="btn btn-default btn-sm btn-outline-default btn-icon mb-2"
-                            (click)="listMapVisible = 1;" placement="top" ngbTooltip="Show map and list">
+                            (click)="setListMapVisible(1)" placement="top" ngbTooltip="Show map and list">
                             Minimise List <i class="fa fa-chevron-right"></i>
                         </button>
                         <div
@@ -621,98 +301,48 @@
 
                             <a class="color-default" (click)="clickCard(i)" class="card"
                                 [ngClass]="cs.selectedCase && selectedIndex === i + (cs.pagination - 1) * pageLength ? 'card-selected' : ''">
-                                <div class="card-body row">
-                                    <div class="col-12">
-                                        <p class="solution-text">{{c.solution_name}}</p>
-                                        <p style="display: flex; justify-content: space-between; align-items: center; margin: 0; font-weight: bold;">
-                                            <span *ngIf="c.project_affiliation || c.solution_status" style="font-size: 0.9em; color: #007bff;">
-                                                {{c.project_affiliation}}
-                                                <span *ngIf="c.solution_status"> ({{c.solution_status}})</span>
-                                            </span>
-                                            <span *ngIf="c.region_name" style="font-size: 0.9em; color: #333; text-align: right;">
-                                                {{c.region_name}}
-                                            </span>
-                                        </p>
-                                    </div>
-                                    
+                                <div class="card-body sc-body">
+                                    <!-- 1. Title -->
+                                    <p class="solution-text sc-title">{{c.solution_name}}</p>
 
-                                    <div class="col-4">
-                                        <span *ngFor="let dat of c.data_categories">
-                                            <span placement="bottom" ngbTooltip="{{dat}}" class="label label-default label-icon">
-                                                <i class="fa fa-{{iconsData[dat]}}"></i>
-                                            </span>
+                                    <!-- 2. Project/status and region on one line -->
+                                    <div class="sc-meta">
+                                        <span *ngIf="c.project_affiliation || c.solution_status" class="sc-status">
+                                            {{c.project_affiliation}}<span *ngIf="c.project_affiliation && c.solution_status"> · </span>{{c.solution_status}}
                                         </span>
-                                        <span *ngFor="let sol of c.solution_goals">
-                                            <span placement="bottom" ngbTooltip="{{tas.solutionGoalExpanded[sol.toString()]}}"
-                                                class="label label-warning label-icon" style="width: 25px; height: 25px; display: inline-block; text-align: center; line-height: 25px; border-radius: 50%;">
-                                                {{sol}}
-                                            </span>
-                                        </span>
-                                    </div>
- 
-                                    <div class="col-8">
-                                        <p *ngIf="c.description" class="label-description">{{c.description |
-                                            slice:0:120}}
-                                            [...]</p>
-                                    </div> 
-                                    <div class="col-8">
-                                        <!--    <p class="label-description">Value:</p>  -->
-                                        <span *ngIf="c.ecosystem_service[0].length > 0"
-                                             class="label label-secondary" style="font-size: 10px;">Regulation and Maintenance Services</span>
-                                        <span *ngIf="c.ecosystem_service[1].length > 0"
-                                            class="label label-secondary"style="font-size: 10px;">Provisioning Services</span>
-                                        <span *ngIf="c.ecosystem_service[2].length > 0"
-                                            class="label label-secondary"style="font-size: 10px;">Cultural Services</span>
-                                    </div> 
-                                    
-                                    <div class="col-4">
-                                        <span *ngFor="let hazard of c.region_hazard_level" class="label label-warning label-icon">
-                                            {{ hazard }}
+                                        <span *ngIf="c.pilot_name || c.region_name" class="sc-region">
+                                            <i class="fa fa-map-marker"></i>
+                                            <span *ngIf="c.pilot_name && c.pilot_name !== c.region_name" class="sc-pilot">{{ pilotLabel(c.pilot_name) }}</span>
+                                            <span *ngIf="c.pilot_name && c.pilot_name !== c.region_name && c.region_name" class="sc-region-name"> · </span>
+                                            <span class="sc-region-name">{{c.region_name}}</span>
                                         </span>
                                     </div>
 
-<!--
-                                    <div class="col-4">
-                                        <span *ngIf="c.region_hazard_level === 1"
-                                        class="label label-secondary" >Floods</span>
-                                        <span *ngIf="c.region_hazard_level === 2"
-                                        class="label label-secondary">Droughts</span>
-                                        <span *ngIf="c.region_hazard_level === 3"
-                                        class="label label-secondary">Wildfire</span>
-                                        <span *ngIf="c.region_hazard_level === 4"
-                                        class="label label-secondary">Heatwaves</span>
-                                        <span *ngIf="c.region_hazard_level === 5"
-                                        class="label label-secondary">Soil Erosion</span>
+                                    <!-- Solution type: a teal label with the same icon as in the Solution Types filter -->
+                                    <div *ngIf="c.solution_type?.length" class="sc-row sc-types">
+                                        <span *ngFor="let type of c.solution_type" class="sc-type-tag">
+                                            <i class="fa fa-{{ solutionTypeIcon(type) }}"></i> {{ type }}
+                                        </span>
                                     </div>
--->
-                                    
-                                    <!--
-                                    <div class="col-12">
-                                        <p class="label-description">Value:</p> 
-                                        <span *ngIf="c.tools_platforms[0].length > 0"
-                                            class="label label-secondary">Mapping and Visualization Tools</span>
-                                        <span *ngIf="c.tools_platforms[1].length > 0"
-                                            class="label label-secondary">Software and Modeling Tools</span>
-                                        <span *ngIf="c.tools_platforms[2].length > 0"
-                                            class="label label-secondary">Planning and Management Documents</span>
-                                        <span *ngIf="c.tools_platforms[3].length > 0"
-                                            class="label label-secondary">Data Management Platforms</span>
 
+                                    <!-- 3. Description, cut at a whole word -->
+                                    <p *ngIf="c.description" class="sc-desc">{{ shortText(c.description, 150) }}</p>
+
+                                    <!-- 4. Hazards, in the same colours as the hazard filter -->
+                                    <div *ngIf="c.region_hazard_level?.length" class="sc-row">
+                                        <span *ngFor="let hazard of c.region_hazard_level" class="sc-hazard"
+                                            [style.background-color]="hazardColor(hazard)"
+                                            [style.color]="hazardTextColor(hazard)">{{ hazard }}</span>
                                     </div>
-                                -->
-
-
-
-                                    <div class="col-12">
-                                        <p *ngIf="c.solution_type?.length" class="label-text">
-                                            <strong>Solution Type:</strong>
-                                            <span *ngFor="let type of c.solution_type; let i = index">
-                                                {{type | titlecase}}{{i < c.solution_type.length - 1 ? ', ' : ''}}
-                                            </span>
-                                        </p>
+                                    <!-- 5. Data categories (icons) and solution goals -->
+                                    <div class="sc-row">
+                                        <span *ngFor="let dat of c.data_categories" placement="bottom" ngbTooltip="{{dat}}" class="sc-icon">
+                                            <i class="fa fa-{{iconsData[dat]}}"></i>
+                                        </span>
+                                        <span *ngIf="c.data_categories?.length && c.solution_goals?.length" class="sc-sep"></span>
+                                        <span *ngFor="let sol of c.solution_goals" placement="bottom"
+                                            ngbTooltip="{{tas.solutionGoalExpanded[sol.toString()]}}" class="sc-goal">{{sol}}</span>
                                     </div>
-    
-                                    <br>
                                 </div>
                             </a>
                         </div>
@@ -761,7 +391,7 @@
     </div>
     <div class="modal-footer">
         <button type="button" class="btn btn-outline-default"
-            (click)="modal.close('Close click');  pinnedCase = cs.selectedCase; cs.selectedCase= null; updateMarkerSel()">Accept</button>
+            (click)="modal.close('Close click');  pinnedCase = cs.selectedCase; pinShow = null; cs.selectedCase= null; updateMarkerSel()">Accept</button>
         <button type="button" class="btn btn-outline-default" (click)="modal.close('Close click')">Discard</button>
     </div>
 </ng-template>
@@ -773,4 +403,160 @@
     <div class="modal-footer">
         <button type="button" class="btn btn-outline-default" (click)="modal.close('Close click')">Ok</button>
     </div>
+</ng-template>
+
+<!-- ===================== Solution details: side panel ===================== -->
+<!-- Slides in from the right when a solution is selected. The map stays visible with the red pins. -->
+<aside *ngIf="cs.selectedCase as sel" class="sd-panel" [style.width.px]="detailPanelWidth" role="dialog" aria-label="Solution details">
+
+    <!-- Header: title, actions, status/region, tabs -->
+    <header class="sd-header">
+        <div class="sd-actions">
+            <button type="button" class="sd-btn" (click)="shareState()" placement="bottom" [ngbTooltip]="tooltipMsg"
+                aria-label="Copy a link to this solution"><i class="fa fa-link"></i></button>
+            <button type="button" class="sd-btn" (click)="openModalWarning(contentWarning)" placement="bottom"
+                ngbTooltip="Pin this solution to compare it with another one" aria-label="Pin"><i class="fa fa-thumb-tack"></i></button>
+            <button type="button" class="sd-btn sd-close" (click)="closeDetails()" placement="bottom"
+                ngbTooltip="Close (Esc)" aria-label="Close"><i class="fa fa-times"></i></button>
+        </div>
+
+        <h3 class="sd-title">{{ sel.solution_name }}</h3>
+
+        <ng-container *ngTemplateOutlet="solPlace; context: { $implicit: sel }"></ng-container>
+
+        <nav class="sd-tabs" role="tablist">
+            <button type="button" role="tab" [class.active]="detailTab === 'overview'" [attr.aria-selected]="detailTab === 'overview'"
+                (click)="detailTab = 'overview'"><i class="fa fa-info-circle"></i> Overview</button>
+            <button type="button" role="tab" [class.active]="detailTab === 'data'" [attr.aria-selected]="detailTab === 'data'"
+                (click)="detailTab = 'data'" [disabled]="!sel.data?.length"><i class="fa fa-database"></i> Data <span class="sd-count">{{ sel.data?.length || 0 }}</span></button>
+            <button type="button" role="tab" [class.active]="detailTab === 'tools'" [attr.aria-selected]="detailTab === 'tools'"
+                (click)="detailTab = 'tools'" [disabled]="!sel.tools?.length"><i class="fa fa-wrench"></i> Tools <span class="sd-count">{{ sel.tools?.length || 0 }}</span></button>
+        </nav>
+    </header>
+
+    <!-- Body: scrolls on its own -->
+    <div class="sd-body">
+
+        <!-- ---------- Overview ---------- -->
+        <div *ngIf="detailTab === 'overview'">
+            <div *ngIf="sel.solution_type?.length" class="sc-row sc-types">
+                <span *ngFor="let type of sel.solution_type" class="sc-type-tag">
+                    <i class="fa fa-{{ solutionTypeIcon(type) }}"></i> {{ type }}
+                </span>
+            </div>
+
+            <p *ngIf="sel.description" class="sd-desc">{{ sel.description }}</p>
+
+            <ng-container *ngTemplateOutlet="solSections; context: { $implicit: sel }"></ng-container>
+        </div>
+
+        <!-- ---------- Data ---------- -->
+        <div *ngIf="detailTab === 'data'">
+            <div *ngFor="let d of sel.data" class="sd-item">
+                <div class="sd-item-head">
+                    <span class="sd-item-title">{{ d.type }}</span>
+                    <a *ngIf="d.link" [href]="d.link" target="_blank" rel="noopener" class="sd-open">Open data <i class="fa fa-external-link"></i></a>
+                </div>
+                <div class="sd-item-meta">
+                    <span *ngIf="d.format"><i class="fa fa-file-o"></i> {{ d.format }}</span>
+                    <span *ngIf="d.provider"><i class="fa fa-building-o"></i> {{ d.provider }}</span>
+                    <span *ngIf="d.contact"><i class="fa fa-envelope-o"></i>
+                        <a *ngIf="isEmail(d.contact); else dataContact" [href]="'mailto:' + d.contact.trim()">{{ d.contact }}</a>
+                        <ng-template #dataContact>{{ d.contact }}</ng-template>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- ---------- Tools ---------- -->
+        <div *ngIf="detailTab === 'tools'">
+            <div *ngFor="let t of sel.tools; let ti = index" class="sd-item">
+                <div class="sd-item-head">
+                    <span class="sd-item-title">{{ t.name }}</span>
+                    <a *ngIf="t.link" [href]="t.link" target="_blank" rel="noopener" class="sd-open">Open tool <i class="fa fa-external-link"></i></a>
+                </div>
+                <p *ngIf="t.description" class="sd-item-desc">
+                    {{ expandedTools[ti] ? t.description : shortText(t.description, 160) }}
+                    <button *ngIf="t.description.length > 160" type="button" class="sd-more"
+                        (click)="expandedTools[ti] = !expandedTools[ti]">{{ expandedTools[ti] ? 'less' : 'more' }}</button>
+                </p>
+                <div *ngIf="t.contact" class="sd-item-meta">
+                    <span><i class="fa fa-envelope-o"></i>
+                        <a *ngIf="isEmail(t.contact); else toolContact" [href]="'mailto:' + t.contact.trim()">{{ t.contact }}</a>
+                        <ng-template #toolContact>{{ t.contact }}</ng-template>
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</aside>
+
+<!-- ===================== Shared by the side panel and the pinned panel ===================== -->
+<!-- Pilot site(s), status, country and region -->
+<ng-template #solPlace let-sel>
+    <div *ngIf="sel.pilot_name" class="sd-pilot-box">
+        <i class="fa fa-map-marker"></i>
+        <div>
+            <span class="sd-pilot-label">{{ sel.pilot_name.includes(',') ? 'Pilot sites' : 'Pilot site' }}</span>
+            <span class="sd-pilot-name">{{ pilotLabel(sel.pilot_name) }}</span>
+        </div>
+    </div>
+
+    <div class="sc-meta sd-meta">
+        <span *ngIf="sel.project_affiliation || sel.solution_status" class="sc-status">
+            {{sel.project_affiliation}}<span *ngIf="sel.project_affiliation && sel.solution_status"> · </span>{{sel.solution_status}}
+        </span>
+        <span *ngIf="sel.region_name || countryName(sel)" class="sc-region"><i class="fa fa-globe"></i> <b *ngIf="countryName(sel)">{{ countryName(sel) }}</b><span *ngIf="countryName(sel) && sel.region_name"> · </span>{{sel.region_name}}</span>
+    </div>
+</ng-template>
+
+<!-- Hazards, goals, ecosystem services, tools/platforms, data categories -->
+<ng-template #solSections let-sel>
+    <section *ngIf="sel.region_hazard_level?.length" class="sd-section">
+        <h6>Region-specific hazards</h6>
+        <div class="sc-row">
+            <span *ngFor="let hazard of sel.region_hazard_level" class="sc-hazard"
+                [style.background-color]="hazardColor(hazard)" [style.color]="hazardTextColor(hazard)">{{ hazard }}</span>
+        </div>
+    </section>
+
+    <section *ngIf="sel.solution_goals?.length" class="sd-section">
+        <h6>Solution goals</h6>
+        <div class="sc-row">
+            <span *ngFor="let sol of sel.solution_goals" class="sd-goal"><i class="fa fa-check"></i> {{ goalText(sol) || sol }}</span>
+        </div>
+    </section>
+
+    <section *ngIf="hasAny(sel.ecosystem_service)" class="sd-section">
+        <h6>Supported ecosystem services</h6>
+        <ng-container *ngFor="let group of ecosystemGroups; let gi = index">
+            <div *ngIf="sel.ecosystem_service[gi]?.length" class="sd-group">
+                <span class="sd-group-name">{{ group }}</span>
+                <div class="sc-row">
+                    <span *ngFor="let eco of sel.ecosystem_service[gi]" class="sd-chip">{{ eco }}</span>
+                </div>
+            </div>
+        </ng-container>
+    </section>
+
+    <section *ngIf="hasAny(sel.tools_platforms)" class="sd-section">
+        <h6>Tools and platforms used</h6>
+        <ng-container *ngFor="let group of toolGroups; let gi = index">
+            <div *ngIf="sel.tools_platforms[gi]?.length" class="sd-group">
+                <span class="sd-group-name">{{ group }}</span>
+                <div class="sc-row">
+                    <span *ngFor="let too of sel.tools_platforms[gi]" class="sd-chip">{{ too }}</span>
+                </div>
+            </div>
+        </ng-container>
+    </section>
+
+    <section *ngIf="sel.data_categories?.length" class="sd-section">
+        <h6>Data categories</h6>
+        <div class="sc-row">
+            <span *ngFor="let dat of sel.data_categories" class="sd-chip">
+                <i class="fa fa-{{ iconsData[dat] }}"></i> {{ dat }}
+            </span>
+        </div>
+    </section>
 </ng-template>

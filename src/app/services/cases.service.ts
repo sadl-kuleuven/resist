@@ -50,8 +50,12 @@ export class CasesService {
 
   public resetMapView = new BehaviorSubject<boolean>(false);
 
+  // Solution pinned for comparison. Kept here so "Clear all filters" can remove it too.
+  public pinnedCase: any = null;
+
   
 
+  public listCounts: any = {};
   public resultCases = {
 
     //solutiontype: {
@@ -199,6 +203,7 @@ export class CasesService {
 
 
   constructor(public tas: OptionsService, public ns: NutsService, private zone: NgZone, private http: HttpClient) {
+    this.listCounts = JSON.parse(JSON.stringify(this.resultCases)); // same shape, all zero until data loads
 
     this.getJSON().subscribe(data => {
       this.allCases = data;
@@ -207,56 +212,36 @@ export class CasesService {
       this.calculateResults();
 
       this.filteredCases.forEach(c => {
-        c.features = [];
-        let feat = null;
-        c.geographic_extent.forEach(ge => {
-          switch (ge.length) {
-            case 1: // NUTS 0
-              feat = this.ns.getFeatureByNUTSID(ge[0]);
-              c.feature = feat;
-              if (feat) {
-                c.features.push(feat);
-              }
-              break;
-            case 2: // NUTS 1
-              feat = this.ns.getFeatureByNUTSID(ge[1]);
-              c.feature = feat;
-              if (feat) {
-                c.features.push(feat);
-              }
-              break;
-            case 3: // NUTS 2
-              feat = this.ns.getFeatureByNUTSID(ge[2]);
-              c.feature = feat;
-              if (feat) {
-                c.features.push(feat);
-              }
-              break;
-            case 4: // NUTS 3
-              feat = this.ns.getFeatureByNUTSID(ge[3]);
-              c.feature = feat;
-              if (feat) {
-                c.features.push(feat);
-              }
-              break;
-            case 5: // LAU
-              feat = this.ns.getFeatureByNUTSID(ge[3]);  // LAU - no geometries in LAU
-              c.feature = feat;
-              if (feat) {
-                c.features.push(feat);
-              }
-              break;
-          }
-        });
-      });
+  c.features = [];
+  let feat = null;
 
-      this.applyFilters();
+  c.geographic_extent.forEach(ge => {
+    const lastCode = ge[ge.length - 1];
 
-      this.addMarkersCollection();
+    feat = this.ns.getFeatureByNUTSID(lastCode);
+
+    if (!feat && ge.length === 5) {
+      feat = this.ns.getFeatureByNUTSID(ge[3]);
+    }
+
+    c.feature = feat;
+
+    if (feat) {
+      c.features.push(feat);
+    } else {
+      console.warn('No geographical feature found for:', lastCode);
+    }
+  }); // Closes geographic_extent.forEach
+
+}); // Closes filteredCases.forEach
+
+this.applyFilters();
+this.addMarkersCollection();
 
 
     });
   }
+  
 
   public getJSON(): Observable<any> {
     return this.http.get(environment.cases_json_url);
@@ -1121,9 +1106,23 @@ return toFilter;
 
   }
 
+  /**
+   * resultCases: the numbers in brackets next to each checkbox (how many solutions you would get,
+   *   counting all filters except the section's own).
+   * listCounts: what the coloured bars show - counted over the solutions in the current list.
+   */
   calculateResults() {
+    if (!this.allCases) { return; }
+    this.computeCounts(this.allCases);
+    const facetCounts = JSON.parse(JSON.stringify(this.resultCases));
+    this.computeCounts(this.filteredCases || []);
+    this.listCounts = JSON.parse(JSON.stringify(this.resultCases));
+    this.resultCases = facetCounts;
+  }
 
-    if (this.allCases) {
+  private computeCounts(source: any[]) {
+
+    if (source) {
 
       this.resultCases.solutionTypes = {
         st01 : 0,
@@ -1254,7 +1253,7 @@ return toFilter;
 
 
 
-      let casesType = this.allCases;
+      let casesType = source;
 
       casesType = this.applyFiltersText(casesType);
       casesType = this.applyFiltersGeo(casesType);
@@ -1285,7 +1284,7 @@ return toFilter;
         }
       });
 
-      let casesEcosystem = this.allCases;
+      let casesEcosystem = source;
 
       casesEcosystem = this.applyFiltersText(casesEcosystem);
       casesEcosystem = this.applyFiltersGeo(casesEcosystem);
@@ -1395,7 +1394,7 @@ return toFilter;
         }
       });
 
-      let casesData = this.allCases;
+      let casesData = source;
 
       casesData = this.applyFiltersText(casesData);
       casesData = this.applyFiltersGeo(casesData);
@@ -1516,7 +1515,7 @@ return toFilter;
       });
 
 
-      let casesRegionHazard = this.allCases;
+      let casesRegionHazard = source;
 
       casesRegionHazard = this.applyFiltersText(casesRegionHazard);
       casesRegionHazard = this.applyFiltersGeo(casesRegionHazard);
@@ -1547,7 +1546,7 @@ return toFilter;
       });
 
 
-      let casesProjectAffiliation = this.allCases;
+      let casesProjectAffiliation = source;
 
       casesProjectAffiliation = this.applyFiltersText(casesProjectAffiliation);
       casesProjectAffiliation = this.applyFiltersGeo(casesProjectAffiliation);
@@ -1567,7 +1566,7 @@ return toFilter;
         }
     });
 
-    let casesStatus = this.allCases;
+    let casesStatus = source;
 
     casesStatus = this.applyFiltersText(casesStatus);
     casesStatus = this.applyFiltersGeo(casesStatus);
@@ -1602,7 +1601,7 @@ return toFilter;
 
       /*
 
-      let casesRegionHazard = this.allCases;
+      let casesRegionHazard = source;
 
       casesRegionHazard = this.applyFiltersText(casesRegionHazard);
       casesRegionHazard = this.applyFiltersGeo(casesRegionHazard);
@@ -1627,7 +1626,7 @@ return toFilter;
         
         */
 
-      let casesToolsPlatforms = this.allCases;
+      let casesToolsPlatforms = source;
 
       casesToolsPlatforms = this.applyFiltersText(casesToolsPlatforms);
       casesToolsPlatforms = this.applyFiltersGeo(casesToolsPlatforms);
@@ -1733,7 +1732,7 @@ return toFilter;
         }
       });
 
-      let casesSolutionGoals = this.allCases;
+      let casesSolutionGoals = source;
 
       casesSolutionGoals = this.applyFiltersText(casesSolutionGoals);
       casesSolutionGoals = this.applyFiltersGeo(casesSolutionGoals);

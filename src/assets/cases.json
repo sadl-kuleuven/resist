@@ -5,13 +5,14 @@
       },
       "solution_name":"Nature-Based Stormwater Management (Watershed Planning)",
       "pilot_name":"Rauvolanlahti",
-      "region_name": "Soutwest Finland",
+      "region_name": "Southwest Finland",
       "region_hazard_level":["Floods", "Droughts", "Heatwaves", "Soil Erosion"],
       "description": "This solution involves implementing nature-based stormwater solutions in the Rauvolanlahti residential area to support ecosystem services through drafting a drainage basin stormwater plan, restoring ditches with NbS, and assessing stormwater retention, biodiversity, and recreation via CBA.",
       "geographic_extent": [
           [
               "FI",
               "FI1",
+              "FI1C",
               "FI1C1",
               "FI993"
           ]
@@ -129,13 +130,14 @@
       },
       "solution_name":"Collaborative Stormwater Renovation (Industrial Area)",
       "pilot_name":"Oriketo",
-      "region_name": "Soutwest Finland",
+      "region_name": "Southwest Finland",
       "region_hazard_level": ["Floods", "Droughts", "Heatwaves", "Soil Erosion"],
       "description": "It involves renovating the drainage network in Oriketo industrial area through collaboration with local businesses for innovative technical solutions. The suitability of NbS will be assessed, and negotiations will be held to plan a joint stormwater treatment to reduce hazardous pollution.",
       "geographic_extent": [
           [
               "FI",
               "FI1",
+              "FI1C",
               "FI1C1",
               "FI994"
           ]
@@ -239,13 +241,14 @@
     },
     "solution_name":"Catchment-Based NbS Planning",
     "pilot_name":"Savijoki",
-    "region_name": "Soutwest Finland",
+    "region_name": "Southwest Finland",
     "region_hazard_level": ["Floods", "Droughts", "Heatwaves", "Soil Erosion"],
     "description": "This solution implements Nature-based Solutions (NbS) in the Savijoki River basin to restore hydrological balance, mitigate floods and droughts, and reduce nutrient releases to the Archipelago Sea. The main goal is to develop a multi-beneficial water retention plan, incorporating measures like the 2-stage ditch. Additionally, Catchment-based Multi-beneficial Water Management Planning will engage stakeholders and ensure various perspectives are included in the planning process. Key activities also involve assessing the cost-effectiveness of these solutions.",
     "geographic_extent": [
         [
             "FI",
             "FI1",
+            "FI1C",
             "FI1C1",
             "FI995"
         ]
@@ -367,14 +370,15 @@
         "$oid": "4"
     },
     "solution_name":"2-Stage Ditch / 2-Stage Drainage",
-    "pilot_name":"N/A",
-    "region_name": "Soutwest Finland",
+    "pilot_name":"Southwest Finland",
+    "region_name": "Southwest Finland",
     "region_hazard_level": ["Floods", "Droughts", "Heatwaves", "Soil Erosion"],
     "description": "A 2-stage ditch is a NbS what mimics natural streambed. It consists of a main channel, where water flows when water volume is low, and of floodplains where water has more room to flow in times of increased water volume.  Flood plains provide space and water retention capacity. Vegetation in floodplains prevents erosion and removes nutrients from the water.",
     "geographic_extent": [
       [
         "FI",
         "FI1",
+        "FI1C",
         "FI1C1"
     ]
     ],
@@ -490,14 +494,16 @@
     },
     "solution_name": "Blue-Green Factor (BGF)",
     "pilot_name":"Turku",
-    "region_name": "Soutwest Finland",
+    "region_name": "Southwest Finland",
     "region_hazard_level": ["Floods", "Droughts", "Heatwaves", "Soil Erosion"],
     "description": "The Blue Green Factor is a factor-based policy instrument to ensure and maintain desired levels of green and blue in new development projects. The blue-green coefficient is a checking tool for designers who make yard plans in an urban area.",
     "geographic_extent": [
       [
         "FI",
         "FI1",
-        "FI1C1"
+        "FI1C",
+        "FI1C1",
+        "FI853"
     ]
     ],
     
@@ -606,14 +612,15 @@
         "$oid": "6"
     },
     "solution_name": "Raingarden Catalogue",
-    "pilot_name":"N/A",
-    "region_name": "Soutwest Finland",
+    "pilot_name":"Southwest Finland",
+    "region_name": "Southwest Finland",
     "region_hazard_level": ["Floods", "Droughts", "Heatwaves", "Soil Erosion"],
     "description": "A raingarden is a nature-based stormwater management solution designed to store, filter, and infiltrate excess runoff, improving groundwater recharge, water quality, and biodiversity. The Raingarden Catalogue provides practical guidance for private landowners, outlining raingarden benefits, recommended vegetation, and implementation requirements. Its purpose is to raise awareness, lower barriers to adoption, and promote more sustainable stormwater management in residential areas. Raingardens direct stormwater into vegetated retention and filtration systems, where water is partly infiltrated, evaporated, or redirected to stormwater networks.",
     "geographic_extent": [
       [
         "FI",
         "FI1",
+        "FI1C",
         "FI1C1"
     ]
     ],
@@ -721,14 +728,15 @@
         "$oid": "7"
     },
     "solution_name": "River Catchment Planning",
-    "pilot_name":"N/A",
-    "region_name": "Soutwest Finland",
+    "pilot_name":"Southwest Finland",
+    "region_name": "Southwest Finland",
     "region_hazard_level": ["Floods", "Droughts", "Heatwaves", "Soil Erosion"],
     "description": "The planning process is implemented by regional state authorities (ELY-centres) and also project organisations within a certain catchment area. The main purpose of the management practice is to have a more bottom-up approach and holistic view to water management and stakeholder engagement.",
     "geographic_extent": [
       [
         "FI",
         "FI1",
+        "FI1C",
         "FI1C1"
     ]
     ],
@@ -846,13 +854,14 @@
     },
     "solution_name": "Cost Benefit Analysis (CBA) of Nature-based Solutions",
     "pilot_name":"Rauvolanlahti",
-    "region_name": "Soutwest Finland",
+    "region_name": "Southwest Finland",
     "region_hazard_level": ["Floods", "Droughts", "Heatwaves", "Soil Erosion"],
     "description": "CBA evaluates the economic effectiveness of nature-based stormwater solutions by integrating both market and non-market values. In Southwest Finland, a study in the Rauvolanlahti area assessed residents’ willingness to contribute financially and through personal effort to increase vegetation in private yards for improved stormwater management. The results show strong public support for vegetation-based NbS, and these valuation insights are used as inputs for CBA to guide evidence-based planning and the design of residential NbS programs.",
     "geographic_extent": [
       [
         "FI",
         "FI1",
+        "FI1C",
         "FI1C1",
         "FI993"
     ]
@@ -969,13 +978,14 @@
     },
     "solution_name": "Watershed Modelling",
     "pilot_name":"Rauvolanlahti",
-    "region_name": "Soutwest Finland",
+    "region_name": "Southwest Finland",
     "region_hazard_level": ["Floods", "Droughts", "Heatwaves", "Soil Erosion"],
     "description": "SWAT+ watershed modelling supports climate risk identification through scenario testing and helps in selecting appropriate climate change adaptation methods. The model is constructed and validated using spatial and climatic datasets. It provides insight into potential benefits before implementation, increasing acceptance among decision-makers and landowners.",
     "geographic_extent": [
       [
         "FI",
         "FI1",
+        "FI1C",
         "FI1C1",
         "FI993"
     ]
@@ -1091,13 +1101,14 @@
     },
     "solution_name":"Watershed Park and Agricultural Water Protection Demonstration",
     "pilot_name":"Myllyoja Stream",
-    "region_name": "Soutwest Finland",
+    "region_name": "Southwest Finland",
     "region_hazard_level": ["Floods", "Droughts", "Heatwaves", "Soil Erosion"],
     "description": "The Watershed park project at Livia's educational farms showcases agricultural water protection methods along the Myllyoja Stream, including a two-stage channel, wetland/retention pond, and stream habitat restoration.",
     "geographic_extent": [
         [
             "FI",
             "FI1",
+            "FI1C",
             "FI1C1",
             "FI996"
         ]
@@ -1217,17 +1228,18 @@
     "_id": {
         "$oid": "11"
     },
-    "solution_name":"Methodological Tool for Desilting and Renaturation",
+    "solution_name":"Renaturation and Desealing Targeting Methodology",
     "pilot_name":["Barentin"],
     "region_name": "Normandy",
     "region_hazard_level": ["Floods", "Soil Erosion"],
-    "description": "This tool targets desilting and renaturation in urban areas, developed by Cerema for Barentin. It identifies impermeable surfaces and multi-issue sectors affected by runoff, flooding, and heatwaves, and spatialises the green–blue framework to assess renaturation potential under climate change. The results feed into a graphical digital twin to support decision-making and prioritisation of NBS implementation.",
+    "description": "A methodological approach was implemented in Barentin to support the identification of areas with potential for renaturation and desealing. Cerema’s methodology, supported by hydrological modelling, was used to identify and target suitable areas for Nature-based Solutions (NbS). The results support local authorities in identifying and evaluating suitable adaptation measures.",
     "geographic_extent": [
         [
             "FR",
             "FRD",
+            "FRD2",
             "FRD22",
-            "FRD221"
+            "FR76057"
         ]
     ],
     
@@ -1239,12 +1251,10 @@
       2.2,
       2.6,
       3.1,
-      3.3,
-      4.2
+      3.3
     ],
     "ecosystem_service": [
-      [ "Flood Protection",
-        "Control of Erosion Risk"
+      [ "Flood Protection"
       ],
       [],
       ["Education and Information",
@@ -1252,7 +1262,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "In Development",
+    "solution_status" : "Implemented",
     "data_categories": ["Hydrography", "Transport networks", "Meteorological geographical features", "Buildings", "Elevation"],
     "data": [
         {
@@ -1336,31 +1346,30 @@
     "_id": {
         "$oid": "12"
     },
-    "solution_name":"Hydrological Modelling for Desilting and Renaturation",
-    "pilot_name":["Lisieux (Petit Lieu river bank)"],
+    "solution_name":"Hydrological Modelling and NbS Scenario Assessment",
+    "pilot_name":["Barentin"],
     "region_name": "Normandy",
     "region_hazard_level": ["Floods", "Soil Erosion"],
-    "description": "The hydraulic model will be developed to simulate a heavy rainfall scenario in the pilot site, considering the impacts of climate change. This study, inspired by the severe flooding in Lisieux in 2019, examines the effects of channeling the “Petit Lieu” stream. Four scenarios have been designed, including the relocation of houses and buildings as well as the reopening of the stream. Using this data, Cerema is conducting hydraulic modeling with the HEC-RAS model to assess the impact of climate change and explore the potential implementation of Nature-based Solutions (NbS) to mitigate flood risks near the “Petit Lieu” stream in Lisieux.",
+    "description": "Hydrological modelling is being developed in Barentin to simulate different rainfall events and assess the effects of potential NbS implementation scenarios on runoff and flooding. The results will support the evaluation of NbS for reducing flood risk and are expected to be completed by 2027.",
     "geographic_extent": [
         [
             "FR",
             "FRD",
+            "FRD2",
             "FRD22",
-            "FRD223"
+            "FR76057"
         ]
     ],
     
     "solution_type": ["Physical and Technological"] ,
     "solution_goals": [
       1.1,
-      2.3,
-      3.1
+      1.3,
+      3.1,
+      3.3
     ],
     "ecosystem_service": [
-      [ "Flood Protection",
-        "Maintenance of Nursery Population and Habitat",
-        "Global Climate Regulation (terrestrial)"
-      ],
+      [ "Flood Protection"],
       [],
       ["Reduction in Damage Costs"]
 
@@ -1454,13 +1463,14 @@
     "pilot_name":["Lisieux (Petit Lieu river bank)"],
     "region_name": "Normandy",
     "region_hazard_level": ["Floods", "Soil Erosion"],
-    "description": "This ongoing study focuses on  the redevelopment of the Petit Lieu riverbank in Lisieux, combining house relocation and NBS to reduce future flood risks. Several scenarios were simulated following the 2019 floods, including stream renaturation and building removal. The selected scenario redesigns the riverbank with a new riverbed and targeted NBS. Visualisation through a digital twin supports decision-making, communication with local actors, and future renaturation planning.",
+    "description": "The solution focuses on the reopening and renaturation of the “Petit Lieu” stream in Lisieux to reduce flood risk. Modelling is used to demonstrate the potential effects of the proposed intervention. Different scenarios can also be explored, including changes in upstream land-use practices, to illustrate how such measures could influence downstream flood risk and support communication and awareness among local stakeholders.",
     "geographic_extent": [
         [
             "FR",
             "FRD",
-            "FRD22",
-            "FRD223"
+            "FRD1",
+            "FRD11",
+            "FR14366"
         ]
     ],
     
@@ -1573,7 +1583,10 @@
     "geographic_extent": [
         [
             "FR",
-            "FRD"
+            "FRD",
+            "FRD1",
+            "FRD12",
+            "FRD121"
         ]
     ],
     
@@ -1598,7 +1611,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "Planned",
+    "solution_status" : "In Development",
     "data_categories": ["Hydrography", "Transport networks", "Meteorological geographical features", "Buildings", "Elevation"],
     "data": [
         {
@@ -1691,8 +1704,9 @@
       [
         "FR",
         "FRD",
+        "FRD2",
         "FRD22",
-        "FRD221"
+        "FR76057"
     ]
     ],
     
@@ -1713,7 +1727,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "Planned",
+    "solution_status" : "In Development",
     "data_categories": ["Hydrography", "Transport networks", "Meteorological geographical features", "Buildings", "Elevation"],
     "data": [
         {
@@ -1806,8 +1820,9 @@
       [
         "FR",
         "FRD",
-        "FRD22",
-        "FRD223"
+        "FRD1",
+        "FRD11",
+        "FR14366"
     ]
     ],
     
@@ -1922,14 +1937,16 @@
       [
         "FR",
         "FRD",
-        "FRD22",
-        "FRD223"
+        "FRD1",
+        "FRD11",
+        "FR14366"
     ],
     [
       "FR",
       "FRD",
+      "FRD2",
       "FRD22",
-      "FRD221"
+      "FR76057"
     ]
     ],
     
@@ -1951,7 +1968,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "Planned",
+    "solution_status" : "In Development",
     "data_categories": ["Hydrography", "Transport networks", "Meteorological geographical features", "Buildings", "Elevation"],
     "data": [
         {
@@ -2044,6 +2061,7 @@
       [
         "FR",
         "FRD",
+        "FRD2",
         "FRD22",
         "FRD222"
       ]
@@ -2128,7 +2146,7 @@
         "$oid": "19"
     },
     "solution_name":"GIEC Normand Action Plan",
-    "pilot_name":["N/A"],
+    "pilot_name":["Normandy"],
     "region_name": "Normandy",
     "region_hazard_level": ["Floods", "Soil Erosion"],
     "description": "Action plan with 34 proposals aiming at mitigating and adapting to climate change in Normandy, covering topics such as renewable energies, energy efficiency, research, and development.",
@@ -2219,6 +2237,7 @@
       [
         "FR",
         "FRD",
+        "FRD1",
         "FRD11",
         "FRD112"
       ]
@@ -2329,6 +2348,7 @@
       [
         "FR",
         "FRD",
+        "FRD1",
         "FRD11",
         "FRD112"
       ]
@@ -2398,6 +2418,7 @@
       [
         "FR",
         "FRD",
+        "FRD1",
         "FRD11",
         "FRD113"
       ]
@@ -2473,6 +2494,9 @@
     "geographic_extent": [
         [
             "FR",
+            "FRF",
+            "FRF3", 
+            "FRF33",
             "FR57463"
         ]
     ],
@@ -2556,6 +2580,7 @@
     "geographic_extent": [
         [
             "EL",
+            "EL5",
             "EL51",
             "EL512",
             "EL5121"
@@ -2578,12 +2603,51 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "Planned",
-    "data_categories": [],
+    "data_categories": ["Natural risk zones","Elevation", "Atmospheric conditions", "Environmental monitoring facilities"],
     "data": [
-        {
-         
-        }
-      ],
+      {
+        "type": "Areas of Potential Significant Flood Risk (APSFR)",
+        "format": "Vector (Shapefile)",
+        "provider": "Flood Risk Management Plans of Greece",
+        "contact": "Via contact form",
+        "link": "https://floods.ypeka.gr/"
+      },
+      {
+        "type": "Digital Elevation Model (DEM) and Digital Surface Model (DSM)",
+        "format": "Raster dataset",
+        "provider": "Hellenic Cadastre (Ktimatologio)",
+        "contact": "Via contact form",
+        "link": "https://www.ktimatologio.gr/"
+      },
+      {
+        "type": "Historic Floods",
+        "format": "Vector (Shapefile)",
+        "provider": "Flood Risk Management Plans of Greece",
+        "contact": "Via contact form",
+        "link": "https://floods.ypeka.gr/"
+      },
+      {
+        "type": "Meteorological observations",
+        "format": "Tabular (Time-series)",
+        "provider": "Hellenic National Meteorological Service (HNMS) / Democritus University of Thrace (DUTH)",
+        "contact": "Via contact form",
+        "link": "https://www.emy.gr/en?area=general-forecast; https://resist.pme.duth.gr/"
+      },
+      {
+        "type": "Rainfall Intensity - National IDF curve parameters",
+        "format": "Vector (Grid)",
+        "provider": "Democritus University of Thrace; Flood Risk Management Plans of Greece (2nd Cycle)",
+        "contact": "itsoukal@civil.duth.gr",
+        "link": "https://itsoukal.shinyapps.io/IDFs_GR/_w_79ffea3b1c7f45d58802d6c1d88ce702/?tab=Map%3A%20Parameters"
+      },
+      {
+        "type": "Telemetry station measurements of water quality and water level",
+        "format": "Tabular (Time-series)",
+        "provider": "Democritus University of Thrace (DUTH)",
+        "contact": "Via contact form",
+        "link": "https://resist.pme.duth.gr/"
+      }
+    ],
       "tools_platforms": [
         [],
         ["Software", "Data analysis tools"],
@@ -2631,12 +2695,14 @@
     "geographic_extent": [
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5121"
       ],
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5122"
@@ -2661,12 +2727,73 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "Planned",
-    "data_categories": [],
+    "data_categories": [
+      "Natural Risk Zones",
+      "Land Cover",
+      "Land Use",
+      "Elevation",
+      "Atmospheric Conditions",
+      "Meteorological Geographical Features",
+      "Hydrography"
+    ],
     "data": [
-        {
-         
-        }
-      ],
+      {
+        "type": "Areas of Potential Significant Flood Risk (APSFR)",
+        "format": "Vector (Shapefile)",
+        "provider": "Flood Risk Management Plans of Greece",
+        "contact": "Via contact form",
+        "link": "https://floods.ypeka.gr/"
+      },
+      {
+        "type": "Corine Land Use Land Cover (LULC)",
+        "format": "Vector (Shapefile); Raster dataset",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      },
+      {
+        "type": "Digital Elevation Model (DEM) and Digital Surface Model (DSM)",
+        "format": "Raster dataset",
+        "provider": "Hellenic Cadastre (Ktimatologio)",
+        "contact": "Via contact form",
+        "link": "https://www.ktimatologio.gr/"
+      },
+      {
+        "type": "Historic Floods",
+        "format": "Vector (Shapefile)",
+        "provider": "Flood Risk Management Plans of Greece",
+        "contact": "Via contact form",
+        "link": "https://floods.ypeka.gr/"
+      },
+      {
+        "type": "Meteorological observations",
+        "format": "Tabular (Time-series)",
+        "provider": "Hellenic National Meteorological Service (HNMS) / Democritus University of Thrace (DUTH)",
+        "contact": "Via contact form",
+        "link": "https://www.emy.gr/en?area=general-forecast; https://resist.pme.duth.gr/"
+      },
+      {
+        "type": "Rainfall Intensity - National IDF curve parameters",
+        "format": "Vector (Grid)",
+        "provider": "Democritus University of Thrace; Flood Risk Management Plans of Greece (2nd Cycle)",
+        "contact": "itsoukal@civil.duth.gr",
+        "link": "https://itsoukal.shinyapps.io/IDFs_GR/_w_79ffea3b1c7f45d58802d6c1d88ce702/?tab=Map%3A%20Parameters"
+      },
+      {
+        "type": "Regional climate model projections for precipitation and temperature",
+        "format": "Grid / NetCD",
+        "provider": "Ministry of Environment and Energy (YPEN)",
+        "contact": "Via contact form",
+        "link": "https://mapsportal.ypen.gr/#/"
+      },
+      {
+        "type": "Surface water bodies and  river basin districts",
+        "format": "Vector (Shapefile)",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      }
+    ],
       "tools_platforms": [
         [],
         ["Software", "Data analysis tools"],
@@ -2702,12 +2829,14 @@
     "geographic_extent": [
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5121"
       ],
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5122"
@@ -2735,12 +2864,43 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "Planned",
-    "data_categories": [],
+    "data_categories": [
+      "Land Cover",
+      "Land Use",
+      "Elevation",
+      "Protected Sites",
+      "Meteorological Geographical Features"
+    ],
     "data": [
-        {
-         
-        }
-      ],
+      {
+        "type": "Corine Land Use Land Cover (LULC)",
+        "format": "Vector (Shapefile); Raster dataset",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      },
+      {
+        "type": "Digital Elevation Model (DEM) and Digital Surface Model (DSM)",
+        "format": "Raster dataset",
+        "provider": "Hellenic Cadastre (Ktimatologio)",
+        "contact": "Via contact form",
+        "link": "https://www.ktimatologio.gr/"
+      },
+      {
+        "type": "Natura 2000 protected areas",
+        "format": "Vector (Shapefile)",
+        "provider": "Ministry of Environment and Energy (YPEN)",
+        "contact": "Via contact form",
+        "link": "https://ypen.gov.gr/perivallon/viopoikilotita/diktyo-natura-2000/"
+      },
+      {
+        "type": "Regional climate model projections for precipitation and temperature",
+        "format": "Grid / NetCD",
+        "provider": "Ministry of Environment and Energy (YPEN)",
+        "contact": "Via contact form",
+        "link": "https://mapsportal.ypen.gr/#/"
+      }
+    ],
       "tools_platforms": [
         [],
         ["Software", "Data analysis tools"],
@@ -2776,12 +2936,14 @@
     "geographic_extent": [
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5121"
       ],
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5122"
@@ -2807,12 +2969,59 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "Planned",
-    "data_categories": [],
+    "data_categories": [
+      "Natural Risk Zones",
+      "Land Cover",
+      "Land Use",
+      "Elevation",
+      "Geology",
+      "Soil",
+      "Hydrography"
+    ],
     "data": [
-        {
-         
-        }
-      ],
+      {
+        "type": "Areas of Potential Significant Flood Risk (APSFR)",
+        "format": "Vector (Shapefile)",
+        "provider": "Flood Risk Management Plans of Greece",
+        "contact": "Via contact form",
+        "link": "https://floods.ypeka.gr/"
+      },
+      {
+        "type": "Corine Land Use Land Cover (LULC)",
+        "format": "Vector (Shapefile); Raster dataset",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      },
+      {
+        "type": "Digital Elevation Model (DEM) and Digital Surface Model (DSM)",
+        "format": "Raster dataset",
+        "provider": "Hellenic Cadastre (Ktimatologio)",
+        "contact": "Via contact form",
+        "link": "https://www.ktimatologio.gr/"
+      },
+      {
+        "type": "Geological formations and hydro-lithological units",
+        "format": "Vector (Shapefile)",
+        "provider": "Hellenic Survey of Geology and Mineral Exploration (HSGME)",
+        "contact": "Via contact form",
+        "link": "https://eagme.gr/site/services"
+      },
+      {
+        "type": "Soil Data",
+        "format": "Vector (Shapefile)",
+        "provider": "Greek Agricultural Payments Organisation (OPEKEPE)",
+        "contact": "Via contact form",
+        "link": "https://eae.opekepe.gov.gr/landing-page"
+      },
+      {
+        "type": "Surface water bodies and  river basin districts",
+        "format": "Vector (Shapefile)",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      }
+    ],
       "tools_platforms": [
         [],
         ["Software", "Data analysis tools"],
@@ -2848,6 +3057,7 @@
     "geographic_extent": [
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5121"
@@ -2871,12 +3081,49 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "In Development",
-    "data_categories": [],
+    "data_categories": [
+      "Natural Risk Zones",
+      "Elevation",
+      "Atmospheric Conditions",
+      "Hydrography"
+    ],
     "data": [
-        {
-         
-        }
-      ],
+      {
+        "type": "Areas of Potential Significant Flood Risk (APSFR)",
+        "format": "Vector (Shapefile)",
+        "provider": "Flood Risk Management Plans of Greece",
+        "contact": "Via contact form",
+        "link": "https://floods.ypeka.gr/"
+      },
+      {
+        "type": "Digital Elevation Model (DEM) and Digital Surface Model (DSM)",
+        "format": "Raster dataset",
+        "provider": "Hellenic Cadastre (Ktimatologio)",
+        "contact": "Via contact form",
+        "link": "https://www.ktimatologio.gr/"
+      },
+      {
+        "type": "Historic Floods",
+        "format": "Vector (Shapefile)",
+        "provider": "Flood Risk Management Plans of Greece",
+        "contact": "Via contact form",
+        "link": "https://floods.ypeka.gr/"
+      },
+      {
+        "type": "Rainfall Intensity - National IDF curve parameters",
+        "format": "Vector (Grid)",
+        "provider": "Democritus University of Thrace; Flood Risk Management Plans of Greece (2nd Cycle)",
+        "contact": "itsoukal@civil.duth.gr",
+        "link": "https://itsoukal.shinyapps.io/IDFs_GR/_w_79ffea3b1c7f45d58802d6c1d88ce702/?tab=Map%3A%20Parameters"
+      },
+      {
+        "type": "Surface water bodies and  river basin districts",
+        "format": "Vector (Shapefile)",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      }
+    ],
       "tools_platforms": [
         [],
         ["Software", "Data analysis tools"],
@@ -2923,6 +3170,7 @@
     "geographic_extent": [
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5121"
@@ -2946,12 +3194,57 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "In Development",
-    "data_categories": [],
+    "data_categories": [
+      "Natural Risk Zones",
+      "Elevation",
+      "Geology",
+      "Hydrography",
+      "Environmental Monitoring Facilities"
+    ],
     "data": [
-        {
-         
-        }
-      ],
+      {
+        "type": "Areas of Potential Significant Flood Risk (APSFR)",
+        "format": "Vector (Shapefile)",
+        "provider": "Flood Risk Management Plans of Greece",
+        "contact": "Via contact form",
+        "link": "https://floods.ypeka.gr/"
+      },
+      {
+        "type": "Digital Elevation Model (DEM) and Digital Surface Model (DSM)",
+        "format": "Raster dataset",
+        "provider": "Hellenic Cadastre (Ktimatologio)",
+        "contact": "Via contact form",
+        "link": "https://www.ktimatologio.gr/"
+      },
+      {
+        "type": "Geological formations and hydro-lithological units",
+        "format": "Vector (Shapefile)",
+        "provider": "Hellenic Survey of Geology and Mineral Exploration (HSGME)",
+        "contact": "Via contact form",
+        "link": "https://eagme.gr/site/services"
+      },
+      {
+        "type": "Historic Floods",
+        "format": "Vector (Shapefile)",
+        "provider": "Flood Risk Management Plans of Greece",
+        "contact": "Via contact form",
+        "link": "https://floods.ypeka.gr/"
+      },
+      {
+        "type": "Surface water bodies and  river basin districts",
+        "format": "Vector (Shapefile)",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      },
+      {
+        "type": "Telemetry station measurements of water quality and water level",
+        "format": "Tabular (Time-series)",
+        "provider": "Democritus University of Thrace (DUTH)",
+        "contact": "Via contact form",
+        "link": "https://resist.pme.duth.gr/"
+      }
+    ],
       "tools_platforms": [
         [],
         ["Software", "Data analysis tools"],
@@ -2998,12 +3291,14 @@
     "geographic_extent": [
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5121"
       ],
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5122"
@@ -3032,12 +3327,50 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "In Development",
-    "data_categories": [],
+    "data_categories": [
+      "Natural Risk Zones",
+      "Land Cover",
+      "Land Use",
+      "Elevation",
+      "Hydrography"
+    ],
     "data": [
-        {
-         
-        }
-      ],
+      {
+        "type": "Areas of Potential Significant Flood Risk (APSFR)",
+        "format": "Vector (Shapefile)",
+        "provider": "Flood Risk Management Plans of Greece",
+        "contact": "Via contact form",
+        "link": "https://floods.ypeka.gr/"
+      },
+      {
+        "type": "Corine Land Use Land Cover (LULC)",
+        "format": "Vector (Shapefile); Raster dataset",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      },
+      {
+        "type": "Digital Elevation Model (DEM) and Digital Surface Model (DSM)",
+        "format": "Raster dataset",
+        "provider": "Hellenic Cadastre (Ktimatologio)",
+        "contact": "Via contact form",
+        "link": "https://www.ktimatologio.gr/"
+      },
+      {
+        "type": "Historic Floods",
+        "format": "Vector (Shapefile)",
+        "provider": "Flood Risk Management Plans of Greece",
+        "contact": "Via contact form",
+        "link": "https://floods.ypeka.gr/"
+      },
+      {
+        "type": "Surface water bodies and  river basin districts",
+        "format": "Vector (Shapefile)",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      }
+    ],
       "tools_platforms": [
         [],
         ["Software", "Data analysis tools"],
@@ -3084,12 +3417,14 @@
     "geographic_extent": [
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5121"
       ],
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5122"
@@ -3118,12 +3453,59 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "In Development",
-    "data_categories": [],
+    "data_categories": [
+      "Natural Risk Zones",
+      "Land Cover",
+      "Land Use",
+      "Elevation",
+      "Protected Sites",
+      "Soil",
+      "Hydrography"
+    ],
     "data": [
-        {
-         
-        }
-      ],
+      {
+        "type": "Areas of Potential Significant Flood Risk (APSFR)",
+        "format": "Vector (Shapefile)",
+        "provider": "Flood Risk Management Plans of Greece",
+        "contact": "Via contact form",
+        "link": "https://floods.ypeka.gr/"
+      },
+      {
+        "type": "Corine Land Use Land Cover (LULC)",
+        "format": "Vector (Shapefile); Raster dataset",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      },
+      {
+        "type": "Digital Elevation Model (DEM) and Digital Surface Model (DSM)",
+        "format": "Raster dataset",
+        "provider": "Hellenic Cadastre (Ktimatologio)",
+        "contact": "Via contact form",
+        "link": "https://www.ktimatologio.gr/"
+      },
+      {
+        "type": "Natura 2000 protected areas",
+        "format": "Vector (Shapefile)",
+        "provider": "Ministry of Environment and Energy (YPEN)",
+        "contact": "Via contact form",
+        "link": "https://ypen.gov.gr/perivallon/viopoikilotita/diktyo-natura-2000/"
+      },
+      {
+        "type": "Soil Data",
+        "format": "Vector (Shapefile)",
+        "provider": "Greek Agricultural Payments Organisation (OPEKEPE)",
+        "contact": "Via contact form",
+        "link": "https://eae.opekepe.gov.gr/landing-page"
+      },
+      {
+        "type": "Surface water bodies and  river basin districts",
+        "format": "Vector (Shapefile)",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      }
+    ],
       "tools_platforms": [
         [],
         ["Software", "Data analysis tools"],
@@ -3170,12 +3552,14 @@
     "geographic_extent": [
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5121"
       ],
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5122"
@@ -3204,12 +3588,65 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "In Development",
-    "data_categories": [],
+    "data_categories": [
+      "Natural Risk Zones",
+      "Elevation",
+      "Geology",
+      "Atmospheric Conditions",
+      "Soil",
+      "Hydrography"
+    ],
     "data": [
-        {
-         
-        }
-      ],
+      {
+        "type": "Areas of Potential Significant Flood Risk (APSFR)",
+        "format": "Vector (Shapefile)",
+        "provider": "Flood Risk Management Plans of Greece",
+        "contact": "Via contact form",
+        "link": "https://floods.ypeka.gr/"
+      },
+      {
+        "type": "Digital Elevation Model (DEM) and Digital Surface Model (DSM)",
+        "format": "Raster dataset",
+        "provider": "Hellenic Cadastre (Ktimatologio)",
+        "contact": "Via contact form",
+        "link": "https://www.ktimatologio.gr/"
+      },
+      {
+        "type": "Geological formations and hydro-lithological units",
+        "format": "Vector (Shapefile)",
+        "provider": "Hellenic Survey of Geology and Mineral Exploration (HSGME)",
+        "contact": "Via contact form",
+        "link": "https://eagme.gr/site/services"
+      },
+      {
+        "type": "Meteorological observations",
+        "format": "Tabular (Time-series)",
+        "provider": "Hellenic National Meteorological Service (HNMS) / Democritus University of Thrace (DUTH)",
+        "contact": "Via contact form",
+        "link": "https://www.emy.gr/en?area=general-forecast; https://resist.pme.duth.gr/"
+      },
+      {
+        "type": "Rainfall Intensity - National IDF curve parameters",
+        "format": "Vector (Grid)",
+        "provider": "Democritus University of Thrace; Flood Risk Management Plans of Greece (2nd Cycle)",
+        "contact": "itsoukal@civil.duth.gr",
+        "link": "https://itsoukal.shinyapps.io/IDFs_GR/_w_79ffea3b1c7f45d58802d6c1d88ce702/?tab=Map%3A%20Parameters"
+      },
+      {
+        "type": "Soil Data",
+        "format": "Vector (Shapefile)",
+        "provider": "Greek Agricultural Payments Organisation (OPEKEPE)",
+        "contact": "Via contact form",
+        "link": "https://eae.opekepe.gov.gr/landing-page"
+      },
+      {
+        "type": "Surface water bodies and  river basin districts",
+        "format": "Vector (Shapefile)",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      }
+    ],
       "tools_platforms": [
         [],
         ["Software", "Data analysis tools"],
@@ -3256,12 +3693,14 @@
     "geographic_extent": [
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5121"
       ],
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5122"
@@ -3285,12 +3724,59 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "In Development",
-    "data_categories": [],
+    "data_categories": [
+      "Land Cover",
+      "Land Use",
+      "Elevation",
+      "Atmospheric Conditions",
+      "Natural Risk Zones",
+      "Hydrography",
+      "Buildings"
+    ],
     "data": [
-        {
-         
-        }
-      ],
+      {
+        "type": "Corine Land Use Land Cover (LULC)",
+        "format": "Vector (Shapefile); Raster dataset",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      },
+      {
+        "type": "Digital Elevation Model (DEM) and Digital Surface Model (DSM)",
+        "format": "Raster dataset",
+        "provider": "Hellenic Cadastre (Ktimatologio)",
+        "contact": "Via contact form",
+        "link": "https://www.ktimatologio.gr/"
+      },
+      {
+        "type": "Meteorological observations",
+        "format": "Tabular (Time-series)",
+        "provider": "Hellenic National Meteorological Service (HNMS) / Democritus University of Thrace (DUTH)",
+        "contact": "Via contact form",
+        "link": "https://www.emy.gr/en?area=general-forecast; https://resist.pme.duth.gr/"
+      },
+      {
+        "type": "Rainfall Intensity - National IDF curve parameters",
+        "format": "Vector (Grid)",
+        "provider": "Democritus University of Thrace; Flood Risk Management Plans of Greece (2nd Cycle)",
+        "contact": "itsoukal@civil.duth.gr",
+        "link": "https://itsoukal.shinyapps.io/IDFs_GR/_w_79ffea3b1c7f45d58802d6c1d88ce702/?tab=Map%3A%20Parameters"
+      },
+      {
+        "type": "Surface water bodies and  river basin districts",
+        "format": "Vector (Shapefile)",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      },
+      {
+        "type": "Urban building density and height",
+        "format": "Vector (Shapefile); Raster dataset",
+        "provider": "European Environment Agency - Copernicus",
+        "contact": "sdi@eea.europa.eu",
+        "link": "https://land.copernicus.eu/en/products/high-resolution-layer-imperviousness/impervious-built-up-2018; https://land.copernicus.eu/en/products/urban-atlas/building-height-2012"
+      }
+    ],
       "tools_platforms": [
         [],
         ["Software", "Data analysis tools"],
@@ -3337,12 +3823,14 @@
     "geographic_extent": [
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5121"
       ],
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5122"
@@ -3371,12 +3859,59 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "In Development",
-    "data_categories": [],
+   "data_categories": [
+      "Land Cover",
+      "Land Use",
+      "Elevation",
+      "Atmospheric Conditions",
+      "Natural Risk Zones",
+      "Soil",
+      "Buildings"
+    ],
     "data": [
-        {
-         
-        }
-      ],
+      {
+        "type": "Corine Land Use Land Cover (LULC)",
+        "format": "Vector (Shapefile); Raster dataset",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      },
+      {
+        "type": "Digital Elevation Model (DEM) and Digital Surface Model (DSM)",
+        "format": "Raster dataset",
+        "provider": "Hellenic Cadastre (Ktimatologio)",
+        "contact": "Via contact form",
+        "link": "https://www.ktimatologio.gr/"
+      },
+      {
+        "type": "Meteorological observations",
+        "format": "Tabular (Time-series)",
+        "provider": "Hellenic National Meteorological Service (HNMS) / Democritus University of Thrace (DUTH)",
+        "contact": "Via contact form",
+        "link": "https://www.emy.gr/en?area=general-forecast; https://resist.pme.duth.gr/"
+      },
+      {
+        "type": "Rainfall Intensity - National IDF curve parameters",
+        "format": "Vector (Grid)",
+        "provider": "Democritus University of Thrace; Flood Risk Management Plans of Greece (2nd Cycle)",
+        "contact": "itsoukal@civil.duth.gr",
+        "link": "https://itsoukal.shinyapps.io/IDFs_GR/_w_79ffea3b1c7f45d58802d6c1d88ce702/?tab=Map%3A%20Parameters"
+      },
+      {
+        "type": "Soil Data",
+        "format": "Vector (Shapefile)",
+        "provider": "Greek Agricultural Payments Organisation (OPEKEPE)",
+        "contact": "Via contact form",
+        "link": "https://eae.opekepe.gov.gr/landing-page"
+      },
+      {
+        "type": "Urban building density and height",
+        "format": "Vector (Shapefile); Raster dataset",
+        "provider": "European Environment Agency - Copernicus",
+        "contact": "sdi@eea.europa.eu",
+        "link": "https://land.copernicus.eu/en/products/high-resolution-layer-imperviousness/impervious-built-up-2018; https://land.copernicus.eu/en/products/urban-atlas/building-height-2012"
+      }
+    ],
       "tools_platforms": [
         [],
         ["Software", "Data analysis tools"],
@@ -3423,12 +3958,14 @@
     "geographic_extent": [
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5121"
       ],
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5122"
@@ -3457,12 +3994,51 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "In Development",
-    "data_categories": [],
+    "data_categories": [
+      "Agricultural and aquaculture facilities",
+      "Land Cover",
+      "Land Use",
+      "Atmospheric Conditions",
+      "Natural Risk Zones",
+      "Soil"
+    ],
     "data": [
-        {
-         
-        }
-      ],
+      {
+        "type": "Agricultural parcels with crop type attributes",
+        "format": "Vector (Shapefile)",
+        "provider": "Greek Agricultural Payments Organisation (OPEKEPE)",
+        "contact": "Via contact form",
+        "link": "https://eae.opekepe.gov.gr/landing-page"
+      },
+      {
+        "type": "Corine Land Use Land Cover (LULC)",
+        "format": "Vector (Shapefile); Raster dataset",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      },
+      {
+        "type": "Meteorological observations",
+        "format": "Tabular (Time-series)",
+        "provider": "Hellenic National Meteorological Service (HNMS) / Democritus University of Thrace (DUTH)",
+        "contact": "Via contact form",
+        "link": "https://www.emy.gr/en?area=general-forecast; https://resist.pme.duth.gr/"
+      },
+      {
+        "type": "Rainfall Intensity - National IDF curve parameters",
+        "format": "Vector (Grid)",
+        "provider": "Democritus University of Thrace; Flood Risk Management Plans of Greece (2nd Cycle)",
+        "contact": "itsoukal@civil.duth.gr",
+        "link": "https://itsoukal.shinyapps.io/IDFs_GR/_w_79ffea3b1c7f45d58802d6c1d88ce702/?tab=Map%3A%20Parameters"
+      },
+      {
+        "type": "Soil Data",
+        "format": "Vector (Shapefile)",
+        "provider": "Greek Agricultural Payments Organisation (OPEKEPE)",
+        "contact": "Via contact form",
+        "link": "https://eae.opekepe.gov.gr/landing-page"
+      }
+    ],
       "tools_platforms": [
         [],
         ["Software", "Data analysis tools"],
@@ -3509,12 +4085,14 @@
     "geographic_extent": [
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5121"
       ],
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5122"
@@ -3539,12 +4117,43 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "In Development",
-    "data_categories": [],
+    "data_categories": [
+      "Agricultural and aquaculture facilities",
+      "Land Cover",
+      "Land Use",
+      "Protected Sites",
+      "Soil"
+    ],
     "data": [
-        {
-         
-        }
-      ],
+      {
+        "type": "Agricultural parcels with crop type attributes",
+        "format": "Vector (Shapefile)",
+        "provider": "Greek Agricultural Payments Organisation (OPEKEPE)",
+        "contact": "Via contact form",
+        "link": "https://eae.opekepe.gov.gr/landing-page"
+      },
+      {
+        "type": "Corine Land Use Land Cover (LULC)",
+        "format": "Vector (Shapefile); Raster dataset",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      },
+      {
+        "type": "Natura 2000 protected areas",
+        "format": "Vector (Shapefile)",
+        "provider": "Ministry of Environment and Energy (YPEN)",
+        "contact": "Via contact form",
+        "link": "https://ypen.gov.gr/perivallon/viopoikilotita/diktyo-natura-2000/"
+      },
+      {
+        "type": "Soil Data",
+        "format": "Vector (Shapefile)",
+        "provider": "Greek Agricultural Payments Organisation (OPEKEPE)",
+        "contact": "Via contact form",
+        "link": "https://eae.opekepe.gov.gr/landing-page"
+      }
+    ],
       "tools_platforms": [
         [],
         ["Software", "Data analysis tools"],
@@ -3591,12 +4200,14 @@
     "geographic_extent": [
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5121"
       ],
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5122"
@@ -3622,12 +4233,51 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "Planned",
-    "data_categories": [],
+    "data_categories": [
+      "Land Cover",
+      "Land Use",
+      "Elevation",
+      "Protected Sites",
+      "Hydrography",
+      "Buildings"
+    ],
     "data": [
-        {
-         
-        }
-      ],
+      {
+        "type": "Corine Land Use Land Cover (LULC)",
+        "format": "Vector (Shapefile); Raster dataset",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      },
+      {
+        "type": "Digital Elevation Model (DEM) and Digital Surface Model (DSM)",
+        "format": "Raster dataset",
+        "provider": "Hellenic Cadastre (Ktimatologio)",
+        "contact": "Via contact form",
+        "link": "https://www.ktimatologio.gr/"
+      },
+      {
+        "type": "Natura 2000 protected areas",
+        "format": "Vector (Shapefile)",
+        "provider": "Ministry of Environment and Energy (YPEN)",
+        "contact": "Via contact form",
+        "link": "https://ypen.gov.gr/perivallon/viopoikilotita/diktyo-natura-2000/"
+      },
+      {
+        "type": "Surface water bodies and  river basin districts",
+        "format": "Vector (Shapefile)",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      },
+      {
+        "type": "Urban building density and height",
+        "format": "Vector (Shapefile); Raster dataset",
+        "provider": "European Environment Agency - Copernicus",
+        "contact": "sdi@eea.europa.eu",
+        "link": "https://land.copernicus.eu/en/products/high-resolution-layer-imperviousness/impervious-built-up-2018; https://land.copernicus.eu/en/products/urban-atlas/building-height-2012"
+      }
+    ],
       "tools_platforms": [
         [],
         ["Software", "Data analysis tools"],
@@ -3674,12 +4324,14 @@
     "geographic_extent": [
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5121"
       ],
       [
         "EL",
+        "EL5",
         "EL51",
         "EL512",
         "EL5122"
@@ -3706,12 +4358,203 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "Planned",
-    "data_categories": [],
+    "data_categories": [
+      "Natural Risk Zones",
+      "Land Cover",
+      "Land Use",
+      "Elevation",
+      "Meteorological Geographical Features",
+      "Hydrography",
+      "Buildings"
+    ],
     "data": [
-        {
-         
-        }
+      {
+        "type": "Areas of Potential Significant Flood Risk (APSFR)",
+        "format": "Vector (Shapefile)",
+        "provider": "Flood Risk Management Plans of Greece",
+        "contact": "Via contact form",
+        "link": "https://floods.ypeka.gr/"
+      },
+      {
+        "type": "Corine Land Use Land Cover (LULC)",
+        "format": "Vector (Shapefile); Raster dataset",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      },
+      {
+        "type": "Digital Elevation Model (DEM) and Digital Surface Model (DSM)",
+        "format": "Raster dataset",
+        "provider": "Hellenic Cadastre (Ktimatologio)",
+        "contact": "Via contact form",
+        "link": "https://www.ktimatologio.gr/"
+      },
+      {
+        "type": "Historic Floods",
+        "format": "Vector (Shapefile)",
+        "provider": "Flood Risk Management Plans of Greece",
+        "contact": "Via contact form",
+        "link": "https://floods.ypeka.gr/"
+      },
+      {
+        "type": "Regional climate model projections for precipitation and temperature",
+        "format": "Grid / NetCD",
+        "provider": "Ministry of Environment and Energy (YPEN)",
+        "contact": "Via contact form",
+        "link": "https://mapsportal.ypen.gr/#/"
+      },
+      {
+        "type": "Surface water bodies and  river basin districts",
+        "format": "Vector (Shapefile)",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      },
+      {
+        "type": "Urban building density and height",
+        "format": "Vector (Shapefile); Raster dataset",
+        "provider": "European Environment Agency - Copernicus",
+        "contact": "sdi@eea.europa.eu",
+        "link": "https://land.copernicus.eu/en/products/high-resolution-layer-imperviousness/impervious-built-up-2018; https://land.copernicus.eu/en/products/urban-atlas/building-height-2012"
+      }
+    ],
+      "tools_platforms": [
+        [],
+        ["Software", "Data analysis tools"],
+        [],
+        []
+        ],
+    "tools": [
+      {
+        "name": "ArcGIS and QGIS",
+        "description": "Using them to collect all the necessary geospatial data, which are needed for the hydraulic simulation of rivers.",
+        "contact":"Via contact form",
+        "link": ["https://www.esri.com/en-us/arcgis/about-arcgis/overview", "https://qgis.org/en/site/"]
+      },
+      {
+        "name": "HEC-RAS, HEC-HMS, HEC-FIA, SWAT Model",
+        "description": "Open-access hydrological, soil, and water assessment tools for river basin management are regularly used to simulate Kosynthos and Laspias rivers as case studies by the team.",
+        "contact":"Via contact form",
+        "link": ["https://www.hec.usace.army.mil/software/hec-ras/", "https://www.hec.usace.army.mil/software/hec-hms/", "https://www.hec.usace.army.mil/software/hec-fia/", "https://swat.tamu.edu/"]
+      },
+      {
+        "name": "Python, Power BI",
+        "description": "These tools are appropriate for data processing and analysis and for creating interactive data visualizations and dashboards.",
+        "contact":"Via contact form",
+        "link": ["https://www.python.org/", "https://www.microsoft.com/en-us/power-platform/products/power-bi"]
+      },
+      {
+        "name": "AI/ML/DL algorithms",
+        "description": "AI/ML/DL algorithms are utilized for processing complex datasets, resulting in reliable predictions. Techniques like decision trees, random forests, neural networks, support vector machines, and clustering methods such as k-means and hierarchical clustering have been applied across domains like image and speech recognition, and recommendation systems.",
+        "contact":"N/A",
+        "link": ["N/A"]
+      }
+
+    ]
+  },
+  {
+    "_id": {
+        "$oid": "39"
+    },
+    "solution_name": "SME Resillience App",
+    "pilot_name":["Laspias basin", "Kosynthos basin"],
+    "region_name": "Eastern Macedonia and Thrace",
+    "region_hazard_level": ["Floods", "Droughts"],
+    "description": "The SME Resilience App helps small and medium enterprises decide whether a nature-based measure against floods, heavy rain or drought is worth the investment. In about 20 questions, the owner describes past damage and candidate solutions; the app returns an answer in today's euros, with payback, return and the figures banks and funding programmes ask for. Calculations follow the openly licensed GIZ Climate Expert method, complemented by open European environmental data. Building on ENORA's OneAquaHealth city dashboards and the proposals at the RESIST CBA workshop in September 2025, the first MVP is operational in Greek and English at res-invest.vercel.app. It is available to all RESIST partners, with two releases planned.",
+    "geographic_extent": [
+      [
+        "EL",
+        "EL5",
+        "EL51",
+        "EL512",
+        "EL5121"
       ],
+      [
+        "EL",
+        "EL5",
+        "EL51",
+        "EL512",
+        "EL5122"
+      ]
+    ],
+    "solution_type": ["Economic and Finance"],
+    "solution_goals": [
+      2.4,
+      4.6,
+      4.7,
+      7.2
+    ],
+    "ecosystem_service": [
+      [ "Flood Protection",
+        "Hazard Mitigation"
+        
+      ],
+      [],
+      ["Reduction in Damage Costs"]
+
+    ],
+    "project_affiliation" : "RESIST",
+    "solution_status" : "Implemented",
+    "data_categories": [
+      "Natural Risk Zones",
+      "Land Cover",
+      "Land Use",
+      "Elevation",
+      "Meteorological Geographical Features",
+      "Hydrography",
+      "Buildings"
+    ],
+    "data": [
+      {
+        "type": "Areas of Potential Significant Flood Risk (APSFR)",
+        "format": "Vector (Shapefile)",
+        "provider": "Flood Risk Management Plans of Greece",
+        "contact": "Via contact form",
+        "link": "https://floods.ypeka.gr/"
+      },
+      {
+        "type": "Corine Land Use Land Cover (LULC)",
+        "format": "Vector (Shapefile); Raster dataset",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      },
+      {
+        "type": "Digital Elevation Model (DEM) and Digital Surface Model (DSM)",
+        "format": "Raster dataset",
+        "provider": "Hellenic Cadastre (Ktimatologio)",
+        "contact": "Via contact form",
+        "link": "https://www.ktimatologio.gr/"
+      },
+      {
+        "type": "Historic Floods",
+        "format": "Vector (Shapefile)",
+        "provider": "Flood Risk Management Plans of Greece",
+        "contact": "Via contact form",
+        "link": "https://floods.ypeka.gr/"
+      },
+      {
+        "type": "Regional climate model projections for precipitation and temperature",
+        "format": "Grid / NetCD",
+        "provider": "Ministry of Environment and Energy (YPEN)",
+        "contact": "Via contact form",
+        "link": "https://mapsportal.ypen.gr/#/"
+      },
+      {
+        "type": "Surface water bodies and  river basin districts",
+        "format": "Vector (Shapefile)",
+        "provider": "Special Secretariat for Artificial Intelligence & Data Governance",
+        "contact": "Via contact form",
+        "link": "https://data.gov.gr/dataset/morfes-kalypsis-chriseon-gis-corine-corine-land-cover"
+      },
+      {
+        "type": "Urban building density and height",
+        "format": "Vector (Shapefile); Raster dataset",
+        "provider": "European Environment Agency - Copernicus",
+        "contact": "sdi@eea.europa.eu",
+        "link": "https://land.copernicus.eu/en/products/high-resolution-layer-imperviousness/impervious-built-up-2018; https://land.copernicus.eu/en/products/urban-atlas/building-height-2012"
+      }
+    ],
       "tools_platforms": [
         [],
         ["Software", "Data analysis tools"],
@@ -3749,10 +4592,10 @@
   
   {
     "_id": {
-        "$oid": "39"
+        "$oid": "40"
     },
     "solution_name":"Demo Houses on Water: Flood-Resistant Infrastructures",
-    "pilot_name": "Lemvig Municipality",
+    "pilot_name": ["Lemvig Harbour (Havnen 8 and Havnen 91)"],
     "region_name": "Central Denmark",
     "region_hazard_level": ["Floods"],
     "description": "This solution explores and tests flood-resistant construction techniques through two demonstration houses built at Lemvig Harbour in Central Denmark. Developed by VIA University College and the Danish Coastal Authority, the project showcases five key design principles for climate-robust buildings: structural zoning that separates wet and dry areas, use of climate-friendly and water-resistant materials, adaptable interior layouts, drainage-oriented design that accepts temporary flooding, and accessible constructions that allow easy repair and replacement after events. The demo houses engage residents, visitors, and practitioners, promoting practical, scalable approaches to building resilience against increasing flood risks.",
@@ -3761,7 +4604,15 @@
         "DK",
         "DK0",
         "DK04",
-        "DK8840" 
+        "DK041",
+        "DK88400" 
+    ],
+     [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK041",
+        "DK88401" 
     ]
     ],
     
@@ -3785,23 +4636,31 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "In Development",
-    "data_categories": ["Hydrography","Meteorological geographical features", "Elevation", "Orthoimagery", "Transport networks", "Land use", "Land cover", "Soil", "Population distribution - demography"],
+    "data_categories": [
+      "Meteorological Geographical Features",
+      "Elevation",
+      "Orthoimagery",
+      "Transport Networks",
+      "Hydrography",
+      "Land Use",
+      "Land Cover"
+    ],
     "data": [
-        {
-          "type": "Public data (basemap, orthophoto, buildings, roads, topographical map and DTM)",
-          "format": "Map, 3D-models, Web services (WMS, WMTS, WCS, WFS), GeoPackage, SHP, GeoTIFF",
-          "provider": "SDFI (Danish Agency for Data Supply and Infrastructure)",
-          "contact":"sdfi@sdfi.dk",
-          "link": "https://dataforsyningen.dk/data"
-        },
-        {
-          "type": "Statistical Data, Population Data",
-          "format": "Numeric (Tabular)",
-          "provider": "Statistics Denmark",
-          "contact":"dst@dst.dk",
-          "link": "https://www.dst.dk/en/Statistik/emner/borgere/befolkning/befolkningstal"
-        }
-      ],
+      {
+        "type": "Meteorological data",
+        "format": "Numeric and Geographic Data",
+        "provider": "DMI (Danish Meteorological Institute)",
+        "contact": "Via contact form",
+        "link": "https://www.dmi.dk/"
+      },
+      {
+        "type": "Public data (Basemap, Orthophoto, buildings, roads, topographical map, DTM, …)",
+        "format": "Map;\n3D-models;\nWeb services (WMS, WMTS, WCS, WFS);\n GeoPackage, SHP, GeoTIFF",
+        "provider": "SDFI (Danish Agency for Data Supply and Infrastructure)",
+        "contact": "sdfi@sdfi.dk",
+        "link": "https://dataforsyningen.dk/data"
+      }
+    ],
     "tools_platforms": [
         [],
         ["Decision support tool"],
@@ -3825,12 +4684,98 @@
 
     ]
   },
+   
   {
     "_id": {
-        "$oid": "40"
+        "$oid": "41"
+    },
+    "solution_name":"Coastal route and inspiration catalogue",
+    "pilot_name": ["Lemvig"],
+    "region_name": "Central Denmark",
+    "region_hazard_level": ["Floods"],
+    "description": "These solotions are tools to increase public awareness of the challenges and opportunities facing coastal areas and to creating greater interest and engagement in coastal development.",
+    "geographic_extent": [
+       [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK041",
+        "DK8840"
+      ]
+    ],
+    
+    "solution_type": ["Knowledge and Behavioural Change"],
+    "solution_goals": [
+      2.1,
+      2.2
+    ],
+    "ecosystem_service": [
+      [ "Flood Protection"
+      ],
+      [],
+      ["Education and Information"]
+
+    ],
+    "project_affiliation" : "RESIST",
+    "solution_status" : "Implemented",
+    "data_categories": [
+      "Elevation",
+      "Orthoimagery",
+      "Transport Networks",
+      "Hydrography",
+      "Land Use",
+      "Land Cover"
+    ],
+    "data": [
+      {
+        "type": "Public data (Basemap, Orthophoto, buildings, roads, topographical map, DTM, …)",
+        "format": "Map;\n3D-models;\nWeb services (WMS, WMTS, WCS, WFS);\n GeoPackage, SHP, GeoTIFF",
+        "provider": "SDFI (Danish Agency for Data Supply and Infrastructure)",
+        "contact": "sdfi@sdfi.dk",
+        "link": "https://dataforsyningen.dk/data"
+      }
+    ],
+    "tools_platforms": [
+        [],
+        ["Decision support tool"],
+        [],
+        ["Data portal"]
+        ],
+    "tools": [
+      {
+        "name": "KAMP",
+        "description": "Developed in C2C CC. KAMP is a basic climate adaptation and land use tool for municipal planning. It offers an overview of area and impact data, such as sea level rise and groundwater levels, at a screening level.However, users are advised to conduct further investigations before making decisions, as the tool is purely indicative and not responsible for its results' interpretation or use.",
+        "contact":"Via contact form",
+        "link": "https://kamp.klimatilpasning.dk/"
+      },
+      {
+        "name": "BEST Adapt (BEST Klimatilpasning)",
+        "description": "Developed in C2C CC by NIRAS.BEST Climate Adaptation is a user-friendly decision support tool for municipalities and utilities dealing with climate adaptation under new wastewater utilities legislation. Developed in 2021, it simplifies complex analyses and planning, aiding significant decisions on water service levels and cloudburst protection. Integrated with NIRAS' MapInfo webGIS system, it offers easy access, cost-benefit analyses, data overview, and quick screening for climate adaptation. Developed further in RESIST incl. non-monetary values and entire water cycle.",
+        "contact":"niras@niras.dk",
+        "link": "https://www.niras.dk/sektorer/data-digitalisering/software-services/best-klimatilpasning/"
+      },
+      {
+        "name": "DMI: Danish Meteorological Institute",
+        "description": "DMI provides essential meteorological data and knowledge for Denmark, Faroe Islands, Greenland, and surrounding areas. Services include weather forecasts, climate data, sea-related information, and future climate scenarios for adaptation planning in Denmark.",
+        "contact":"Via contact form",
+        "link": "https://www.dmi.dk/"
+      },
+      {
+        "name": "SDFI map viewer",
+        "description": "It provides public data through maps.",
+        "contact":"support@sdfi.dk",
+        "link": "https://sdfikort.dk/spatialmap?"
+      }
+
+
+    ]
+  },
+  {
+    "_id": {
+        "$oid": "42"
     },
     "solution_name":"IoT Loggers and Machine Learning of Data: A How-To Guide",
-    "pilot_name": ["Bøvlingbjerg","Juelsminde"],
+    "pilot_name": ["Bækmarksbro (Brogade 68)", "Bøvlingbjerg (Bøvlingvej 41)"],
     "region_name": "Central Denmark",
     "region_hazard_level": ["Floods"],
     "description": "This solution uses a network of IoT groundwater loggers and machine learning models to monitor near-surface water levels and forecast groundwater flooding. In the Juelsminde region, IoT sensors record data every 10 minutes, which is combined with sea-level and precipitation data using Support Vector Regression and LSTM models to predict short- and long-term flood risks. The approach supports early warning through a cross-platform app that visualises real-time and forecasted groundwater levels, helping communities and authorities prepare for flooding.",
@@ -3838,14 +4783,16 @@
       [
         "DK",
         "DK0",
+        "DK04",
         "DK041",
-        "DK0411" 
+        "DK88402" 
       ],
-      [
+        [
         "DK",
         "DK0",
-        "DK042",
-        "DK0421" 
+        "DK04",
+        "DK041",
+        "DK88403" 
       ]
     ],
     
@@ -3869,23 +4816,46 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "In Development",
-    "data_categories": ["Hydrography","Meteorological geographical features", "Elevation", "Orthoimagery", "Transport networks", "Land use", "Land cover", "Soil"],
+    "data_categories": [
+      "Meteorological Geographical Features",
+      "Elevation",
+      "Orthoimagery",
+      "Transport Networks",
+      "Hydrography",
+      "Land Use",
+      "Land Cover",
+      "Geology"
+    ],
     "data": [
-        {
-          "type": "Public data (basemap, orthophoto, buildings, roads, topographical map and DTM)",
-          "format": "Map, 3D-models, Web services (WMS, WMTS, WCS, WFS), GeoPackage, SHP, GeoTIFF",
-          "provider": "SDFI (Danish Agency for Data Supply and Infrastructure)",
-          "contact":"sdfi@sdfi.dk",
-          "link": "https://dataforsyningen.dk/data"
-        },
-        {
-          "type": "Meteorological data ",
-          "format": "Numeric and Geographic Data",
-          "provider": "DMI (Danish Meteorological Institute)",
-          "contact":"Via contact form",
-          "link": "https://www.dmi.dk/"
-        }
-      ],
+      {
+        "type": "Meteorological data",
+        "format": "Numeric and Geographic Data",
+        "provider": "DMI (Danish Meteorological Institute)",
+        "contact": "Via contact form",
+        "link": "https://www.dmi.dk/"
+      },
+      {
+        "type": "Public data (Basemap, Orthophoto, buildings, roads, topographical map, DTM, …)",
+        "format": "Map;\n3D-models;\nWeb services (WMS, WMTS, WCS, WFS);\n GeoPackage, SHP, GeoTIFF",
+        "provider": "SDFI (Danish Agency for Data Supply and Infrastructure)",
+        "contact": "sdfi@sdfi.dk",
+        "link": "https://dataforsyningen.dk/data"
+      },
+      {
+        "type": "Water level data",
+        "format": "Numeric (CSV);",
+        "provider": "WatsonC",
+        "contact": "mail@watsonc.dk",
+        "link": "https://www.watsonc.dk/software/"
+      },
+      {
+        "type": "Geological data",
+        "format": "Diagram",
+        "provider": "GEUS - The Geological Survey of Denmark and Greenland",
+        "contact": "geus@geus.dk",
+        "link": "https://data.geus.dk/geusmap/?mapname=jupiter#baslay=baseMapDa&optlay=&extent=139054.8765432099,6015997.412037037,935388.1234567901,6438320.587962963"
+      }
+    ],
     "tools_platforms": [
         ["Web map application"],
         ["Software"],
@@ -3917,10 +4887,10 @@
   },
   {
     "_id": {
-        "$oid": "41"
+        "$oid": "43"
     },
     "solution_name":"BEST ADAPT: Socio-Economic Decision-Support Tool to Include Cost-Benefit Analysis",
-    "pilot_name": ["Randers Municipality","Horsens Municipality"],
+    "pilot_name": ["Brædstrup", "Randers","Lemvig"],
     "region_name": "Central Denmark",
     "region_hazard_level": ["Floods"],
     "description": "BEST ADAPT is a socio-economic tool that calculates damages from multiple flood sources and performs cost-benefit analysis of adaptation options. Using updated climate data, vulnerability maps, and local knowledge, it provides rapid economic screening, visual summaries, and tailored reports to help municipalities identify the most cost-effective and resilient solutions.",
@@ -3929,13 +4899,22 @@
         "DK",
         "DK0",
         "DK04",
-        "DK9171" 
+        "DK042",
+        "DK88404" 
       ],
       [
         "DK",
         "DK0",
         "DK04",
-        "DK8383"
+        "DK042",
+        "DK9171"
+      ],
+       [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK041",
+        "DK8840"
       ]
 
     ],
@@ -3958,36 +4937,46 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "In Development",
-    "data_categories": ["Hydrography","Meteorological geographical features", "Elevation", "Orthoimagery", "Transport networks", "Land use", "Land cover", "Soil"],
+    "data_categories": [
+      "Meteorological Geographical Features",
+      "Elevation",
+      "Orthoimagery",
+      "Transport Networks",
+      "Hydrography",
+      "Land Use",
+      "Land Cover",
+      "Population Distribution - Demography"
+    ],
     "data": [
-        {
-          "type": "Public data (basemap, orthophoto, buildings, roads, topographical map and DTM)",
-          "format": "Map, 3D-models, Web services (WMS, WMTS, WCS, WFS), GeoPackage, SHP, GeoTIFF",
-          "provider": "SDFI (Danish Agency for Data Supply and Infrastructure)",
-          "contact":"sdfi@sdfi.dk",
-          "link": "https://dataforsyningen.dk/data"
-        },
-        {
-          "type": "Meteorological data ",
-          "format": "Numeric and Geographic Data",
-          "provider": "DMI (Danish Meteorological Institute)",
-          "contact":"Via contact form",
-          "link": "https://www.dmi.dk/"
-        },
-        {
-          "type": "Statistical Data, Population Data",
-          "format": "Numeric (Tabular)",
-          "provider": "Statistics Denmark",
-          "contact":"dst@dst.dk",
-          "link": "https://www.dst.dk/en/Statistik/emner/borgere/befolkning/befolkningstal"
-        },
-        {
-          "name": "Klimatilpasning.dk ",
-          "description": "The Danish portal for Climate Adaptation presents the existing knowledge on climate change and climate change adaptation within a number of areas",
-          "contact":"klimatilpasning@mst.dk",
-          "link": "https://en.klimatilpasning.dk/"
-        }
-      ],
+      {
+        "type": "Meteorological data",
+        "format": "Numeric and Geographic Data",
+        "provider": "DMI (Danish Meteorological Institute)",
+        "contact": "Via contact form",
+        "link": "https://www.dmi.dk/"
+      },
+      {
+        "type": "Public data (Basemap, Orthophoto, buildings, roads, topographical map, DTM, …)",
+        "format": "Map;\n3D-models;\nWeb services (WMS, WMTS, WCS, WFS);\n GeoPackage, SHP, GeoTIFF",
+        "provider": "SDFI (Danish Agency for Data Supply and Infrastructure)",
+        "contact": "sdfi@sdfi.dk",
+        "link": "https://dataforsyningen.dk/data"
+      },
+      {
+        "type": "Statistical Data; \nPopulation Data",
+        "format": "Numeric (Tabular)",
+        "provider": "Statistics Denmark",
+        "contact": "dst@dst.dk",
+        "link": "https://www.dst.dk/en/Statistik/emner/borgere/befolkning/befolkningstal"
+      },
+      {
+        "type": "Water level data",
+        "format": "Numeric (CSV);",
+        "provider": "WatsonC",
+        "contact": "mail@watsonc.dk",
+        "link": "https://www.watsonc.dk/software/"
+      }
+    ],
     "tools_platforms": [
         ["Web map application"],
         ["Software"],
@@ -4025,10 +5014,10 @@
   },
   {
     "_id": {
-        "$oid": "42"
+        "$oid": "44"
     },
     "solution_name":"Pathfinder on XR Simulations for Stakeholder Involvement – Web-Based Solution",
-    "pilot_name": ["Endelave", "Juelsminde"],
+    "pilot_name": "Central Denmark",
     "region_name": "Central Denmark",
     "region_hazard_level": ["Floods"],
     "description": "XR Pathfinder is a web-based guide that helps municipal and regional stakeholders identify the most suitable Extended Reality (XR) technologies for their needs. It showcases adaptable XR applications—such as AR tabletop flood visualisations, AR overlays for nature-based solutions, and XR tools illustrating climate-robust building principles—demonstrating how immersive formats can support decision-making, communication, and stakeholder engagement.",
@@ -4036,14 +5025,7 @@
       [
         "DK",
         "DK0",
-        "DK042",
-        "DK0422" 
-      ],
-      [
-        "DK",
-        "DK0",
-        "DK042",
-        "DK0421" 
+        "DK04" 
       ]
 
     ],
@@ -4063,23 +5045,46 @@
     ],
     "project_affiliation" : "RESIST",
     "solution_status" : "In Development",
-    "data_categories": ["Hydrography","Meteorological geographical features", "Elevation", "Orthoimagery", "Transport networks", "Land use", "Land cover", "Soil"],
+    "data_categories": [
+      "Meteorological Geographical Features",
+      "Elevation",
+      "Orthoimagery",
+      "Transport Networks",
+      "Hydrography",
+      "Land Use",
+      "Land Cover",
+      "Geology"
+    ],
     "data": [
-        {
-          "type": "Public data (basemap, orthophoto, buildings, roads, topographical map and DTM)",
-          "format": "Map, 3D-models, Web services (WMS, WMTS, WCS, WFS), GeoPackage, SHP, GeoTIFF",
-          "provider": "SDFI (Danish Agency for Data Supply and Infrastructure)",
-          "contact":"sdfi@sdfi.dk",
-          "link": "https://dataforsyningen.dk/data"
-        },
-        {
-          "type": "Meteorological data ",
-          "format": "Numeric and Geographic Data",
-          "provider": "DMI (Danish Meteorological Institute)",
-          "contact":"Via contact form",
-          "link": "https://www.dmi.dk/"
-        }
-      ],
+      {
+        "type": "Meteorological data",
+        "format": "Numeric and Geographic Data",
+        "provider": "DMI (Danish Meteorological Institute)",
+        "contact": "Via contact form",
+        "link": "https://www.dmi.dk/"
+      },
+      {
+        "type": "Public data (Basemap, Orthophoto, buildings, roads, topographical map, DTM, …)",
+        "format": "Map;\n3D-models;\nWeb services (WMS, WMTS, WCS, WFS);\n GeoPackage, SHP, GeoTIFF",
+        "provider": "SDFI (Danish Agency for Data Supply and Infrastructure)",
+        "contact": "sdfi@sdfi.dk",
+        "link": "https://dataforsyningen.dk/data"
+      },
+      {
+        "type": "Water level data",
+        "format": "Numeric (CSV);",
+        "provider": "WatsonC",
+        "contact": "mail@watsonc.dk",
+        "link": "https://www.watsonc.dk/software/"
+      },
+      {
+        "type": "Geological data",
+        "format": "Diagram",
+        "provider": "GEUS - The Geological Survey of Denmark and Greenland",
+        "contact": "geus@geus.dk",
+        "link": "https://data.geus.dk/geusmap/?mapname=jupiter#baslay=baseMapDa&optlay=&extent=139054.8765432099,6015997.412037037,935388.1234567901,6438320.587962963"
+      }
+    ],
     "tools_platforms": [
         ["Web map application",
          "Map viewer"],
@@ -4104,7 +5109,7 @@
         "name": "DMI: Danish Meteorological Institute",
         "description": "DMI provides essential meteorological data and knowledge for Denmark, Faroe Islands, Greenland, and surrounding areas. Services include weather forecasts, climate data, sea-related information, and future climate scenarios for adaptation planning in Denmark.",
         "contact":"Via contact form",
-        "link": "https://www.dmi.dk/  "
+        "link": "https://www.dmi.dk/"
       },
       {
         "name": "SDFI map viewer",
@@ -4124,10 +5129,10 @@
   },
   {
     "_id": {
-        "$oid": "43"
+        "$oid": "45"
     },
     "solution_name":"BioScape (EU LIFE)",
-    "pilot_name": ["Lemvig Municipality", "Hedensted Municipality", "Horsens Municipality"],
+    "pilot_name": ["Endelave", "Åstrup kær", "Byn sø"],
     "region_name": "Central Denmark",
     "region_hazard_level":["Floods"],
     "description": "It involves delaying water flow in upstream areas, reintroducing natural meandering patterns to streams, and experimenting with techniques to address nutrient-poor conditions in converted agricultural fields. This is an EU life project from where knowledge and solutions regarding biodiversity, NBS and CCA will be gathered and shared.",
@@ -4136,19 +5141,22 @@
         "DK",
         "DK0",
         "DK04",
-        "DK8840" 
+        "DK042",
+        "DK0422" 
       ],
       [
         "DK",
         "DK0",
         "DK04",
-        "DK7971"
+        "DK042",
+        "DK88405"
       ],
       [
         "DK",
         "DK0",
         "DK04",
-        "DK8383" 
+        "DK041",
+        "DK88406"
       ]
 
     ],
@@ -4171,23 +5179,46 @@
     ],
     "project_affiliation" : "Non-RESIST",
     "solution_status" : "In Development",
-    "data_categories": ["Hydrography","Meteorological geographical features", "Elevation", "Orthoimagery", "Transport networks", "Land use", "Land cover", "Soil"],
+    "data_categories": [
+      "Meteorological Geographical Features",
+      "Elevation",
+      "Orthoimagery",
+      "Transport Networks",
+      "Hydrography",
+      "Land Use",
+      "Land Cover",
+      "Geology"
+    ],
     "data": [
-        {
-          "type": "Public data (basemap, orthophoto, buildings, roads, topographical map and DTM)",
-          "format": "Map, 3D-models, Web services (WMS, WMTS, WCS, WFS), GeoPackage, SHP, GeoTIFF",
-          "provider": "SDFI (Danish Agency for Data Supply and Infrastructure)",
-          "contact":"sdfi@sdfi.dk",
-          "link": "https://dataforsyningen.dk/data"
-        },
-        {
-          "type": "Meteorological data ",
-          "format": "Numeric and Geographic Data",
-          "provider": "DMI (Danish Meteorological Institute)",
-          "contact":"Via contact form",
-          "link": "https://www.dmi.dk/"
-        }
-      ],
+      {
+        "type": "Meteorological data",
+        "format": "Numeric and Geographic Data",
+        "provider": "DMI (Danish Meteorological Institute)",
+        "contact": "Via contact form",
+        "link": "https://www.dmi.dk/"
+      },
+      {
+        "type": "Public data (Basemap, Orthophoto, buildings, roads, topographical map, DTM, …)",
+        "format": "Map;\n3D-models;\nWeb services (WMS, WMTS, WCS, WFS);\n GeoPackage, SHP, GeoTIFF",
+        "provider": "SDFI (Danish Agency for Data Supply and Infrastructure)",
+        "contact": "sdfi@sdfi.dk",
+        "link": "https://dataforsyningen.dk/data"
+      },
+      {
+        "type": "Water level data",
+        "format": "Numeric (CSV);",
+        "provider": "WatsonC",
+        "contact": "mail@watsonc.dk",
+        "link": "https://www.watsonc.dk/software/"
+      },
+      {
+        "type": "Geological data",
+        "format": "Diagram",
+        "provider": "GEUS - The Geological Survey of Denmark and Greenland",
+        "contact": "geus@geus.dk",
+        "link": "https://data.geus.dk/geusmap/?mapname=jupiter#baslay=baseMapDa&optlay=&extent=139054.8765432099,6015997.412037037,935388.1234567901,6438320.587962963"
+      }
+    ],
     "tools_platforms": [
         ["Map viewer",
          "Story map"],
@@ -4232,10 +5263,10 @@
   },
   {
     "_id": {
-        "$oid": "44"
+        "$oid": "46"
     },
     "solution_name":"Blue Transition (Interreg North Sea)",
-    "pilot_name": ["Meadow Aastrup Kaer", "Endelave", "Aabenraa city and town of Bylderup-Bov"],
+    "pilot_name": ["Åstrup kær", "Endelave","Bøvlingbjerg", "Aabenraa"],
     "region_name": "Central Denmark",
     "region_hazard_level": ["Floods"],
     "description": "The project aims to safeguard groundwater resources, enhance CO2 retention in peat soils, and implement comprehensive water management strategies. It is anticipated that pilot areas within RESIST, with a specific focus on groundwater, will be incorporated into the project. This is an EU Interreg project from where knowledge and solutions regarding groundwater challenges will be gathered and shared.",
@@ -4243,7 +5274,30 @@
       [
         "DK",
         "DK0",
-        "DK04" 
+        "DK04",
+        "DK042",
+        "DK88405"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK042",
+        "DK0422" 
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK041",
+        "DK0411"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK03",
+        "DK032",
+        "DK9010"
       ]
 
     ],
@@ -4265,23 +5319,46 @@
     ],
     "project_affiliation" : "Non-RESIST",
     "solution_status" : "In Development",
-    "data_categories": ["Hydrography","Meteorological geographical features", "Elevation", "Orthoimagery", "Transport networks", "Land use", "Land cover", "Soil"],
+     "data_categories": [
+      "Meteorological Geographical Features",
+      "Elevation",
+      "Orthoimagery",
+      "Transport Networks",
+      "Hydrography",
+      "Land Use",
+      "Land Cover",
+      "Geology"
+    ],
     "data": [
-        {
-          "type": "Public data (basemap, orthophoto, buildings, roads, topographical map and DTM)",
-          "format": "Map, 3D-models, Web services (WMS, WMTS, WCS, WFS), GeoPackage, SHP, GeoTIFF",
-          "provider": "SDFI (Danish Agency for Data Supply and Infrastructure)",
-          "contact":"sdfi@sdfi.dk",
-          "link": "https://dataforsyningen.dk/data"
-        },
-        {
-          "type": "Meteorological data ",
-          "format": "Numeric and Geographic Data",
-          "provider": "DMI (Danish Meteorological Institute)",
-          "contact":"Via contact form",
-          "link": "https://www.dmi.dk/"
-        }
-      ],
+      {
+        "type": "Meteorological data",
+        "format": "Numeric and Geographic Data",
+        "provider": "DMI (Danish Meteorological Institute)",
+        "contact": "Via contact form",
+        "link": "https://www.dmi.dk/"
+      },
+      {
+        "type": "Public data (Basemap, Orthophoto, buildings, roads, topographical map, DTM, …)",
+        "format": "Map;\n3D-models;\nWeb services (WMS, WMTS, WCS, WFS);\n GeoPackage, SHP, GeoTIFF",
+        "provider": "SDFI (Danish Agency for Data Supply and Infrastructure)",
+        "contact": "sdfi@sdfi.dk",
+        "link": "https://dataforsyningen.dk/data"
+      },
+      {
+        "type": "Water level data",
+        "format": "Numeric (CSV);",
+        "provider": "WatsonC",
+        "contact": "mail@watsonc.dk",
+        "link": "https://www.watsonc.dk/software/"
+      },
+      {
+        "type": "Geological data",
+        "format": "Diagram",
+        "provider": "GEUS - The Geological Survey of Denmark and Greenland",
+        "contact": "geus@geus.dk",
+        "link": "https://data.geus.dk/geusmap/?mapname=jupiter#baslay=baseMapDa&optlay=&extent=139054.8765432099,6015997.412037037,935388.1234567901,6438320.587962963"
+      }
+    ],
     "tools_platforms": [
         ["Map viewer",
          "Web portal"],
@@ -4314,19 +5391,183 @@
   },
   {
     "_id": {
-        "$oid": "45"
+        "$oid": "47"
     },
-    "solution_name":"LIFE SIP",
-    "pilot_name": "N/A",
+    "solution_name":"LIFE ACT",
+    "pilot_name": ["Aalborg", "Brønderslev", "Frederikssund", "Hjørring", "Horsens", "Høje-Taastrup", "Kalundborg", "København", "Lemvig", "Mariagerfjord", "Middelfart", "Morsø", "Nyborg", "Næstved", "Odsherred", "Randers", "Ringkøbing-Skjern", "Ringsted", "Samsø", "Skive", "Thisted", "Varde", "Vejen", "Vejle"],
     "region_name": "Central Denmark",
     "region_hazard_level": ["Floods"],
-    "description": "It aims at elevating and promoting the actual implementation of all Danish municipalities’ DK2020 Climate Plans on both mitigation and adaptation and to create a broad network for knowledge exchange. This is an EU life project from where knowledge and solutions regarding biodiversity, NBS and CCA will be gathered and shared.",
+    "description": "It aims at elevating and promoting the actual implementation of all Danish municipalities’ DK2020 Climate Plans on both mitigation and adaptation and to create a broad network for knowledge exchange.",
     "geographic_extent": [
       [
         "DK",
         "DK0",
-        "DK04"
+        "DK05",
+        "DK050",
+        "DK88407"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK05",
+        "DK050",
+        "DK88408"
+      ],
+       [
+        "DK",
+        "DK0",
+        "DK01",
+        "DK013",
+        "DK7418"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK05",
+        "DK050",
+        "DK88410"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK042",
+        "DK8383"
+      ],
+       [
+        "DK",
+        "DK0",
+        "DK01",
+        "DK012",
+        "DK88411"
+      ],
+       [
+        "DK",
+        "DK0",
+        "DK02",
+        "DK022",
+        "DK88412"
+      ],
+       [
+        "DK",
+        "DK0",
+        "DK01",
+        "DK011",
+        "DK88413"
+      ],
+       [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK041",
+        "DK8840"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK05",
+        "DK050",
+        "DK88414"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK03",
+        "DK031",
+        "DK88415"
+      ],
+        [
+        "DK",
+        "DK0",
+        "DK05",
+        "DK050",
+        "DK88416"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK03",
+        "DK031",
+        "DK88417"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK02",
+        "DK022",
+        "DK88418"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK02",
+        "DK022",
+        "DK88419"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK042",
+        "DK9171"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK041",
+        "DK88420"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK02",
+        "DK022",
+        "DK88421"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK042",
+        "DK88422"
+      ],
+       [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK041",
+        "DK8572"
+      ],
+       [
+        "DK",
+        "DK0",
+        "DK05",
+        "DK050",
+        "DK8721"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK03",
+        "DK032",
+        "DK88424"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK03",
+        "DK032",
+        "DK8931"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK03",
+        "DK032",
+        "DK7753"
       ]
+
 
     ],
     
@@ -4379,10 +5620,10 @@
 
   {
     "_id": {
-        "$oid": "46"
+        "$oid": "48"
     },
-    "solution_name":"Coast to Coast Climate Challenge (C2C CC) After LIFE",
-    "pilot_name": "N/A",
+    "solution_name":"Coast to Coast Climate Challenge (C2C CC)",
+    "pilot_name": ["Favrskov", "Hedensted", "Herning", "Holstebro", "Horsens", "Lemvig", "Morsø", "Norddjurs", "Randers", "Samsø", "Silkeborg", "Skanderborg", "Skive", "Struer", "Syddjurs", "Thisted", "Vesthimmerland", "Viborg"],
     "region_name": "Central Denmark",
     "region_hazard_level": ["Floods"],
     "description": "It involves stakeholder engagement, political decision-making, project analysis, and funding allocation for construction or development projects. This is an EU life project from where knowledge and solutions regarding biodiversity, NBS and CCA will be gathered and shared.",
@@ -4390,9 +5631,130 @@
       [
         "DK",
         "DK0",
-        "DK04" 
+        "DK04",
+        "DK042",
+        "DK88425"
+      ],
+       [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK042",
+        "DK7971"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK041",
+        "DK8789"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK041",
+        "DK8813"
+      ],
+       [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK042",
+        "DK8383"
+      ],
+       [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK041",
+        "DK8840"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK05",
+        "DK050",
+        "DK88416"
+      ],
+       [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK042",
+        "DK88426"
+      ],
+       [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK042",
+        "DK9171"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK042",
+        "DK88422"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK042",
+        "DK8017"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK042",
+        "DK9166"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK041",
+        "DK8572"
+      ],
+      
+      [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK041",
+        "DK8816"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK042",
+        "DK88429"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK05",
+        "DK050",
+        "DK8721"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK05",
+        "DK050",
+        "DK88430"
+      ],
+      [
+        "DK",
+        "DK0",
+        "DK04",
+        "DK041",
+        "DK8613"
       ]
-
     ],
     
     "solution_type": ["Governance and Institutional"],
@@ -4441,184 +5803,13 @@
 
     ]
   },
-  {
-    "_id": {
-        "$oid": "47"
-    },
-    "solution_name":"The Climate Game",
-    "pilot_name": "N/A",
-    "region_name": "Central Denmark",
-    "region_hazard_level": ["Floods"],
-    "description": "The game is developed to create dialogue and discussion, and the participants, who are set to be municipalities, must together find the best common solution for their protection of their municipality.",
-    "geographic_extent": [
-      [
-        "DK",
-        "DK0",
-        "DK04" 
-      ]
-
-    ],
-    
-    "solution_type": ["Knowledge and Behavioural Change"],
-    "solution_goals": [
-      1.1,
-      2.1,
-      2.2,
-      2.7
-    ],
-    "ecosystem_service": [
-      ["Flood Protection"],
-      [],
-      ["Education and Information",
-      "Reduction in Damage Costs"]
-
-    ],
-    "project_affiliation" : "Non-RESIST",
-    "solution_status" : "Implemented",
-    "data_categories": ["Hydrography","Meteorological geographical features", "Elevation", "Orthoimagery", "Transport networks", "Land use", "Land cover"],
-    "data": [
-        {
-          "type": "Public data (basemap, orthophoto, buildings, roads, topographical map and DTM)",
-          "format": "Map, 3D-models, Web services (WMS, WMTS, WCS, WFS), GeoPackage, SHP, GeoTIFF",
-          "provider": "SDFI (Danish Agency for Data Supply and Infrastructure)",
-          "contact":"sdfi@sdfi.dk",
-          "link": "https://dataforsyningen.dk/data"
-        },
-        {
-          "type": "Meteorological data ",
-          "format": "Numeric and Geographic Data",
-          "provider": "DMI (Danish Meteorological Institute)",
-          "contact":"Via contact form",
-          "link": "https://www.dmi.dk/"
-        },
-        {
-          "type": "Statistical Data, Population Data",
-          "format": "Numeric (Tabular)",
-          "provider": "Statistics Denmark",
-          "contact":"dst@dst.dk",
-          "link": "https://www.dst.dk/en/Statistik/emner/borgere/befolkning/befolkningstal"
-        }
-      ],
-    "tools_platforms": [
-        ["Web map application"],
-        [],
-        [],
-        ["Data portal"]
-        ],
-    "tools": [
-      {
-        "name": "DMI: Danish Meteorological Institute",
-        "description": "DMI provides essential meteorological data and knowledge for Denmark, Faroe Islands, Greenland, and surrounding areas. Services include weather forecasts, climate data, sea-related information, and future climate scenarios for adaptation planning in Denmark.",
-        "contact":"Via contact form",
-        "link": "https://www.dmi.dk/  "
-      },
-      {
-        "name": "Statistics Denmark ",
-        "description": "It provides statistical data such as population data.",
-        "contact":"dst@dst.dk",
-        "link": "https://www.dst.dk/en/Statistik/emner/borgere/befolkning/befolkningstal"
-      },
-      {
-        "name": "Klimatilpasning.dk ",
-        "description": "The Danish portal for Climate Adaptation presents the existing knowledge on climate change and climate change adaptation within a number of areas",
-        "contact":"klimatilpasning@mst.dk",
-        "link": "https://en.klimatilpasning.dk/"
-      }
-
-    ]
-  },
-  {
-    "_id": {
-        "$oid": "48"
-    },
-    "solution_name": "Connective Negotiation ",
-    "pilot_name": "N/A",
-    "region_name": "Central Denmark",
-    "region_hazard_level": ["Floods"],
-    "description": "Connective Negotiation is an approach to gather stakeholders with different opinions and reach a common decision where everyone can agree. It is thus suitable for climate adaptation projects where different interests often are colliding and potentially can create conflicts. This approach can thus be used to avoid this and reach holistic solutions.",
-    "geographic_extent": [
-      [
-        "DK",
-        "DK0",
-        "DK04" 
-      ]
-
-    ],
-    
-    "solution_type": ["Knowledge and Behavioural Change","Governance and Institutional"],
-    "solution_goals": [
-      2.1,
-      2.2,
-      2.6,
-      2.7
-    ],
-    "ecosystem_service": [
-      [],
-      [],
-      ["Education and Information",
-      "Reduction in Damage Costs"]
-
-    ],
-    "project_affiliation" : "Non-RESIST",
-    "solution_status" : "Implemented",
-    "data_categories": ["Hydrography","Meteorological geographical features", "Elevation", "Orthoimagery", "Transport networks", "Land use", "Land cover"],
-    "data": [
-        {
-          "type": "Public data (basemap, orthophoto, buildings, roads, topographical map and DTM)",
-          "format": "Map, 3D-models, Web services (WMS, WMTS, WCS, WFS), GeoPackage, SHP, GeoTIFF",
-          "provider": "SDFI (Danish Agency for Data Supply and Infrastructure)",
-          "contact":"sdfi@sdfi.dk",
-          "link": "https://dataforsyningen.dk/data"
-        },
-        {
-          "type": "Meteorological data ",
-          "format": "Numeric and Geographic Data",
-          "provider": "DMI (Danish Meteorological Institute)",
-          "contact":"Via contact form",
-          "link": "https://www.dmi.dk/"
-        },
-        {
-          "type": "Statistical Data, Population Data",
-          "format": "Numeric (Tabular)",
-          "provider": "Statistics Denmark",
-          "contact":"dst@dst.dk",
-          "link": "https://www.dst.dk/en/Statistik/emner/borgere/befolkning/befolkningstal"
-        }
-      ],
-    "tools_platforms": [
-        ["Web map application"],
-        [],
-        [],
-        ["Data portal"]
-        ],
-    "tools": [
-      {
-        "name": "DMI: Danish Meteorological Institute",
-        "description": "DMI provides essential meteorological data and knowledge for Denmark, Faroe Islands, Greenland, and surrounding areas. Services include weather forecasts, climate data, sea-related information, and future climate scenarios for adaptation planning in Denmark.",
-        "contact":"Via contact form",
-        "link": "https://www.dmi.dk/  "
-      },
-      {
-        "name": "Statistics Denmark ",
-        "description": "It provides statistical data such as population data.",
-        "contact":"dst@dst.dk",
-        "link": "https://www.dst.dk/en/Statistik/emner/borgere/befolkning/befolkningstal"
-      },
-      {
-        "name": "Klimatilpasning.dk ",
-        "description": "The Danish portal for Climate Adaptation presents the existing knowledge on climate change and climate change adaptation within a number of areas",
-        "contact":"klimatilpasning@mst.dk",
-        "link": "https://en.klimatilpasning.dk/"
-      }
-
-    ]
-  },
+ 
   {
     "_id": {
         "$oid": "49"
     },
     "solution_name": "Roadmap for Holistic Risk Management of Flooding",
-    "pilot_name": "N/A",
+    "pilot_name": "Central Denmark",
     "region_name": "Central Denmark",
     "region_hazard_level": ["Floods"],
     "description": "The roadmap contains 12 recommendations for risk management of flooding and climate adaptation. It is directed towards municipal employees who work with climate adaptation.  The roadmap is based on a framework developed in the Interreg NSR project, C5a and with knowledge from 7 other Interreg NSR projects.",
@@ -4646,30 +5837,46 @@
     ],
     "project_affiliation" : "Non-RESIST",
     "solution_status" : "Implemented",
-    "data_categories": ["Hydrography","Meteorological geographical features", "Elevation", "Orthoimagery", "Transport networks", "Land use", "Land cover"],
+   "data_categories": [
+      "Meteorological Geographical Features",
+      "Elevation",
+      "Orthoimagery",
+      "Transport Networks",
+      "Hydrography",
+      "Land Use",
+      "Land Cover",
+      "Population Distribution - Demography"
+    ],
     "data": [
-        {
-          "type": "Public data (basemap, orthophoto, buildings, roads, topographical map and DTM)",
-          "format": "Map, 3D-models, Web services (WMS, WMTS, WCS, WFS), GeoPackage, SHP, GeoTIFF",
-          "provider": "SDFI (Danish Agency for Data Supply and Infrastructure)",
-          "contact":"sdfi@sdfi.dk",
-          "link": "https://dataforsyningen.dk/data"
-        },
-        {
-          "type": "Meteorological data ",
-          "format": "Numeric and Geographic Data",
-          "provider": "DMI (Danish Meteorological Institute)",
-          "contact":"Via contact form",
-          "link": "https://www.dmi.dk/"
-        },
-        {
-          "type": "Statistical Data, Population Data",
-          "format": "Numeric (Tabular)",
-          "provider": "Statistics Denmark",
-          "contact":"dst@dst.dk",
-          "link": "https://www.dst.dk/en/Statistik/emner/borgere/befolkning/befolkningstal"
-        }
-      ],
+      {
+        "type": "Meteorological data",
+        "format": "Numeric and Geographic Data",
+        "provider": "DMI (Danish Meteorological Institute)",
+        "contact": "Via contact form",
+        "link": "https://www.dmi.dk/"
+      },
+      {
+        "type": "Public data (Basemap, Orthophoto, buildings, roads, topographical map, DTM, …)",
+        "format": "Map;\n3D-models;\nWeb services (WMS, WMTS, WCS, WFS);\n GeoPackage, SHP, GeoTIFF",
+        "provider": "SDFI (Danish Agency for Data Supply and Infrastructure)",
+        "contact": "sdfi@sdfi.dk",
+        "link": "https://dataforsyningen.dk/data"
+      },
+      {
+        "type": "Statistical Data; \nPopulation Data",
+        "format": "Numeric (Tabular)",
+        "provider": "Statistics Denmark",
+        "contact": "dst@dst.dk",
+        "link": "https://www.dst.dk/en/Statistik/emner/borgere/befolkning/befolkningstal"
+      },
+      {
+        "type": "Water level data",
+        "format": "Numeric (CSV);",
+        "provider": "WatsonC",
+        "contact": "mail@watsonc.dk",
+        "link": "https://www.watsonc.dk/software/"
+      }
+    ],
     "tools_platforms": [
         ["Web map application"],
         [],
@@ -4708,177 +5915,27 @@
     "_id": {
         "$oid": "50"
     },
-    "solution_name": "Adaptation of Climate Action Planning Framework (C40) to Small and Medium Sized Municipalities",
-    "pilot_name": "N/A",
-    "region_name": "Central Denmark",
-    "region_hazard_level": ["Floods"],
-    "description": "It provides best practice examples for governance promoting CCA planning. This includes: - Governance setup – e.g. who should be involved; how is integrated planning coordinated; what competencies are necessary  - implementation of specific CCA solutions (e.g. NBS) - implementation of the plans more generally The solution builds on analysis of the adaptation and application of the CAP framework in Danish municipalities of different sizes.",
-    "geographic_extent": [
-      [
-        "DK",
-        "DK0",
-        "DK04" 
-      ]
-
-    ],
-    
-    "solution_type": ["Governance and Institutional", "Knowledge and Behavioural Change"],
-    "solution_goals": [
-      2.1,
-      2.6,
-      2.7,
-      4.6
-    ],
-    "ecosystem_service": [
-      [],
-      [],
-      ["Education and Information",
-      "Reduction in Damage Costs"]
-
-    ],
-    "project_affiliation" : "Non-RESIST",
-    "solution_status" : "In Development",
-    "data_categories": ["Hydrography","Meteorological geographical features", "Elevation", "Orthoimagery", "Transport networks", "Land use", "Land cover"],
-    "data": [
-        {
-          "type": "Public data (basemap, orthophoto, buildings, roads, topographical map and DTM)",
-          "format": "Map, 3D-models, Web services (WMS, WMTS, WCS, WFS), GeoPackage, SHP, GeoTIFF",
-          "provider": "SDFI (Danish Agency for Data Supply and Infrastructure)",
-          "contact":"sdfi@sdfi.dk",
-          "link": "https://dataforsyningen.dk/data"
-        },
-        {
-          "type": "Meteorological data ",
-          "format": "Numeric and Geographic Data",
-          "provider": "DMI (Danish Meteorological Institute)",
-          "contact":"Via contact form",
-          "link": "https://www.dmi.dk/"
-        },
-        {
-          "type": "Statistical Data, Population Data",
-          "format": "Numeric (Tabular)",
-          "provider": "Statistics Denmark",
-          "contact":"dst@dst.dk",
-          "link": "https://www.dst.dk/en/Statistik/emner/borgere/befolkning/befolkningstal"
-        }
-      ],
-    "tools_platforms": [
-        ["Web map application"],
-        [],
-        [],
-        ["Data portal"]
-        ],
-    "tools": [
-      {
-        "name": "DMI: Danish Meteorological Institute",
-        "description": "DMI provides essential meteorological data and knowledge for Denmark, Faroe Islands, Greenland, and surrounding areas. Services include weather forecasts, climate data, sea-related information, and future climate scenarios for adaptation planning in Denmark.",
-        "contact":"Via contact form",
-        "link": "https://www.dmi.dk/  "
-      },
-      {
-        "name": "Statistics Denmark ",
-        "description": "It provides statistical data such as population data.",
-        "contact":"dst@dst.dk",
-        "link": "https://www.dst.dk/en/Statistik/emner/borgere/befolkning/befolkningstal"
-      }
-      
-    ]
-  },
-  {
-    "_id": {
-        "$oid": "51"
-    },
-    "solution_name": "Partnerships for Inter-Municipal Cooperation and Capacity Building on CCA",
-    "pilot_name": "N/A",
-    "region_name": "Central Denmark",
-    "region_hazard_level": ["Floods"],
-    "description": "This solution addresses the need to cooperate in partnerships among equal partners – either across municipal borders or between public and private partners at the local level.Such partnership models contribute to improved climate adaptation planning in several ways:- they provide more resources for CCA as partners can pool and combine resources and skills - they build capacity at the local level through mutual learning and exchanges- they contribute to better integrated solutions across municipal borders, reducing inefficiencies",
-    "geographic_extent": [
-      [
-        "DK",
-        "DK0",
-        "DK04" 
-      ]
-
-    ],
-    
-    "solution_type": ["Governance and Institutional","Knowledge and Behavioural Change"],
-    "solution_goals": [
-      2.1,
-      2.2,
-      2.7
-    ],
-    "ecosystem_service": [
-      [],
-      [],
-      ["Education and Information",
-      "Reduction in Damage Costs"]
-
-    ],
-    "project_affiliation" : "Non-RESIST",
-    "solution_status" : "Implemented",
-    "data_categories": ["Hydrography","Meteorological geographical features", "Elevation", "Orthoimagery", "Transport networks", "Land use", "Land cover"],
-    "data": [
-        {
-          "type": "Public data (basemap, orthophoto, buildings, roads, topographical map and DTM)",
-          "format": "Map, 3D-models, Web services (WMS, WMTS, WCS, WFS), GeoPackage, SHP, GeoTIFF",
-          "provider": "SDFI (Danish Agency for Data Supply and Infrastructure)",
-          "contact":"sdfi@sdfi.dk",
-          "link": "https://dataforsyningen.dk/data"
-        },
-        {
-          "type": "Meteorological data ",
-          "format": "Numeric and Geographic Data",
-          "provider": "DMI (Danish Meteorological Institute)",
-          "contact":"Via contact form",
-          "link": "https://www.dmi.dk/"
-        },
-        {
-          "type": "Statistical Data, Population Data",
-          "format": "Numeric (Tabular)",
-          "provider": "Statistics Denmark",
-          "contact":"dst@dst.dk",
-          "link": "https://www.dst.dk/en/Statistik/emner/borgere/befolkning/befolkningstal"
-        }
-      ],
-    "tools_platforms": [
-        ["Web map application"],
-        [],
-        [],
-        ["Data portal"]
-        ],
-    "tools": [
-      {
-        "name": "KAMP",
-        "description": "Developed in C2C CC. KAMP is a basic climate adaptation and land use tool for municipal planning. It offers an overview of area and impact data, such as sea level rise and groundwater levels, at a screening level.However, users are advised to conduct further investigations before making decisions, as the tool is purely indicative and not responsible for its results' interpretation or use.",
-        "contact":"Via contact form",
-        "link": "https://kamp.klimatilpasning.dk/"
-      },
-      {
-        "name": "BEST Adapt (BEST Klimatilpasning)",
-        "description": "Developed in C2C CC by NIRAS.BEST Climate Adaptation is a user-friendly decision support tool for municipalities and utilities dealing with climate adaptation under new wastewater utilities legislation. Developed in 2021, it simplifies complex analyses and planning, aiding significant decisions on water service levels and cloudburst protection. Integrated with NIRAS' MapInfo webGIS system, it offers easy access, cost-benefit analyses, data overview, and quick screening for climate adaptation. Developed further in RESIST incl. non-monetary values and entire water cycle.",
-        "contact":"niras@niras.dk",
-        "link": "https://www.niras.dk/sektorer/data-digitalisering/software-services/best-klimatilpasning/"
-      }
-      
-    ]
-  },
-  {
-    "_id": {
-        "$oid": "52"
-    },
     "solution_name": "Climate Tech Tour (CTT)",
-    "pilot_name": "Climate Tech Tour (CTT)",
+    "pilot_name": "Karlskrona, Sölvesborg",
     "region_name": "Blekinge",
     "region_hazard_level": ["Floods", "Droughts"],
     "description": "The Climate Tech Tour (CTT) is a concept designed to raise awareness of climate change and showcase new technology to citizens and policy makers. By highlighting hidden consequences of floods and droughts, it supports more informed decision-making. The CTT operates as a mobile pop-up that engages diverse stakeholders across different communities, immersing them in the world of XR through hands-on demos, inspiring experiences, and clear insights into climate risks and adaptation needs.",
     "geographic_extent": [
       [
         "SE",
-        "SE1",
+        "SE2",
         "SE22",
-        "SE221" 
+        "SE221" ,
+        "SE1080"
+      ],
+       [
+        "SE",
+        "SE2",
+        "SE22",
+        "SE221" ,
+        "SE1083"
       ]
+
 
     ],
     
@@ -4962,19 +6019,27 @@
   },
   {
     "_id": {
-        "$oid": "53"
+        "$oid": "51"
     },
     "solution_name": "Regional Innovative Climate Adaptation Platform (RICAP)",
-    "pilot_name": "N/A",
+    "pilot_name": "Karlshamn,Sölvesborg",
     "region_name": "Blekinge",
     "region_hazard_level": ["Floods", "Droughts"],
     "description": "A regional platform for the public sector at various levels to collaborate and exchange knowledge on leveraging innovation to accelerate climate resilience. It focuses on addressing multi-level governance challenges, fostering policy innovation, and serving as a space for experimenting with and exploring technological advancements. Activities include analyzing policy documents, participating in regional and national climate forums, and compiling insights on barriers through reports.",
     "geographic_extent": [
       [
         "SE",
-        "SE1",
+        "SE2",
         "SE22",
-        "SE221" 
+        "SE221",
+        "SE1082" 
+      ],
+      [
+        "SE",
+        "SE2",
+        "SE22",
+        "SE221",
+        "SE1083"
       ]
 
     ],
@@ -5067,19 +6132,27 @@
   },
   {
     "_id": {
-        "$oid": "54"
+        "$oid": "52"
     },
     "solution_name": "Future Scenario (FS)",
-    "pilot_name": "Trossö",
+    "pilot_name": "Sölvesborg, Karlskrona",
     "region_name": "Blekinge",
     "region_hazard_level": ["Floods", "Droughts"],
     "description": "During scenario development workshops, decision-makers use visualisation tools such as Karlskrona Blue Port Studios’ XR environments and the AugmentCity GDT. XR demonstrators—such as the virtual reconstruction of the historic 1683 coastal wall concept for Trossö—are integrated to support discussions on long-term adaptation pathways. These immersive tools help participants understand alternative futures and evaluate planning choices under sea-level rise and flood risk conditions.",
     "geographic_extent": [
       [
         "SE",
-        "SE1",
+        "SE2",
         "SE22",
-        "SE221" 
+        "SE221",
+        "SE1083"
+      ],
+      [
+        "SE",
+        "SE2",
+        "SE22",
+        "SE221" ,
+        "SE1080"
       ]
 
     ],
@@ -5172,7 +6245,7 @@
   },
   {
     "_id": {
-        "$oid": "55"
+        "$oid": "53"
     },
     "solution_name": "Simulation Based Decision-Making for Scenario Exploration",
     "pilot_name": "Karlshamn, Karlskrona",
@@ -5180,17 +6253,19 @@
     "region_hazard_level": ["Floods", "Droughts"],
     "description": "The region complements data-driven decision-making with XR-powered simulations, enabling stakeholders to visualise flood dynamics along rivers such as Lyckebyån using MSB datasets integrated into a GDT environment. These immersive simulations enhance risk communication and support scenario testing within municipal risk management plans.",
     "geographic_extent": [
-      [
+       [
         "SE",
-        "SE1",
+        "SE2",
         "SE22",
-        "SE2211" 
+        "SE221",
+        "SE1082" 
       ],
       [
         "SE",
-        "SE1",
+        "SE2",
         "SE22",
-        "SE2212" 
+        "SE221" ,
+        "SE1080"
       ]
 
     ],
@@ -5283,17 +6358,17 @@
   },
   {
     "_id": {
-        "$oid": "56"
+        "$oid": "54"
     },
     "solution_name": "Utilize Large-Scale VPS to Visualize CA Solutions",
-    "pilot_name": "Scenario exploration infrastructure (VPS)",
+    "pilot_name": "Blekinge",
     "region_name": "Blekinge",
     "region_hazard_level": ["Floods", "Droughts"],
     "description": "This solution leverages a large-scale Virtual Production Studio (VPS) to provide an immersive, XR-based environment where climate adaptation solutions can be collaboratively explored. By offering hands-on, visually rich experiences, the VPS supports engagement among decision-makers and citizens. Its interactive setup helps stakeholders better understand climate risks, test adaptation options, and discuss strategies in an accessible, arena-like setting.",
     "geographic_extent": [
       [
         "SE",
-        "SE1",
+        "SE2",
         "SE22",
         "SE221" 
       ]
@@ -5399,17 +6474,17 @@
   },
   {
     "_id": {
-        "$oid": "57"
+        "$oid": "55"
     },
     "solution_name": "Governance Processes in a Regional Context",
-    "pilot_name": "Regional CCA Policy Network",
+    "pilot_name": "Blekinge",
     "region_name": "Blekinge",
     "region_hazard_level": ["Floods", "Droughts"],
     "description": "This solution facilitates dialogue and collaboration among regional stakeholders to address conflicts between urban development goals and climate adaptation needs. It promotes multi-stakeholder engagement to enhance policy coherence, knowledge exchange, and collective risk management through the establishment of a regional governance network.",
     "geographic_extent": [
       [
         "SE",
-        "SE1",
+        "SE2",
         "SE22",
         "SE221" 
       ]
@@ -5468,7 +6543,7 @@
   },
   {
     "_id": {
-        "$oid": "58"
+        "$oid": "56"
     },
     "solution_name": "Pathfinder on XR Simulations for Stakeholder Involvement – Web-Based Solution",
     "pilot_name": "Karlshamn, Karlskrona",
@@ -5476,17 +6551,19 @@
     "region_hazard_level": ["Floods", "Droughts"],
     "description": "XR Pathfinder is a web-based guide designed to help municipal and regional stakeholders identify the most suitable Extended Reality (XR) technologies. Drawing from the experiences of the RESIST project, it provides a collection of adaptable solutions demonstrating how XR can enhance decision-making and stakeholder engagement in designing climate change adaptation solutions.",
     "geographic_extent": [
-      [
+     [
         "SE",
-        "SE1",
+        "SE2",
         "SE22",
-        "SE2211" 
+        "SE221",
+        "SE1082" 
       ],
       [
         "SE",
-        "SE1",
+        "SE2",
         "SE22",
-        "SE2212" 
+        "SE221" ,
+        "SE1080"
       ]
 
     ],
@@ -5543,19 +6620,20 @@
   },
   {
     "_id": {
-        "$oid": "59"
+        "$oid": "57"
     },
     "solution_name":"Coastal Line Data Gathering with Cultural Perspective",
-    "pilot_name": "Coastal area",
+    "pilot_name": "Karlskrona",
     "region_name": "Blekinge",
     "region_hazard_level": ["Floods", "Droughts"],
     "description": "This solution focuses on collecting coastal data with an emphasis on cultural heritage protection, particularly near UNESCO World Heritage Sites. It aims to inform adaptation strategies that are sensitive to cultural values and ensure that protective actions do not compromise these significant landmarks.",
     "geographic_extent": [
       [
         "SE",
-        "SE1",
+        "SE2",
         "SE22",
-        "SE221" 
+        "SE221" ,
+        "SE1080"
       ]
 
     ],
@@ -5611,7 +6689,7 @@
   },
   {
     "_id": {
-        "$oid": "60"
+        "$oid": "58"
     },
     "solution_name": "Utilizing Strandskyddslagen (Beach Protection Law) for Coastal Protection",
     "pilot_name": "Coastal area",
@@ -5621,7 +6699,7 @@
     "geographic_extent": [
       [
         "SE",
-        "SE1",
+        "SE2",
         "SE22",
         "SE221" 
       ]
@@ -5682,7 +6760,7 @@
   
   {
     "_id": {
-        "$oid": "61"
+        "$oid": "59"
     },
     "solution_name": "Coastal Groundwater Monitoring Initiative",
     "pilot_name": "Urban and coastal areas",
@@ -5773,7 +6851,7 @@
 
   {
     "_id": {
-        "$oid": "62"
+        "$oid": "60"
     },
     "solution_name": "Blue-Green Solutions in Rivers",
     "pilot_name": "Urban areas",
@@ -5868,7 +6946,7 @@
   },
   {
     "_id": {
-        "$oid": "63"
+        "$oid": "61"
     },
     "solution_name": "Climate Integration in Municipal Planning",
     "pilot_name": "Municipal level (6 municipalities)",
@@ -5964,7 +7042,7 @@
   },
   {
     "_id": {
-        "$oid": "64"
+        "$oid": "62"
     },
     "solution_name": "Guidelines for Local, Regional, and National Legislation on CCA and Societal Resilience Building",
     "pilot_name": "Zemgales Planosanas Regions",
@@ -6051,10 +7129,10 @@
   },
   {
     "_id": {
-        "$oid": "65"
+        "$oid": "63"
     },
     "solution_name": "Soil Moisture Dynamics Monitoring",
-    "pilot_name": "Zemgales Planosanas Regions, Bauska municipality (former airport area), Valle village (recreation site)",
+    "pilot_name": "Zemgales Planosanas Regions, Bauska municipality, Valle village",
     "region_name": "Zemgale",
     "region_hazard_level": ["Floods"],
     "description": "This solution combines soil sampling, groundwater measurements, and soil moisture sensors to assess water infiltration and waterlogging risks in two pilot sites in Bauska municipality. The collected data supports land-use planning, helps identify suitable CCA and NbS measures, and informs hydrological modelling using HEC-RAS and HEC-HMS. By providing essential local data on groundwater dynamics, the solution strengthens the municipality’s capacity to prevent flooding and plan climate-resilient development.",
@@ -6064,8 +7142,21 @@
         "LV0",
         "LV00",
         "LV009" 
-      ]
-
+      ],
+      [
+        "LV",
+        "LV0",
+        "LV00",
+        "LV009",
+        "LV00901"
+      ],
+      [
+        "LV",
+        "LV0",
+        "LV00",
+        "LV009",
+        "LV00902"
+    ]
     ],
     
     "solution_type": ["Physical and Technological"],
@@ -6149,7 +7240,7 @@
   },
   {
     "_id": {
-        "$oid": "66"
+        "$oid": "64"
     },
     "solution_name": "IoT Loggers and Machine Learning of Data: A How-To Guide",
     "pilot_name": "Zemgales Planosanas Regions",
@@ -6247,7 +7338,7 @@
   },
   {
     "_id": {
-        "$oid": "67"
+        "$oid": "65"
     },
     "solution_name": "Guidelines on Hydrological/Hydraulic Modelling & NbS Simulation",
     "pilot_name": "Zemgales Planosanas Regions",
@@ -6344,7 +7435,7 @@
   },
   {
     "_id": {
-        "$oid": "68"
+        "$oid": "66"
     },
     "solution_name": "Nature-based Solution Technical Project",
     "pilot_name": "Zemgales Planosanas Regions",
@@ -6439,7 +7530,7 @@
   
   {
     "_id": {
-        "$oid": "69"
+        "$oid": "67"
     },
     "solution_name": "Impact-Based Site-Specific Warning (SSW)",
     "pilot_name": "Terrassa Municipality, Blanes Municipality, Alcanar Municipality",
@@ -6450,20 +7541,23 @@
       [
         "ES",
         "ES5",
+        "ES51",
         "ES511",
         "ES5111"
       ],
       [
         "ES",
         "ES5",
-        "ES511",
+        "ES51",
+        "ES512",
         "ES5121"
       ],
       [
         "ES",
         "ES5",
-        "ES511",
-        "ES5131"
+        "ES51",
+        "ES514",
+        "ES5141"
       ]
 
     ],
@@ -6605,7 +7699,7 @@
   },
   {
     "_id": {
-        "$oid": "70"
+        "$oid": "68"
     },
     "solution_name": "Argos Multi-Hazard Early Warning System",
     "pilot_name": "Terrassa Municipality, Blanes Municipality, Alcanar Municipality",
@@ -6616,20 +7710,23 @@
       [
         "ES",
         "ES5",
+        "ES51",
         "ES511",
         "ES5111"
       ],
       [
         "ES",
         "ES5",
-        "ES511",
+        "ES51",
+        "ES512",
         "ES5121"
       ],
       [
         "ES",
         "ES5",
-        "ES511",
-        "ES5131"
+        "ES51",
+        "ES514",
+        "ES5141"
       ]
 
     ],
@@ -6770,10 +7867,10 @@
   },
   {
     "_id": {
-        "$oid": "71"
+        "$oid": "69"
     },
     "solution_name": "Citizen Participatory Toolkit in Natural Risks, Climate Change and Civil Protection",
-    "pilot_name": "Catalonia regional level",
+    "pilot_name": "Catalonia regional level, Terrassa Municipality, Blanes Municipality",
     "region_name": "Catalonia",
     "region_hazard_level": ["Floods","Droughts", "Wildfire", "Heatwaves"],
     "description": "This solution aims to develop an adaptable and accessible toolkit for municipalities across Catalonia, enabling them to implement awareness campaigns on climate change and natural risks. It promotes inclusive participation across urban and rural areas, regardless of available civil protection resources. The approach integrates social knowledge and focuses on engaging hard-to-reach groups through citizen dialogues, co-creation, and collaborative processes. The toolkit strengthens community preparedness by fostering participation in natural hazard response, climate action, and civil protection.",
@@ -6782,6 +7879,20 @@
         "ES",
         "ES5",
         "ES51"
+      ],
+      [
+        "ES",
+        "ES5",
+        "ES51",
+        "ES511",
+        "ES5111"
+      ],
+      [
+        "ES",
+        "ES5",
+        "ES51",
+        "ES512",
+        "ES5121"
       ]
 
     ],
@@ -6919,7 +8030,7 @@
   },
   {
     "_id": {
-        "$oid": "72"
+        "$oid": "70"
     },
     "solution_name": "Capacitation Actions by ITECONS and CIMBAL",
     "pilot_name": "N/A",
@@ -7055,7 +8166,7 @@
   },
   {
     "_id": {
-        "$oid": "73"
+        "$oid": "71"
     },
     "solution_name": "Design and Execution of Participatory Actions",
     "pilot_name": "N/A",
@@ -7195,7 +8306,7 @@
   },
   {
     "_id": {
-        "$oid": "74"
+        "$oid": "72"
     },
     "solution_name": "Enhancing Stakeholder and Community Engagement Capabilities",
     "pilot_name": "N/A",
@@ -7222,7 +8333,7 @@
     ],
     "ecosystem_service": [
       ["Fire Protection",
-       "Global climate regulation (terrestrial"],
+       "Global Climate Regulation (terrestrial)"],
       ["Biomass Growing"],
       ["Education and Information"]
 
@@ -7316,7 +8427,7 @@
 
   {
     "_id": {
-        "$oid": "75"
+        "$oid": "73"
     },
     "solution_name": "Strengthening Early Warning Systems and Localizing Vulnerable Groups",
     "pilot_name": "Rural areas",
@@ -7459,7 +8570,7 @@
   
   {
     "_id": {
-        "$oid": "76"
+        "$oid": "74"
     },
     "solution_name": "Supporting Adaptation in Small, Rural and Dispersed Villages",
     "pilot_name": "Rural areas",
@@ -7595,9 +8706,9 @@
 
   {
     "_id": {
-        "$oid": "77"
+        "$oid": "75"
     },
-    "solution_name": "Living the Climate in  Baxio Alentejo (Viver) Project",
+    "solution_name": "Living the Climate in  Baixo Alentejo (Viver) Project",
     "pilot_name": "N/A",
     "region_name": "Baixo Alentejo",
     "region_hazard_level": ["Floods","Droughts", "Wildfire", "Heatwaves"],
@@ -7734,7 +8845,7 @@
 
   {
     "_id": {
-        "$oid": "78"
+        "$oid": "76"
     },
     "solution_name": "CityZen Project",
     "pilot_name": "N/A",
@@ -7843,7 +8954,7 @@
   },
   {
     "_id": {
-        "$oid": "79"
+        "$oid": "77"
     },
     "solution_name": "Argos Multi-Hazard Early Warning System",
     "pilot_name": "N/A",
@@ -7878,7 +8989,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "Planned",
+    "solution_status" : "In Development",
     "data_categories": ["Meteorological geographical features", "Hydrography", "Population distribution - demography", "Environmental monitoring facilities"],
     "data": [
       
@@ -7974,7 +9085,7 @@
   },
   {
     "_id": {
-        "$oid": "80"
+        "$oid": "78"
     },
     "solution_name": "Citizen Participatory Toolkit in Natural Risks, Climate Change and Civil Protection",
     "pilot_name": "N/A",
@@ -8005,7 +9116,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "Planned",
+    "solution_status" : "In Development",
     "data_categories": ["Meteorological geographical features", "Population distribution - demography", "Environmental monitoring facilities"],
     "data": [
       
@@ -8088,7 +9199,7 @@
   },
   {
     "_id": {
-        "$oid": "81"
+        "$oid": "79"
     },
     "solution_name": "AIGP: Integrated Areas for Landscape Management",
     "pilot_name": "Contenda farm",
@@ -8100,7 +9211,8 @@
         "PT",
         "PT1",
         "PT18",
-        "PT184"
+        "PT184",
+        "PT18401"
       ]
 
     ],
@@ -8123,7 +9235,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "Planned",
+    "solution_status" : "In Development",
     "data_categories": ["Protected sites","Elevation","Meteorological geographical features", "Environmental monitoring facilities"],
     "data": [
       {
@@ -8212,7 +9324,7 @@
   },
   {
     "_id": {
-        "$oid": "82"
+        "$oid": "80"
     },
     "solution_name": "Designing Climate-Resilient Urban Spaces: Collaborative Nature-based Solutions to Address Heat Stress in Puglia",
     "pilot_name": "Bari",
@@ -8223,7 +9335,8 @@
       [
         "IT",
         "ITF",
-        "ITF4"
+        "ITF4",
+        "ITF47"
       ]
 
     ],
@@ -8326,7 +9439,7 @@
   },
   {
     "_id": {
-        "$oid": "83"
+        "$oid": "81"
     },
     "solution_name": "Argos and Site-Specific Early Warning System (SSW)",
     "pilot_name": "Bari",
@@ -8337,7 +9450,8 @@
       [
         "IT",
         "ITF",
-        "ITF4"
+        "ITF4",
+        "ITF47"
       ]
 
     ],
@@ -8361,7 +9475,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "Planned",
+    "solution_status" : "In Development",
     "data_categories": ["Population distribution - demography","Land use","Geology","Elevation","Orthoimagery", "Meteorological geographical features"],
     "data": [
       {
@@ -8440,7 +9554,7 @@
   },
   {
     "_id": {
-        "$oid": "84"
+        "$oid": "82"
     },
     "solution_name": "Citizen Participatory Toolkit for Climate and Heatwave Preparedness (Tourism)",
     "pilot_name": "Bari",
@@ -8451,7 +9565,8 @@
       [
         "IT",
         "ITF",
-        "ITF4"
+        "ITF4",
+        "ITF47"
       ]
 
     ],
@@ -8471,7 +9586,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "Planned",
+    "solution_status" : "In Development",
     "data_categories": ["Population distribution - demography","Land use","Geology","Elevation","Orthoimagery", "Meteorological geographical features"],
     "data": [
       {
@@ -8543,14 +9658,19 @@
   },
   {
     "_id": {
-        "$oid": "85"
+        "$oid": "83"
     },
     "solution_name": "OFIDIA2 (Operational FIre Danger preventIon plAtform 2)",
-    "pilot_name": "N/A",
+    "pilot_name": "Epirus, Puglia",
     "region_name": "Puglia",
     "region_hazard_level": ["Floods","Heatwaves"],
     "description": "OFIDIA2(Operational FIre Danger preventIon plAtform 2) is a European project funded by the Interreg V-A Greece-Italy Programme and motivated by the challenging problem of preventing and fighting wildfires in the forests and rural areas of Epirus and Apulia, as a result of climate change and socio-economic factors. The network offers real-time environmental monitoring to predict the risks of fire outbreak and the necessary adoption of control strategies.",
     "geographic_extent": [
+      [
+        "EL",
+        "EL5",
+        "EL54"
+      ],
       [
         "IT",
         "ITF",
@@ -8570,7 +9690,7 @@
     ],
     "ecosystem_service": [
       ["Hazard Mitigation",
-       "Fire Ptotection",
+       "Fire Protection",
        "Maintenance of Nursery Population and Habitat"],
       ["Biomass Growing"],
       []
@@ -8656,7 +9776,7 @@
   },
   {
     "_id": {
-        "$oid": "86"
+        "$oid": "84"
     },
     "solution_name": "TO BE READY_The flOod and Big firE foREst, prediction, forecAst anD emergencY management",
     "pilot_name": "N/A",
@@ -8684,7 +9804,7 @@
     "ecosystem_service": [
       ["Flood Protection",
        "Hazard Mitigation",
-       "Fire Ptotection",
+       "Fire Protection",
        "Maintenance of Nursery Population and Habitat"],
       ["Biomass Growing"],
       []
@@ -8777,7 +9897,7 @@
   },
   {
     "_id": {
-        "$oid": "87"
+        "$oid": "85"
     },
     "solution_name": "FIRESPILL",
     "pilot_name": "N/A",
@@ -8804,7 +9924,250 @@
     "ecosystem_service": [
       ["Flood Protection",
        "Hazard Mitigation",
-       "Fire Ptotection",
+       "Fire Protection",
+       "Maintenance of Nursery Population and Habitat"],
+      ["Biomass Growing"],
+      ["Education and Information"]
+
+    ],
+    "project_affiliation" : "Non-RESIST",
+    "solution_status" : "Implemented",
+    "data_categories": ["Population distribution - demography","Land use","Geology","Elevation","Orthoimagery", "Meteorological geographical features", "Hydrography"],
+    "data": [
+      {
+        "type": "Statistical Data, Population Data ",
+        "format": "Numeric (CSV), Chart, Map. API",
+        "provider": "Istat (The National Institute of Statistics data)",
+        "contact":"Via contact form",
+        "link": "https://esploradati.istat.it/databrowser/#/en"
+      },
+      {
+        "type": "Land use (2011)",
+        "format": "Vector (SHP)",
+        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
+        "contact":"info@sit.puglia.it",
+        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
+      },
+      {
+        "type": "Regional Technical Map",
+        "format": "Vector (SHP)",
+        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
+        "contact":"info@sit.puglia.it",
+        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
+      },
+      {
+        "type": "Digital Elevation Model",
+        "format": "Digital (Raster)",
+        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
+        "contact":"info@sit.puglia.it",
+        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
+      },
+      {
+        "type": "Orthophotos",
+        "format": "Digital (Raster)",
+        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
+        "contact":"info@sit.puglia.it",
+        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
+      },
+      {
+        "type": "Planoaltimetric Networks",
+        "format": "Vector (SHP)",
+        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
+        "contact":"info@sit.puglia.it",
+        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
+      },
+      {
+        "type": "Meteorological data",
+        "format": "Numeric (CSV)",
+        "provider": "APPA PUGLIA",
+        "contact":"info@arpa.puglia.it",
+        "link": "http://www.webgis.arpa.puglia.it/meteo/index.php"
+      },
+      {
+        "type": "Hydrogeomorphological map",
+        "format": "Vector (SHP)",
+        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
+        "contact":"info@sit.puglia.it",
+        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
+      }
+
+
+    ],
+    "tools_platforms": [
+        ["Web map application"],
+        [],
+        [],
+        ["Data portal"]
+        ],
+    "tools": [
+      {
+        "name": "Puglia.con",
+        "description": "The Puglia.con data portal serves the institutional activities of Local Authorities, professionals, and the knowledge needs of citizens. It provides a certified knowledge base of the territory, supporting decision-making processes and ensuring access to updated territorial data and services.",
+        "contact":"info@sit.puglia.it",
+        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
+      },
+      {
+        "name": "Dati meteo ARPA Puglia",
+        "description": "The portal provides meteorological data from 26 weather station across Puglia.",
+        "contact":"Via contact form",
+        "link": "http://www.webgis.arpa.puglia.it/meteo/index.php"
+      }
+
+    ]
+  },
+  {
+    "_id": {
+        "$oid": "86"
+    },
+    "solution_name": "HANDY ",
+    "pilot_name": "N/A",
+    "region_name": "Puglia",
+    "region_hazard_level": ["Floods","Heatwaves"],
+    "description": "The HANDY project, funded by the Interreg Italy-Croatia 2021-2027 Programme, aims to enhance emergency services' skills in responding to climate-related events like fires, floods, oil spills, and earthquakes in the Adriatic area. It focuses on improving specialized training for operators and volunteers and strengthening cross-border cooperation to better manage and prevent these risks.",
+    "geographic_extent": [
+      [
+        "IT",
+        "ITF",
+        "ITF4"
+      ]
+
+    ],
+    
+    "solution_type": ["Knowledge and Behavioural Change", "Governance and Institutional"],
+    "solution_goals": [
+      1.1,
+      2.1,
+      2.2,
+      6.1,
+      6.3,
+      7.2
+    ],
+    "ecosystem_service": [
+      ["Flood Protection",
+       "Hazard Mitigation",
+       "Fire Protection",
+       "Maintenance of Nursery Population and Habitat"],
+      ["Biomass Growing"],
+      ["Education and Information"]
+
+    ],
+    "project_affiliation" : "Non-RESIST",
+    "solution_status" : "In Development",
+    "data_categories": ["Population distribution - demography","Land use","Geology","Elevation","Orthoimagery", "Meteorological geographical features", "Hydrography"],
+    "data": [
+      {
+        "type": "Statistical Data, Population Data ",
+        "format": "Numeric (CSV), Chart, Map. API",
+        "provider": "Istat (The National Institute of Statistics data)",
+        "contact":"Via contact form",
+        "link": "https://esploradati.istat.it/databrowser/#/en"
+      },
+      {
+        "type": "Land use (2011)",
+        "format": "Vector (SHP)",
+        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
+        "contact":"info@sit.puglia.it",
+        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
+      },
+      {
+        "type": "Regional Technical Map",
+        "format": "Vector (SHP)",
+        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
+        "contact":"info@sit.puglia.it",
+        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
+      },
+      {
+        "type": "Digital Elevation Model",
+        "format": "Digital (Raster)",
+        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
+        "contact":"info@sit.puglia.it",
+        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
+      },
+      {
+        "type": "Orthophotos",
+        "format": "Digital (Raster)",
+        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
+        "contact":"info@sit.puglia.it",
+        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
+      },
+      {
+        "type": "Planoaltimetric Networks",
+        "format": "Vector (SHP)",
+        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
+        "contact":"info@sit.puglia.it",
+        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
+      },
+      {
+        "type": "Meteorological data",
+        "format": "Numeric (CSV)",
+        "provider": "APPA PUGLIA",
+        "contact":"info@arpa.puglia.it",
+        "link": "http://www.webgis.arpa.puglia.it/meteo/index.php"
+      },
+      {
+        "type": "Hydrogeomorphological map",
+        "format": "Vector (SHP)",
+        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
+        "contact":"info@sit.puglia.it",
+        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
+      }
+
+
+    ],
+    "tools_platforms": [
+        ["Web map application"],
+        [],
+        [],
+        ["Data portal"]
+        ],
+    "tools": [
+      {
+        "name": "Puglia.con",
+        "description": "The Puglia.con data portal serves the institutional activities of Local Authorities, professionals, and the knowledge needs of citizens. It provides a certified knowledge base of the territory, supporting decision-making processes and ensuring access to updated territorial data and services.",
+        "contact":"info@sit.puglia.it",
+        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
+      },
+      {
+        "name": "Dati meteo ARPA Puglia",
+        "description": "The portal provides meteorological data from 26 weather station across Puglia.",
+        "contact":"Via contact form",
+        "link": "http://www.webgis.arpa.puglia.it/meteo/index.php"
+      }
+
+    ]
+  },
+  {
+    "_id": {
+        "$oid": "87"
+    },
+    "solution_name": "AdriaClim",
+    "pilot_name": "N/A",
+    "region_name": "Puglia",
+    "region_hazard_level": ["Floods","Heatwaves"],
+    "description": "AdriaClim, funded by the Italy-Croatia Interreg Programme, supports creating regional and local climate adaptation plans using advanced meteorological and oceanographic data for the Adriatic Sea.",
+    "geographic_extent": [
+      [
+        "IT",
+        "ITF",
+        "ITF4"
+      ]
+
+    ],
+    
+    "solution_type": ["Governance and Institutional"],
+    "solution_goals": [
+      1.1,
+      1.3,
+      2.1,
+      2.2,
+      3.1,
+      6.1,
+      7.2
+    ],
+    "ecosystem_service": [
+      ["Flood Protection",
+       "Hazard Mitigation",
+       "Fire Protection",
        "Maintenance of Nursery Population and Habitat"],
       ["Biomass Growing"],
       ["Education and Information"]
@@ -8899,251 +10262,8 @@
     "_id": {
         "$oid": "88"
     },
-    "solution_name": "HANDY ",
-    "pilot_name": "N/A",
-    "region_name": "Puglia",
-    "region_hazard_level": ["Floods","Heatwaves"],
-    "description": "The HANDY project, funded by the Interreg Italy-Croatia 2021-2027 Programme, aims to enhance emergency services' skills in responding to climate-related events like fires, floods, oil spills, and earthquakes in the Adriatic area. It focuses on improving specialized training for operators and volunteers and strengthening cross-border cooperation to better manage and prevent these risks.",
-    "geographic_extent": [
-      [
-        "IT",
-        "ITF",
-        "ITF4"
-      ]
-
-    ],
-    
-    "solution_type": ["Knowledge and Behavioural Change", "Governance and Institutional"],
-    "solution_goals": [
-      1.1,
-      2.1,
-      2.2,
-      6.1,
-      6.3,
-      7.2
-    ],
-    "ecosystem_service": [
-      ["Flood Protection",
-       "Hazard Mitigation",
-       "Fire Ptotection",
-       "Maintenance of Nursery Population and Habitat"],
-      ["Biomass Growing"],
-      ["Education and Information"]
-
-    ],
-    "project_affiliation" : "Non-RESIST",
-    "solution_status" : "In Development",
-    "data_categories": ["Population distribution - demography","Land use","Geology","Elevation","Orthoimagery", "Meteorological geographical features", "Hydrography"],
-    "data": [
-      {
-        "type": "Statistical Data, Population Data ",
-        "format": "Numeric (CSV), Chart, Map. API",
-        "provider": "Istat (The National Institute of Statistics data)",
-        "contact":"Via contact form",
-        "link": "https://esploradati.istat.it/databrowser/#/en"
-      },
-      {
-        "type": "Land use (2011)",
-        "format": "Vector (SHP)",
-        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
-        "contact":"info@sit.puglia.it",
-        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
-      },
-      {
-        "type": "Regional Technical Map",
-        "format": "Vector (SHP)",
-        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
-        "contact":"info@sit.puglia.it",
-        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
-      },
-      {
-        "type": "Digital Elevation Model",
-        "format": "Digital (Raster)",
-        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
-        "contact":"info@sit.puglia.it",
-        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
-      },
-      {
-        "type": "Orthophotos",
-        "format": "Digital (Raster)",
-        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
-        "contact":"info@sit.puglia.it",
-        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
-      },
-      {
-        "type": "Planoaltimetric Networks",
-        "format": "Vector (SHP)",
-        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
-        "contact":"info@sit.puglia.it",
-        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
-      },
-      {
-        "type": "Meteorological data",
-        "format": "Numeric (CSV)",
-        "provider": "APPA PUGLIA",
-        "contact":"info@arpa.puglia.it",
-        "link": "http://www.webgis.arpa.puglia.it/meteo/index.php"
-      },
-      {
-        "type": "Hydrogeomorphological map",
-        "format": "Vector (SHP)",
-        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
-        "contact":"info@sit.puglia.it",
-        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
-      }
-
-
-    ],
-    "tools_platforms": [
-        ["Web map application"],
-        [],
-        [],
-        ["Data portal"]
-        ],
-    "tools": [
-      {
-        "name": "Puglia.con",
-        "description": "The Puglia.con data portal serves the institutional activities of Local Authorities, professionals, and the knowledge needs of citizens. It provides a certified knowledge base of the territory, supporting decision-making processes and ensuring access to updated territorial data and services.",
-        "contact":"info@sit.puglia.it",
-        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
-      },
-      {
-        "name": "Dati meteo ARPA Puglia",
-        "description": "The portal provides meteorological data from 26 weather station across Puglia.",
-        "contact":"Via contact form",
-        "link": "http://www.webgis.arpa.puglia.it/meteo/index.php"
-      }
-
-    ]
-  },
-  {
-    "_id": {
-        "$oid": "89"
-    },
-    "solution_name": "AdriaClim",
-    "pilot_name": "N/A",
-    "region_name": "Puglia",
-    "region_hazard_level": ["Floods","Heatwaves"],
-    "description": "AdriaClim, funded by the Italy-Croatia Interreg Programme, supports creating regional and local climate adaptation plans using advanced meteorological and oceanographic data for the Adriatic Sea.",
-    "geographic_extent": [
-      [
-        "IT",
-        "ITF",
-        "ITF4"
-      ]
-
-    ],
-    
-    "solution_type": ["Governance and Institutional"],
-    "solution_goals": [
-      1.1,
-      1.3,
-      2.1,
-      2.2,
-      3.1,
-      6.1,
-      7.2
-    ],
-    "ecosystem_service": [
-      ["Flood Protection",
-       "Hazard Mitigation",
-       "Fire Ptotection",
-       "Maintenance of Nursery Population and Habitat"],
-      ["Biomass Growing"],
-      ["Education and Information"]
-
-    ],
-    "project_affiliation" : "Non-RESIST",
-    "solution_status" : "Implemented",
-    "data_categories": ["Population distribution - demography","Land use","Geology","Elevation","Orthoimagery", "Meteorological geographical features", "Hydrography"],
-    "data": [
-      {
-        "type": "Statistical Data, Population Data ",
-        "format": "Numeric (CSV), Chart, Map. API",
-        "provider": "Istat (The National Institute of Statistics data)",
-        "contact":"Via contact form",
-        "link": "https://esploradati.istat.it/databrowser/#/en"
-      },
-      {
-        "type": "Land use (2011)",
-        "format": "Vector (SHP)",
-        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
-        "contact":"info@sit.puglia.it",
-        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
-      },
-      {
-        "type": "Regional Technical Map",
-        "format": "Vector (SHP)",
-        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
-        "contact":"info@sit.puglia.it",
-        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
-      },
-      {
-        "type": "Digital Elevation Model",
-        "format": "Digital (Raster)",
-        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
-        "contact":"info@sit.puglia.it",
-        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
-      },
-      {
-        "type": "Orthophotos",
-        "format": "Digital (Raster)",
-        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
-        "contact":"info@sit.puglia.it",
-        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
-      },
-      {
-        "type": "Planoaltimetric Networks",
-        "format": "Vector (SHP)",
-        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
-        "contact":"info@sit.puglia.it",
-        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
-      },
-      {
-        "type": "Meteorological data",
-        "format": "Numeric (CSV)",
-        "provider": "APPA PUGLIA",
-        "contact":"info@arpa.puglia.it",
-        "link": "http://www.webgis.arpa.puglia.it/meteo/index.php"
-      },
-      {
-        "type": "Hydrogeomorphological map",
-        "format": "Vector (SHP)",
-        "provider": "PUGLIA.CON (sharing knowledge for the government of the territory)",
-        "contact":"info@sit.puglia.it",
-        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
-      }
-
-
-    ],
-    "tools_platforms": [
-        ["Web map application"],
-        [],
-        [],
-        ["Data portal"]
-        ],
-    "tools": [
-      {
-        "name": "Puglia.con",
-        "description": "The Puglia.con data portal serves the institutional activities of Local Authorities, professionals, and the knowledge needs of citizens. It provides a certified knowledge base of the territory, supporting decision-making processes and ensuring access to updated territorial data and services.",
-        "contact":"info@sit.puglia.it",
-        "link": "http://www.sit.puglia.it/portal/portale_cartografie_tecniche_tematiche/Download/Cartografie/CartografiaPerFoglioWindow?action=e&windowstate=normal&idfoglio_select=50&mode=view"
-      },
-      {
-        "name": "Dati meteo ARPA Puglia",
-        "description": "The portal provides meteorological data from 26 weather station across Puglia.",
-        "contact":"Via contact form",
-        "link": "http://www.webgis.arpa.puglia.it/meteo/index.php"
-      }
-
-    ]
-  },
-  {
-    "_id": {
-        "$oid": "90"
-    },
     "solution_name": "AIGP: Integrated Areas for Landscape Management",
-    "pilot_name": ["Coimbra Region", "Region Médio Tejo"],
+    "pilot_name": ["Medio Tejo Region", "Coimbra Region"],
     "region_name": "Centro Portugal",
     "region_hazard_level": ["Wildfire"],
     "description": "AIGP, implemented by OIGP, presents an innovative approach to large-scale land management (over 100 hectares) focused on reducing wildfire risks and increasing resilience to climate change. These initiatives include landscape transformation, species conversion, and territorial revitalization, all supported by clear financial and operational frameworks. The responsibility rests with the landowners, complemented by participatory engagement strategies that strengthen governance and support implementation across case study areas in the pilot sites.",
@@ -9339,10 +10459,10 @@
   },
   {
     "_id": {
-        "$oid": "91"
+        "$oid": "89"
     },
     "solution_name": "CA: Village Condominiums  - Buffer Zones for Rural Villages",
-    "pilot_name": ["Coimbra Region", "Region Médio Tejo"],
+    "pilot_name": ["Medio Tejo Region", "Coimbra Region"],
     "region_name": "Centro Portugal",
     "region_hazard_level": ["Wildfire"],
     "description": "Village Condominiums establish 100-meter buffer zones around rural communities to reduce wildfire risk by lowering biomass loads and creating safer distances between vegetation and homes. This approach also promotes income-generating land uses, supports biodiversity and cultural heritage, and forms part of an integrated landscape management strategy. The model combines community engagement, risk mapping and technical planning, landscape restoration, biomass valorisation, and sustainable business models to strengthen community resilience to climate change and recurrent wildfires.",
@@ -9545,7 +10665,7 @@
   },
   {
     "_id": {
-        "$oid": "92"
+        "$oid": "90"
     },
     "solution_name": "Valorization of Biomass for Nature-based Solutions (NbS) and Bio-Based Products",
     "pilot_name": ["Medio Tejo Region", "Coimbra Region"],
@@ -9582,7 +10702,7 @@
     "ecosystem_service": [
       ["Hazard Mitigation",
        "Fire Protection",
-       "Sustainable Disposal of Waste",
+       "Sustainable Disposal of Wastes",
        "Decomposing Waste"],
       ["Biomass Growing"],
       ["Education and Information",
@@ -9750,7 +10870,7 @@
   },
   {
     "_id": {
-        "$oid": "93"
+        "$oid": "91"
     },
     "solution_name": "Bioeconomy Decision-Support Tool for Climate Resilience",
     "pilot_name": ["Medio Tejo Region", "Coimbra Region"],
@@ -9954,10 +11074,10 @@
   },
   {
     "_id": {
-        "$oid": "94"
+        "$oid": "92"
     },
     "solution_name": "Miljøkontrakten (The Environmental Contract)",
-    "pilot_name": ["Vesterålen", "Lofoten"],
+    "pilot_name": ["Sortland", "Lofoten"],
     "region_name": "Vesterålen",
     "region_hazard_level": ["Floods", "Heatwaves"],
     "description": "Miljøkontrakten is a participatory social initiative inviting citizens and businesses to commit to locally defined sustainability goals. Developed through workshops and community input, it includes a user-friendly app (in development with Sintef) that facilitates easy reporting, encourages sustainable decisions, and connects directly to broader regional efforts for climate resilience.",
@@ -9966,7 +11086,8 @@
         "NO",
         "NO0",
         "NO07",
-        "NO0712"
+        "NO0712",
+        "NO1870"
       ],
      [
       "NO",
@@ -10047,10 +11168,10 @@
   },
   {
     "_id": {
-        "$oid": "95"
+        "$oid": "93"
     },
     "solution_name": "Vesterålsmodellen (The Vesteralen Model)",
-    "pilot_name": ["Vesterålen", "Lofoten"],
+    "pilot_name": ["Sortland", "Lofoten"],
     "region_name": "Vesterålen",
     "region_hazard_level": ["Floods", "Heatwaves"],
     "description": "Vesterålsmodellen is a 15 m² interactive 3D model of the Vesteralen archipelago that uses projection mapping to visualize data on climate, ecosystems, local culture, and land use. As part of Museum Nord’s exhibition, the model is both an educational tool and an engagement platform, designed to connect with Miljøkontrakten to help locals and visitors explore the region’s sustainable past, present, and possible futures.",
@@ -10059,7 +11180,8 @@
         "NO",
         "NO0",
         "NO07",
-        "NO0712"
+        "NO0712",
+        "NO1870"
       ],
      [
       "NO",
@@ -10172,10 +11294,10 @@
   },
   {
     "_id": {
-        "$oid": "96"
+        "$oid": "94"
     },
     "solution_name": "Pathfinder on XR Simulations for Stakeholder Involvement – Web-Based Solution",
-    "pilot_name": ["Vesterålen", "Lofoten"],
+    "pilot_name": ["Sortland", "Lofoten"],
     "region_name": "Vesterålen",
     "region_hazard_level": ["Floods", "Heatwaves"],
     "description": "This solution adapts the XR Pathfinder – a web-based guidance tool originally designed to support stakeholder engagement in climate adaptation – for new regional contexts. In Vesteralen, it will be tailored to serve municipal actors, the fishing industry, and museum visitors by exploring how Extended Reality (XR) can enhance sustainable planning, community involvement, and climate awareness.",
@@ -10184,7 +11306,8 @@
         "NO",
         "NO0",
         "NO07",
-        "NO0712"
+        "NO0712",
+        "NO1870"
       ],
      [
       "NO",
@@ -10209,7 +11332,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "Planned",
+    "solution_status" : "In Development",
     "data_categories": ["Land cover","Meteorological geographical features", "Orthoimagery", "Transport networks", "Hydrography", "Population distribution - demography"],
     "data": [
       {
@@ -10278,10 +11401,10 @@
   },
   {
     "_id": {
-        "$oid": "97"
+        "$oid": "95"
     },
     "solution_name": "BEST ADAPT: Socio-Economic Decision-Support Tool to Include Cost-Benefit Analysis",
-    "pilot_name": ["Vesterålen", "Lofoten"],
+    "pilot_name": ["Sortland", "Lofoten"],
     "region_name": "Vesterålen",
     "region_hazard_level": ["Floods", "Heatwaves"],
     "description": "The BEST Adapt tool is being adapted for Vesteralen by NIRAS, Central Denmark Region, and Vesterålrådet to support municipalities in climate adaptation planning. Originally designed for pluvial flooding, the tool now covers multiple hazards and helps calculate damage costs, assess co-benefits and trade-offs, and integrate factors like recreational value. It enables evidence-based decisions, supports the creation of a regional CCA plan, and strengthens the protection of communities and local economies.",
@@ -10290,7 +11413,8 @@
         "NO",
         "NO0",
         "NO07",
-        "NO0712"
+        "NO0712",
+        "NO1870"
       ],
      [
       "NO",
@@ -10318,7 +11442,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "Planned",
+    "solution_status" : "In Development",
     "data_categories": ["Land cover","Meteorological geographical features", "Orthoimagery", "Transport networks", "Hydrography", "Population distribution - demography"],
     "data": [
       {
@@ -10387,10 +11511,10 @@
   },
   {
     "_id": {
-        "$oid": "98"
+        "$oid": "96"
     },
     "solution_name": "GaiaVesterålen Platform: Immersive Climate Visualization and Adaptation Support",
-    "pilot_name": ["Vesterålen", "Lofoten"],
+    "pilot_name": ["Sortland", "Lofoten"],
     "region_name": "Vesterålen",
     "region_hazard_level": ["Floods", "Heatwaves"],
     "description": "The GaiaVesterålen Platform uses interactive 3D models, projection mapping, and VR/XR tools to visualize climate change impacts such as sea level rise, flooding, and temperature projections. It helps municipalities, industries, museums, and citizens understand climate risks through intuitive visualizations and scientifically based datasets. Under RESIST, the platform has expanded its climate theme, added new VR/XR prototypes, and strengthened regional cooperation through workshops and the Gaia Arctic Summit.",
@@ -10399,7 +11523,8 @@
         "NO",
         "NO0",
         "NO07",
-        "NO0712"
+        "NO0712",
+        "NO1870"
       ],
      [
       "NO",
@@ -10512,10 +11637,10 @@
   },
     {
     "_id": {
-        "$oid": "99"
+        "$oid": "97"
     },
     "solution_name": "Ocean Model Demonstration Workshop Using AR/VR (GaiaVesterålen)",
-    "pilot_name": ["N/A"],
+    "pilot_name": ["Sortland"],
     "region_name": "Vesterålen",
     "region_hazard_level": ["Floods", "Heatwaves"],
     "description": "The Ocean Model is a VR-based application developed in Unity to visualize oceanographic and climate datasets, including temperature, currents, and seafloor structure. It supports the marine sector—such as aquaculture and fisheries—by illustrating how climate change affects ocean conditions and coastal areas. Through interactive workshops, the tool enables users to explore climate impacts, seasonal variability, and future scenarios based on RESIST climate data.",
@@ -10524,7 +11649,8 @@
         "NO",
         "NO0",
         "NO07",
-        "NO0712"
+        "NO0712",
+        "NO1870"
       ]
 
     ],
@@ -10633,10 +11759,10 @@
 
   {
     "_id": {
-        "$oid": "100"
+        "$oid": "98"
     },
     "solution_name": "The Sunken House",
-    "pilot_name": "N/A",
+    "pilot_name": "Sortland",
     "region_name": "Vesterålen",
     "region_hazard_level": ["Floods", "Heatwaves"],
     "description": "It is a climate communication project that illustrates the rising sea levels due to climate change. The goal is to raise awareness and motivate individuals to take action in their daily lives.",
@@ -10645,7 +11771,8 @@
         "NO",
         "NO0",
         "NO07",
-        "NO0712"
+        "NO0712",
+        "NO1870"
       ]
 
     ],
@@ -10736,10 +11863,10 @@
 
   {
     "_id": {
-        "$oid": "101"
+        "$oid": "99"
     },
     "solution_name": "Gaia Arctic Summit",
-    "pilot_name": "Vesterålen",
+    "pilot_name": "Sortland",
     "region_name": "Vesterålen",
     "region_hazard_level": ["Floods", "Heatwaves"],
     "description": "It consists of the Organization of the GaiaVesterålen summit; development and consolidation of an expert network to support decision-making; setup of environmental contracts with households and businesses for climate resilient actions through a WebApp; stakeholder workshops for the development of the GaiaVesterålen platform with AR and VR technology, engaging youth, fisheries, aquaculture industries, etc.",
@@ -10748,7 +11875,8 @@
         "NO",
         "NO0",
         "NO07",
-        "NO0712"
+        "NO0712",
+        "NO1870"
       ]
 
     ],
@@ -10840,10 +11968,10 @@
 
   {
     "_id": {
-        "$oid": "102"
+        "$oid": "100"
     },
     "solution_name": "Regional Risk and Vulnerability Assessment",
-    "pilot_name": "N/A",
+    "pilot_name": "Vesterålen",
     "region_name": "Vesterålen",
     "region_hazard_level": ["Floods", "Heatwaves"],
     "description": "Development of a regional risk and vulnerability assessment along with a regional plan for adaptation and a toolbox for urban planners to inform decision-making and enhance resilience to climate change.",
@@ -10864,7 +11992,7 @@
       4.6
     ],
     "ecosystem_service": [
-      ["Global Climate Regulation (terrestrial",
+      ["Global Climate Regulation (terrestrial)",
        "Hazard Mitigation"],
       [],
       ["Education and Information"]
@@ -10945,10 +12073,10 @@
 
   {
     "_id": {
-        "$oid": "103"
+        "$oid": "101"
     },
     "solution_name": "Biowaste recycling by Andfjord salmon",
-    "pilot_name": "N/A",
+    "pilot_name": "Andfjord Salmon, Kvalnes (Andøy Municipality)",
     "region_name": "Vesterålen",
     "region_hazard_level": ["Floods", "Heatwaves"],
     "description": "Andfjord Salmon intends to recycle bio waste from salmon production for biogas and other products, contributing to waste reduction and promoting circular economy principles.",
@@ -10957,7 +12085,8 @@
         "NO",
         "NO0",
         "NO07",
-        "NO0712"
+        "NO0712",
+        "NO1871"
       ]
 
     ],
@@ -11036,7 +12165,7 @@
   },
   {
     "_id": {
-        "$oid": "104"
+        "$oid": "102"
     },
     "solution_name": "MOSAICO Tool-kit",
     "pilot_name": "Sierra de Gata, Las Hurdes",
@@ -11048,12 +12177,14 @@
         "ES",
         "ES4",
         "ES43",
+        "ES432",
         "ES4321"
       ],
       [
         "ES",
         "ES4",
         "ES43",
+        "ES432",
         "ES4322"
       ]
 
@@ -11214,7 +12345,7 @@
   },
   {
     "_id": {
-        "$oid": "105"
+        "$oid": "103"
     },
     "solution_name": "Productive Fuelbreaks (PFB)",
     "pilot_name": "Sierra de Gata, Las Hurdes",
@@ -11226,12 +12357,14 @@
         "ES",
         "ES4",
         "ES43",
+        "ES432",
         "ES4321"
       ],
       [
         "ES",
         "ES4",
         "ES43",
+        "ES432",
         "ES4322"
       ]
 
@@ -11393,7 +12526,7 @@
   },
   {
     "_id": {
-        "$oid": "106"
+        "$oid": "104"
     },
     "solution_name": "AIGP: Integrated Areas for Landscape Management",
     "pilot_name": "Sierra de Gata, Las Hurdes",
@@ -11405,12 +12538,14 @@
         "ES",
         "ES4",
         "ES43",
+        "ES432",
         "ES4321"
       ],
       [
         "ES",
         "ES4",
         "ES43",
+        "ES432",
         "ES4322"
       ]
 
@@ -11433,7 +12568,7 @@
 
     ],
     "project_affiliation" : "RESIST",
-    "solution_status" : "Proposed",
+    "solution_status" : "In Development",
     "data_categories": ["Elevation", "Land use","Land cover", "Energy resources","Meteorological geographical features", "Cadastral parcels","Transport networks","Protected sites", "Hydrography", "Orthoimagery", "Buildings", "Administrative units", "Natural risk zones","Environmental monitoring facilities" ],
     "data": [
       {

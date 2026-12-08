@@ -1,4 +1,4 @@
-import { Component, OnInit, Inject, ElementRef, ViewChild, AfterViewInit, NgZone } from '@angular/core';
+import { Component, OnInit, Inject, ElementRef, ViewChild, AfterViewInit, NgZone, HostListener } from '@angular/core';
 import { CasesService } from '../../services/cases.service';
 import { NutsService } from '../../services/nuts.service';
 import { OptionsService } from '../../services/options.service';
@@ -26,6 +26,11 @@ export class MainComponent implements OnInit, AfterViewInit {
   
  private selectedCaseMarkerLayer: L.LayerGroup = L.layerGroup();
  private hasInitialMapFit = false;
+ private userMovedMap = false;
+ private mapResizeObserver: any = null;
+ // Set when a single pin is clicked on the map: only that location turns red.
+ // null = the solution was chosen from a card (or the URL): all its locations turn red.
+ private selectedPin: { caseId: string; featureIndex: number } | null = null;
 
   // Slider and state variables
   simpleSlider = 40;
@@ -44,7 +49,10 @@ export class MainComponent implements OnInit, AfterViewInit {
   selectedCaseMap = -1;
   selectedIndex = -1;
   pageLength = 3;
-  pinnedCase: any = null;
+  // The pinned solution lives in CasesService (so Clear all filters can remove it); these keep the template unchanged.
+  get pinnedCase(): any { return this.cs.pinnedCase; }
+  set pinnedCase(value: any) { this.cs.pinnedCase = value; }
+  pinShow: 'data' | 'tools' | null = null;   // which list is open in the pinned panel
 
   // Map state and view toggles
   map: L.Map;                         // Leaflet map instance
@@ -107,7 +115,7 @@ export class MainComponent implements OnInit, AfterViewInit {
     'Species distribution': 'globe',
     'Sea regions': 'map',
     'Statistical units': 'bar-chart',
-    'Utility and governmental servicess': 'circle-o'
+    'Utility and governmental services': 'circle-o'
   };
 
   iconsHazard = {
@@ -128,6 +136,59 @@ export class MainComponent implements OnInit, AfterViewInit {
     '7 - Urban Planning': 'building-o',
     '8 - Other Solutions': 'circle-o-notch'
   };
+
+  // Hazard colours on the cards: the same as the dots in the hazard filter.
+  private readonly HAZARD_COLORS: { [name: string]: string } = {
+    'Floods': '#295aa8',
+    'Droughts': '#d1b762',
+    'Wildfire': '#cb5c0d',
+    'Heatwaves': '#e01010',
+    'Soil Erosion': '#4e11a9'
+  };
+
+  hazardColor(hazard: string): string {
+    return this.HAZARD_COLORS[String(hazard).trim()] || '#6c757d';
+  }
+
+  // Dark text on the light yellow (Droughts), white text on all the darker colours.
+  hazardTextColor(hazard: string): string {
+    return String(hazard).trim() === 'Droughts' ? '#3b3000' : '#fff';
+  }
+
+  // Icon for a solution type, the same one the Solution Types filter uses.
+  solutionTypeIcon(type: string): string {
+    const t = (this.tas.solutionTypes || []).find(o => o.name.toLowerCase() === String(type).trim().toLowerCase());
+    return t ? String(t.icon).trim() : 'cube';
+  }
+
+  // Shortens a text to about `max` characters, cutting at a whole word and adding "…".
+  shortText(text: string, max = 150): string {
+    const t = String(text || '').trim();
+    if (t.length <= max) { return t; }
+    const cut = t.slice(0, max);
+    const space = cut.lastIndexOf(' ');
+    return (space > max * 0.6 ? cut.slice(0, space) : cut).replace(/[\s,;:.\-–]+$/, '') + '…';
+  }
+
+  // Turns one geographic_extent path (e.g. ["FR","FRD","FRD2","FRD22","FR76057"])
+  // into "France, Normandie, Haute-Normandie, Seine-Maritime, Barentin".
+  // Codes without a known name are skipped, so no empty ", ," or trailing comma appears.
+  extentLabel(extent: string[]): string {
+    const hashes = [this.ns.nuts0GeometryHash, this.ns.nuts1GeometryHash, this.ns.nuts2GeometryHash, this.ns.nuts3GeometryHash];
+    return (extent || [])
+      .map(code => {
+        const id = (code || '').trim();
+        for (const hash of hashes) {
+          const f = hash && hash[id];
+          if (f && f.properties) {
+            return (f.properties.NAME_LATN || f.properties.NUTS_NAME || '').trim();
+          }
+        }
+        return (this.ns.lauNamesHash[id] || '').trim();
+      })
+      .filter(name => name.length > 0)
+      .join(', ');
+  }
 
   constructor(
     public cs: CasesService,
@@ -256,18 +317,40 @@ export class MainComponent implements OnInit, AfterViewInit {
     this.ngZone.runOutsideAngular(() => {
       this.map = L.map('mapContainer', {
         zoomControl: true,
-        attributionControl: false,
-        preferCanvas: true
+        attributionControl: true,   // the map data/tiles must be credited
+        preferCanvas: true,
+        zoomSnap: 0.25,   // allows in-between zoom levels, so the first view fits the pilot sites tightly
+        zoomDelta: 1      // the +/- buttons still zoom one full step
     }).setView([50, 10], 4);
     this.map.setMaxZoom(14);
-    // Add OpenStreetMap tile layer
+    this.map.attributionControl.setPrefix(false); // hide the "Leaflet" link, keep the data credit
+    // Background map: OpenStreetMap. Its colours are softened in styles.scss (.leaflet-tile-pane)
+    // so the pins stand out. OpenStreetMap requires the credit line shown bottom-right.
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
       maxZoom: 18,
       updateWhenIdle: true,
       updateWhenZooming: false,
       keepBuffer: 2,
-      attribution: '© OpenStreetMap contributors'
+      attribution: '© <a href="https://www.openstreetmap.org/copyright" target="_blank">OpenStreetMap</a> contributors'
     }).addTo(this.map);
+
+    // Once the user drags, scrolls or clicks in the map, stop re-fitting the first view.
+    const container = this.map.getContainer();
+    ['mousedown', 'wheel', 'touchstart'].forEach(ev =>
+      container.addEventListener(ev, () => { this.userMovedMap = true; }, { passive: true }));
+
+    // The map box can change size after the page has loaded (cards and filters appear, the
+    // page scrollbar comes and goes). Leaflet must re-measure it; and while the user has not
+    // moved the map yet, the first view is fitted again so no pilot site falls off the edge.
+    if ((window as any).ResizeObserver) {
+      this.mapResizeObserver = new (window as any).ResizeObserver(() => {
+        this.map.invalidateSize();
+        if (this.hasInitialMapFit && !this.userMovedMap && !this.cs.selectedCase) {
+          this.fitToAllPins();
+        }
+      });
+      this.mapResizeObserver.observe(container);
+    }
   });
 
     // If URL provided map bounds (nelat, nelng, swlat, swlng), fit the map to those bounds
@@ -364,56 +447,16 @@ window.addEventListener('resize', () => {
       controlBtn.href = '#';  // ✅ Now this works
       controlBtn.title = 'Zoom to selected case';
       controlBtn.innerHTML = `<i class="fa fa-crosshairs"></i>`;
+      // Clicks/double-clicks on the button must not also pan or zoom the map underneath
+      L.DomEvent.disableClickPropagation(controlDiv);
       // Prevent clicks from propagating to the map (so map drag is not triggered)
       L.DomEvent.on(controlBtn, 'click', (evt: Event) => {
       L.DomEvent.stopPropagation(evt);
       L.DomEvent.preventDefault(evt);
 
       if (this.cs.selectedCase) {
-        // 🔄 Clear previous highlight marker layer
-        if (this.selectedCaseMarkerLayer) {
-          this.map.removeLayer(this.selectedCaseMarkerLayer);
-        }
-
-        const markers: L.Marker[] = [];
-
-        this.cs.selectedCase.features?.forEach(f => {
-          if (f.geometry && f.geometry.coordinates) {
-            const [lon, lat] = f.geometry.coordinates;
-
-            const marker = L.marker([lat, lon], {
-              icon: L.icon({
-                iconUrl: 'assets/marker-icon.png',  // ✅ Customize this path or icon
-                iconSize: [24, 36],
-                iconAnchor: [12, 36]
-              })
-            });
-
-            markers.push(marker);
-          }
-        });
-
-          if (markers.length > 0) {
-            this.selectedCaseMarkerLayer = L.layerGroup(markers).addTo(this.map);
-
-            if (markers.length === 1) {
-              const latlng = markers[0].getLatLng();
-
-              // Center on the marker
-              this.map.setView(latlng, 14, { animate: true });
-
-              // Shift view slightly left so marker isn’t hidden by UI
-              setTimeout(() => {
-                this.map.panBy([300, 0], { animate: true }); 
-              }, 400);
-            } else {
-              const group = L.featureGroup(markers);
-              this.map.fitBounds(group.getBounds(), {
-                padding: [40, 40],
-                maxZoom: 14
-              });
-            }
-          }
+        // The red pins are already on the map (see refreshMapLayers); zoom in close to them.
+        this.zoomToSelectedCase(this.CROSSHAIR_ZOOM);
       } else {
         this.modalService.open(this.contentSelectDiv, { size: 'sm' });
       }
@@ -423,48 +466,56 @@ window.addEventListener('resize', () => {
     zoomToCaseControl.addTo(this.map);
   }
 
-  private zoomToSelectedCase(): void {
-  if (!this.cs.selectedCase?.features) return;
+  // --- Map marker settings: change colours / zoom levels here --- //
+  private readonly PIN_COLOR = '#1f6fc5';          // normal pins (blue, same as clusters in styles.scss)
+  private readonly PIN_SELECTED_COLOR = '#d62b2b'; // selected solution (red)
+  private readonly SELECTED_ZOOM = 9;              // zoom for a solution with one pin
+  private readonly SELECTED_MAX_ZOOM = 9;          // closest zoom when fitting several pins
+  private readonly CROSSHAIR_ZOOM = 12;            // "Zoom to selected case" button zooms in closer
 
-  // Remove any existing highlight
-  if (this.selectedCaseMarkerLayer) {
-    this.map.removeLayer(this.selectedCaseMarkerLayer);
+  /** A map pin drawn as SVG, so its colour can be set in code (no image files needed). */
+  private pinIcon(color: string, selected = false): L.DivIcon {
+    const w = selected ? 30 : 24;
+    const h = selected ? 44 : 36;
+    return L.divIcon({
+      className: selected ? 'map-pin map-pin-selected' : 'map-pin',
+      html: `<svg width="${w}" height="${h}" viewBox="0 0 24 36" xmlns="http://www.w3.org/2000/svg">
+               <path d="M12 0C5.4 0 0 5.4 0 12c0 9 12 24 12 24s12-15 12-24C24 5.4 18.6 0 12 0z"
+                     fill="${color}" stroke="#fff" stroke-width="1.5"/>
+               <circle cx="12" cy="12" r="4.5" fill="#fff"/>
+             </svg>`,
+      iconSize: [w, h],
+      iconAnchor: [w / 2, h],
+      tooltipAnchor: [0, -h]
+    });
   }
 
-  const markers: L.Marker[] = [];
+  /**
+   * Zoom the map so all pins of the selected solution are in view.
+   * `zoom` is the closest zoom allowed (selecting a solution uses SELECTED_ZOOM, the crosshair button CROSSHAIR_ZOOM).
+   */
+  /** First view: just the area with pilot sites (about Portugal to northern Norway/Finland). */
+  private fitToAllPins(): void {
+    const group = this.markersLayer as any;
+    if (!this.map || !group || !group.getBounds) { return; }
+    const bounds = group.getBounds();
+    if (!bounds || !bounds.isValid()) { return; }
+    this.map.fitBounds(bounds, { padding: [16, 16], maxZoom: 6, animate: false });
+  }
 
-  this.cs.selectedCase.features.forEach(f => {
-    if (f.geometry?.coordinates) {
-      const [lon, lat] = f.geometry.coordinates;
-      const marker = L.marker([lat, lon], {
-        icon: L.icon({
-          iconUrl: 'assets/marker-icon.png',
-          iconSize: [24, 36],
-          iconAnchor: [12, 36]
-        })
-      });
-      markers.push(marker);
-    }
-  });
+  private zoomToSelectedCase(zoom: number = this.SELECTED_ZOOM): void {
+    if (!this.map || !this.cs.selectedCase) return;
+    const layer = this.selectedCaseMarkerLayer as L.FeatureGroup;
+    const markers = layer ? layer.getLayers() as L.Marker[] : [];
+    if (markers.length === 0) return;
 
-  if (markers.length > 0) {
-    this.selectedCaseMarkerLayer = L.layerGroup(markers).addTo(this.map);
-
+    this.map.invalidateSize();
     if (markers.length === 1) {
-      const latlng = markers[0].getLatLng();
-      this.map.setView(latlng, 14, { animate: true });
-      setTimeout(() => {
-        this.map.panBy([300, 0], { animate: true }); // Shift to the right
-      }, 400);
+      this.map.setView(markers[0].getLatLng(), zoom, { animate: true });
     } else {
-      const group = L.featureGroup(markers);
-      this.map.fitBounds(group.getBounds(), {
-        padding: [40, 40],
-        maxZoom: 14
-      });
+      this.map.fitBounds(layer.getBounds(), { padding: [60, 60], maxZoom: Math.max(zoom, this.SELECTED_MAX_ZOOM), animate: true });
     }
   }
-}
 
 
   /** 
@@ -489,85 +540,116 @@ window.addEventListener('resize', () => {
       this.map.removeLayer(this.geojsonLayer);
       this.geojsonLayer = null;
     }
+    if (this.selectedCaseMarkerLayer) {
+      this.map.removeLayer(this.selectedCaseMarkerLayer);
+    }
 
     // If there are filtered cases, add them as markers on the map
       if (this.cs.filteredCases && this.cs.filteredCases.length > 0) {
+     // Blue pins of all solutions go into clusters, so the map stays readable.
+     // A cluster shows the number of SOLUTIONS in it (not pins: one solution can have many pins).
+     const solutionsIn = (cluster: any): number =>
+       new Set((cluster.getAllChildMarkers() as any[]).map(m => m.options.caseId)).size;
+
      const clusterGroup = L.markerClusterGroup({
-  disableClusteringAtZoom: 16,
-  maxClusterRadius: 40,
-  spiderfyOnMaxZoom: true,
-  showCoverageOnHover: false,
-  zoomToBoundsOnClick: true,
-  spiderLegPolylineOptions: {
-    weight: 1.5,
-    color: '#666',
-    opacity: 0.7
-  },
-  iconCreateFunction: (cluster) => {
-    const count = cluster.getChildCount();
-    return L.divIcon({
-      html: `<div class="custom-cluster">${count}</div>`,
-      className: 'custom-cluster-icon',
-      iconSize: L.point(40, 40)
-    });
-  }
-});
-    
+       maxClusterRadius: 60,            // larger = neighbouring groups merge instead of overlapping
+       spiderfyOnMaxZoom: true,
+       showCoverageOnHover: false,
+       zoomToBoundsOnClick: true,
+       spiderLegPolylineOptions: { weight: 1.5, color: '#666', opacity: 0.7 },
+       iconCreateFunction: (cluster) => {
+         const count = solutionsIn(cluster);
+         // One colour; the circle size shows how many solutions are there.
+         const size = count < 10 ? 'small' : count < 25 ? 'medium' : 'large';
+         const px = count < 10 ? 40 : count < 25 ? 50 : 60;
+         return L.divIcon({
+           html: `<div class="custom-cluster">${count}</div>`,
+           className: `custom-cluster-icon cluster-${size}`,
+           iconSize: L.point(px, px)
+         });
+       }
+     });
+
+     // Hovering a cluster tells how many solutions it holds.
+     clusterGroup.on('clustermouseover', (e: any) => {
+       const solutions = solutionsIn(e.layer);
+       const text = solutions === 1 ? '1 solution here' : `${solutions} solutions here`;
+       e.layer.bindTooltip(`${text}<br><small>Click to zoom in</small>`, { direction: 'top', offset: [0, -16] }).openTooltip();
+     });
+     clusterGroup.on('clustermouseout', (e: any) => e.layer.closeTooltip());
+
+     // Red pins of the selected solution stay outside the clusters, on top of everything.
+     const selectedGroup = L.featureGroup();
+     const selectedId = this.cs.selectedCase?._id?.$oid;
 
    this.cs.filteredCases.forEach((c, index) => {
   if (c.features && c.features.length > 0) {
-    const validCoords = c.features
-      .filter(f => f.geometry && f.geometry.coordinates)
-      .map(f => f.geometry.coordinates);
 
-    if (validCoords.length > 0) {
-      let lat: number;
-      let lon: number;
+    c.features.forEach((f, featureIndex) => {
+      if (
+        !f.geometry ||
+        f.geometry.type !== 'Point' ||
+        !Array.isArray(f.geometry.coordinates) ||
+        f.geometry.coordinates.length < 2
+      ) {
+        return;
+      }
 
-      if (validCoords.length === 1) {
-        lon = validCoords[0][0];
-        lat = validCoords[0][1];
-      } else {
-        const avgLon =
-          validCoords.reduce((sum, coord) => sum + coord[0], 0) / validCoords.length;
-        const avgLat =
-          validCoords.reduce((sum, coord) => sum + coord[1], 0) / validCoords.length;
+      const lon = f.geometry.coordinates[0];
+      const lat = f.geometry.coordinates[1];
 
-        lon = avgLon;
-        lat = avgLat;
+      if (!Number.isFinite(lat) || !Number.isFinite(lon)) {
+        return;
       }
 
       const latlng = L.latLng(lat, lon);
-
-      const isSelected =
-        this.cs.selectedCase && this.cs.selectedCase._id?.$oid === c._id?.$oid;
+      const caseId = c._id?.$oid;
+      const pin = this.selectedPin;
+      const isSelected = !!selectedId && selectedId === caseId &&
+        (!pin || pin.caseId !== caseId || pin.featureIndex === featureIndex);
+      const place = (f.properties?.NAME_LATN || f.properties?.NUTS_NAME || '').trim();
 
       const marker = L.marker(latlng, {
-        title: c.solution_name,
-        icon: L.icon({
-          iconUrl: isSelected
-            ? 'assets/marker-icon.png'
-            : 'assets/marker-icon-current.png',
-          iconSize: [24, 36],
-          iconAnchor: [12, 36]
-        })
-      }).bindPopup(`<b>${c.solution_name}</b><br>${c.description.slice(0, 100)} [...]`);
+        icon: this.pinIcon(isSelected ? this.PIN_SELECTED_COLOR : this.PIN_COLOR, isSelected),
+        zIndexOffset: isSelected ? 1000 : 0,
+        caseId: c._id?.$oid
+      } as L.MarkerOptions)
+        .bindTooltip(
+          `<b>${c.solution_name}</b>` + (place ? `<br><small>${place}</small>` : ''),
+          { direction: 'top', className: 'map-pin-tooltip' }
+        );
 
-     marker.on('click', () => {
-      this.ngZone.run(() => {
-        this.cs.selectedCase = c;
-        this.selectedIndex = index;
-        this.updateMarkerSel();
+      marker.on('click', () => {
+        // Clicking the pin of the solution that is already selected: keep the map exactly as it is.
+        if (isSelected) {
+          return;
+        }
+        this.ngZone.run(() => {
+          this.cs.selectedCase = c;
+          this.selectedIndex = index;
+          this.selectedPin = { caseId, featureIndex }; // only this location turns red
+          this.updateMarkerSel();
+          // Clicking a pin never zooms out: if we are already zoomed in, just centre on the clicked pin.
+          if (this.map.getZoom() >= this.SELECTED_ZOOM) {
+            this.map.panTo(latlng, { animate: true });
+          } else {
+            this.zoomToSelectedCase();
+          }
+        });
       });
-  });
 
-      clusterGroup.addLayer(marker);
-    }
+      if (isSelected) {
+        selectedGroup.addLayer(marker);
+      } else {
+        clusterGroup.addLayer(marker);
+      }
+    });
   }
 });
 
     this.map.addLayer(clusterGroup);
     this.markersLayer = clusterGroup;
+    this.selectedCaseMarkerLayer = selectedGroup.addTo(this.map);
 
     
     // Adjust map bounds to fit the new cluster group
@@ -582,11 +664,9 @@ window.addEventListener('resize', () => {
 
        // Only fit once on first load
        if (!this.hasInitialMapFit) {
-        this.map.fitBounds(bounds, {
-          padding: [20, 20],
-          maxZoom: 5
-        });
+        this.fitToAllPins();
         this.hasInitialMapFit = true;
+        this.userMovedMap = false;
       }
     }, 0);
   }
@@ -640,15 +720,10 @@ window.addEventListener('resize', () => {
     const caseIndex = i + (this.cs.pagination - 1) * this.pageLength;
     this.cs.selectedCase = this.cs.filteredCases[caseIndex];
     this.selectedIndex = caseIndex; // Set selectedIndex here
+    this.selectedPin = null; // chosen from the card: all locations of the solution turn red
 
-    // Optionally center map on the selected case's first feature:
-    if (this.cs.selectedCase && this.cs.selectedCase.features?.[0]) {
-       const coord = this.cs.selectedCase.features[0].geometry.coordinates;
-       // Center the map on the selected case's location
-       this.map.setView([coord[1], coord[0]], this.map.getZoom(), { animate: true }); // Keep current zoom or set a default
-    }
-
-    this.updateMarkerSel(); // Call updateMarkerSel after setting selectedCase and potentially centering
+    this.updateMarkerSel(); // redraws the pins: the selected solution turns red
+    this.zoomToSelectedCase(); // then zoom to all of its pins
   }
 
   changePageToSelected() {
@@ -664,7 +739,102 @@ window.addEventListener('resize', () => {
     }
   }
 
+  /** Maximise / minimise map or list. The map box changes size, so Leaflet must re-measure it
+   *  (otherwise only the old-sized area gets tiles and the rest stays grey). */
+  setListMapVisible(mode: number) {
+    this.listMapVisible = mode;
+    if (mode === 0 || !this.map) return;
+    setTimeout(() => {
+      const center = this.map.getCenter();
+      this.map.invalidateSize();
+      this.map.setView(center, this.map.getZoom(), { animate: false }); // same place stays in the middle
+    }, 0);
+  }
+
+  // ---------- Solution details side panel ----------
+  detailTab: 'overview' | 'data' | 'tools' = 'overview';
+  expandedTools: { [index: number]: boolean } = {};
+  readonly ecosystemGroups = ['Regulation and maintenance', 'Provisioning', 'Cultural'];
+  readonly toolGroups = ['Mapping and visualisation', 'Software and modelling', 'Planning and management documents', 'Data management platforms'];
+  private detailsForId: string | null = null;
+
+  // Width of the side panel: from the right edge of the map to the right edge of the window,
+  // so the panel covers the list but never the map.
+  detailPanelWidth = 520;
+
+  @HostListener('window:resize')
+  updateDetailPanelWidth(): void {
+    const mapEl = document.getElementById('mapContainer');
+    const right = mapEl ? mapEl.getBoundingClientRect().right : 0;
+    const viewport = document.documentElement.clientWidth || window.innerWidth; // without the page scrollbar
+    const free = Math.round(viewport - right);
+    const min = Math.min(460, viewport);   // never too narrow to read
+    this.detailPanelWidth = Math.max(min, Math.min(free, viewport));
+  }
+
+  /** Back to the Overview tab whenever a different solution is opened. */
+  private resetDetailsIfNewSolution(): void {
+    this.updateDetailPanelWidth();
+    const id = this.cs.selectedCase?._id?.$oid ?? null;
+    if (id !== this.detailsForId) {
+      this.detailsForId = id;
+      this.detailTab = 'overview';
+      this.expandedTools = {};
+    }
+  }
+
+  closeDetails(): void {
+    this.cs.selectedCase = null;
+    this.selectedIndex = -1;
+    this.selectedPin = null;
+    this.updateMarkerSel();
+  }
+
+  @HostListener('document:keydown.escape')
+  onEscape(): void {
+    if (this.cs.selectedCase && !this.modalService.hasOpenModals()) {
+      this.ngZone.run(() => this.closeDetails());
+    }
+  }
+
+  /** True when any of the sub-lists (e.g. ecosystem_service groups) has an entry. */
+  hasAny(groups: any[][]): boolean {
+    return Array.isArray(groups) && groups.some(g => Array.isArray(g) && g.length > 0);
+  }
+
+  // Country of a solution, from the first code of its geographic extent (NUTS uses EL for Greece, UK for the UK).
+  private static readonly COUNTRY_NAMES: { [code: string]: string } = {
+    AT: 'Austria', BE: 'Belgium', BG: 'Bulgaria', CH: 'Switzerland', CY: 'Cyprus', CZ: 'Czechia', DE: 'Germany',
+    DK: 'Denmark', EE: 'Estonia', EL: 'Greece', ES: 'Spain', FI: 'Finland', FR: 'France', HR: 'Croatia',
+    HU: 'Hungary', IE: 'Ireland', IS: 'Iceland', IT: 'Italy', LT: 'Lithuania', LU: 'Luxembourg', LV: 'Latvia',
+    MT: 'Malta', NL: 'Netherlands', NO: 'Norway', PL: 'Poland', PT: 'Portugal', RO: 'Romania', SE: 'Sweden',
+    SI: 'Slovenia', SK: 'Slovakia', UK: 'United Kingdom'
+  };
+
+  countryName(c: any): string {
+    const codes = new Set<string>();
+    (c?.geographic_extent || []).forEach((e: string[]) => {
+      const code = String((e && e[0]) || '').trim().toUpperCase().slice(0, 2);
+      if (code) { codes.add(code); }
+    });
+    return Array.from(codes).map(code => MainComponent.COUNTRY_NAMES[code] || code).join(', ');
+  }
+
+  // "Karlshamn,Sölvesborg" -> "Karlshamn, Sölvesborg"
+  pilotLabel(name: string): string {
+    return String(name || '').split(',').map(p => p.trim()).filter(Boolean).join(', ');
+  }
+
+  goalText(goal: any): string {
+    return this.tas.solutionGoalExpanded?.[String(goal)] || '';
+  }
+
+  isEmail(text: string): boolean {
+    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(String(text || '').trim());
+  }
+
   updateMarkerSel() {
+    this.resetDetailsIfNewSolution();
     // Update marker collections in CasesService and adjust pagination for selected case
     this.cs.addMarkersCollection();
     this.changePageToSelected();
@@ -688,6 +858,7 @@ window.addEventListener('resize', () => {
     } else {
       // Pin the currently selected case
       this.pinnedCase = this.cs.selectedCase;
+      this.pinShow = null;
       this.cs.selectedCase = null;
       this.updateMarkerSel();
     }
@@ -701,20 +872,34 @@ window.addEventListener('resize', () => {
     setTimeout(() => { this.showCopiedMsg = false; }, 2000);
   }
 
+  /** What the download buttons export: the selected solution if there is one, otherwise all filtered solutions. */
+  private casesToExport(): { cases: any[]; fileName: string } {
+    const sel = this.cs.selectedCase;
+    if (sel) {
+      const slug = String(sel.solution_name || 'solution')
+        .normalize('NFD').replace(/[̀-ͯ]/g, '')
+        .replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
+      return { cases: [sel], fileName: `resist-solution-${slug}` };
+    }
+    return { cases: this.cs.filteredCases, fileName: 'resist-filtered-cases' };
+  }
+
   dowloadCasesJSON() {
-    // Export filtered cases as JSON file
+    // Export the selected solution (or all filtered ones) as JSON, without the internal map fields
     this.showDownloadMsg = true;
-    const sJson = JSON.stringify(this.cs.filteredCases);
+    const { cases, fileName } = this.casesToExport();
+    const clean = cases.map(({ features, featureIndex, ...rest }) => rest);
+    const sJson = JSON.stringify(clean, null, 2);
     const blob = new Blob([sJson], { type: 'application/json' });
     const url = window.URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = 'resist-filtered-cases.json';
+    a.download = `${fileName}.json`;
     // If Safari, target blank to download with random filename
     if (navigator.userAgent.indexOf('Safari') !== -1 && navigator.userAgent.indexOf('Chrome') === -1) {
       a.setAttribute('target', '_blank');
     }
-    setTimeout(() => { a.click(); }, 1000);
+    a.click();
     setTimeout(() => {
       this.showDownloadMsg = false;
       window.URL.revokeObjectURL(url);
@@ -723,61 +908,56 @@ window.addEventListener('resize', () => {
   }
 
   dowloadCasesCSV() {
-    // Export filtered cases as CSV file
+    // Export the selected solution (or all filtered ones) as CSV.
+    // Every value is quoted and inner quotes doubled, so commas, quotes and line breaks
+    // inside a text never split it into extra columns. Lists inside one cell are separated by "; ".
     this.showDownloadMsg = true;
-    let csv = 'SOLUTION_NAME,PILOT_NAME,REGION_NAME,REGION_HAZARD_LEVEL,DESCRIPTION,GEOGRAPHIC_EXTENT,SOLUTION_TYPE,SOLUTION_GOALS,ECOSYSTEM_SERVICE,DATA_CATEGORIES,TOOLS_PLATFORMS,DATA,TOO_Web map application,TOO_Geoportal,TOO_Story map,TOO_Map viewer,TOO_Web portal,TOO_Software,TOO_Decision support tool,TOO_Hydrological design tool,TOO_Machine Learning/IoT/Extended Reality (XR),TOO_Software (fire modelling),TOO_Data analysis tools,TOO_Master plan/ Action plan,TOO_Support program,TOO_Website (video),TOO_Project website,TOO_Data portal,TOO_Sensor network\n';
-    this.cs.filteredCases.forEach(c => {
-      // Wrap text fields in quotes and separate by commas
-      csv += `"${c.solution_name}",`;
-      csv += `"${c.pilot_name}",`;
-      csv += `"${c.region_name}",`;
-      csv += `${c.region_hazard_level},`;
-      csv += `"${c.description}",`;
-      // Geographic extent (array of coordinates) joined with "; "
-      let geographicExtentString = '';
-      c.geographic_extent.forEach(extent => {
-        geographicExtentString += extent.join('-') + '; ';
-      });
-      geographicExtentString = geographicExtentString.slice(0, -2);
-      csv += `"${geographicExtentString}",`;
-      csv += `"${c.solution_type}",`;
-      csv += `"${c.solution_goals.join(', ')}",`;
-      csv += `"${c.ecosystem_service.join(', ')}",`;
-      csv += `"${c.data_categories}",`;
-      csv += `"${c.tools_platforms}",`;
-      // Data: list all data items with type/format/link
-      const dataItems = c.data.map(item => `Type: ${item.type}, Format: ${item.format}, Link: ${item.link}`);
-      csv += `"${dataItems.join('; ')}",`;
-      // Mapping and Visualization Tools (group 0 of tools_platforms)
-      csv += c.tools_platforms[0].includes('Web map application') ? '1,' : '0,';
-      csv += c.tools_platforms[0].includes('Geoportal') ? '1,' : '0,';
-      csv += c.tools_platforms[0].includes('Story map') ? '1,' : '0,';
-      csv += c.tools_platforms[0].includes('Map viewer') ? '1,' : '0,';
-      csv += c.tools_platforms[0].includes('Web portal') ? '1,' : '0,';
-      // Software and Modeling Tools (group 1)
-      csv += c.tools_platforms[1].includes('Software') ? '1,' : '0,';
-      csv += c.tools_platforms[1].includes('Decision support tool') ? '1,' : '0,';
-      csv += c.tools_platforms[1].includes('Hydrological design tool') ? '1,' : '0,';
-      csv += c.tools_platforms[1].includes('Machine Learning/IoT/Extended Reality (XR)') ? '1,' : '0,';
-      csv += c.tools_platforms[1].includes('Software (fire modelling)') ? '1,' : '0,';
-      csv += c.tools_platforms[1].includes('Data analysis tools') ? '1,' : '0,';
-      // Planning and Management Documents (group 2)
-      csv += c.tools_platforms[2].includes('Master plan/ Action plan') ? '1,' : '0,';
-      csv += c.tools_platforms[2].includes('Support program') ? '1,' : '0,';
-      // Data Management Platforms (group 3)
-      csv += c.tools_platforms[3].includes('Website (video)') ? '1,' : '0,';
-      csv += c.tools_platforms[3].includes('Project website') ? '1,' : '0,';
-      csv += c.tools_platforms[3].includes('Data portal') ? '1,' : '0,';
-      csv += c.tools_platforms[3].includes('Sensor network') ? '1,' : '0,';
-      csv = csv.slice(0, -1); // remove trailing comma for this line
-      csv += '\n';
+    const { cases, fileName } = this.casesToExport();
+
+    const q = (v: any) => '"' + (v === null || v === undefined ? '' : String(v)).replace(/"/g, '""') + '"';
+    const list = (v: any) => (Array.isArray(v) ? v.flat(2) : [v])
+      .map(x => (x === null || x === undefined ? '' : String(x).trim()))
+      .filter(x => x !== '')
+      .join('; ');
+
+    const header = [
+      'SOLUTION_NAME', 'PILOT_NAME', 'REGION_NAME', 'PROJECT_AFFILIATION', 'SOLUTION_STATUS',
+      'REGION_HAZARDS', 'DESCRIPTION', 'LOCATIONS', 'GEOGRAPHIC_EXTENT_CODES', 'SOLUTION_TYPE',
+      'SOLUTION_GOALS', 'ECOSYSTEM_SERVICES', 'DATA_CATEGORIES', 'TOOLS_PLATFORMS', 'DATA', 'TOOLS'
+    ];
+
+    const rows = cases.map(c => {
+      const extents: string[][] = c.geographic_extent || [];
+      return [
+        c.solution_name,
+        c.pilot_name,
+        c.region_name,
+        c.project_affiliation,
+        c.solution_status,
+        list(c.region_hazard_level),
+        c.description,
+        extents.map(e => this.extentLabel(e)).filter(Boolean).join('; '),
+        extents.map(e => e.filter(Boolean).join('-')).join('; '),
+        list(c.solution_type),
+        list(c.solution_goals),
+        list(c.ecosystem_service),
+        list(c.data_categories),
+        list(c.tools_platforms),
+        (c.data || []).map(d =>
+          [d.type && `Type: ${d.type}`, d.format && `Format: ${d.format}`, d.provider && `Provider: ${d.provider}`,
+           d.contact && `Contact: ${d.contact}`, d.link && `Link: ${d.link}`].filter(Boolean).join(', ')).join(' | '),
+        (c.tools || []).map(t =>
+          [t.name, t.link && `Link: ${t.link}`, t.contact && `Contact: ${t.contact}`].filter(Boolean).join(', ')).join(' | ')
+      ].map(q).join(',');
     });
-    // Trigger CSV download
-    const blob = new Blob([csv], { type: 'text/csv' });
+
+    // The BOM makes Excel open the file as UTF-8 (so names like Andøy or Etelä-Suomi show correctly).
+    const csv = '﻿' + [header.map(q).join(','), ...rows].join('\r\n') + '\r\n';
+    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8' });
     const url = window.URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = 'resist-filtered-cases.csv';
+    a.download = `${fileName}.csv`;
     if (navigator.userAgent.indexOf('Safari') !== -1 && navigator.userAgent.indexOf('Chrome') === -1) {
       a.setAttribute('target', '_blank');
     }

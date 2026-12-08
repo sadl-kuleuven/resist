@@ -145,10 +145,494 @@ h3 {
   z-index: 0;
 }
 
-.resist-header h3 {
-  margin-bottom: 2px;
+/* ---------- Page header: title and subtitle ---------- */
+.resist-header { padding: 26px 0 10px; }
+.app-title {
+  margin: 0 0 4px;
+  font-size: 2em;
+  line-height: 1.2;
+  color: #333;
+  font-weight: 400;
+}
+.app-name { font-weight: 700; color: #333; }
+.app-dot { color: #9aa7b4; margin: 0 8px; }
+.app-resist { font-weight: 700; color: #0056b3; text-decoration: none; }
+.app-resist:hover { text-decoration: underline; color: #0056b3; }
+.app-rest { color: #444; margin-left: 8px; }
+.app-subtitle {
+  margin: 2px 0 0;
+  font-size: 1.35em;
+  color: #5b6773;
+  font-weight: 400;
+}
+.app-actions { margin-top: 22px; }
+.app-btns { display: flex; justify-content: flex-end; gap: 8px; flex-wrap: wrap; }
+.app-btn {
+  display: inline-flex; align-items: center; gap: 7px;
+  height: 36px; padding: 0 14px;
+  border: 1px solid #b9d3ef; border-radius: 8px;
+  background: #fff; color: #0b3d75;
+  font-size: 14px; font-weight: 600; cursor: pointer;
+}
+.app-btn i { font-size: 16px; color: #1f6fc5; }
+.app-btn:hover, .app-btn[aria-expanded="true"] { background: #1f6fc5; border-color: #1f6fc5; color: #fff; }
+.app-btn:hover i, .app-btn[aria-expanded="true"] i { color: #fff; }
+.app-btn::after { display: none; }   /* hide Bootstrap's dropdown caret */
+.app-menu { min-width: 250px; padding: 6px 0; border-radius: 8px; box-shadow: 0 6px 18px rgba(11,61,117,.15); }
+.app-menu-note { padding: 4px 14px 8px; font-size: 12px; color: #6b7a89; border-bottom: 1px solid #e1ebf6; margin-bottom: 4px; }
+.app-menu .dropdown-item { font-size: 14px; font-weight: 600; color: #0b3d75; padding: 7px 14px; }
+.app-menu .dropdown-item i { width: 18px; color: #1f6fc5; }
+.app-menu .dropdown-item span { font-weight: 400; color: #6b7a89; margin-left: 4px; }
+.app-menu .dropdown-item:hover { background: #e3effb; }
+.app-msg { margin-top: 6px; font-size: 13px; font-weight: 600; color: #128570; }
+
+.app-subtitle b { font-weight: 600; color: #0b3d75; }
+/* "· 1 solution selected" next to Total results */
+.selected-note {
+    color: #d62b2b;
+    font-weight: 600;
 }
 
-.resist-header {
-  padding-bottom: -2px;
+/* ---------- Solution cards (list) ---------- */
+.sc-body {
+    text-align: left;
+    padding: 16px 18px 14px 18px;
+}
+.sc-title {
+    color: #0b3d75;
+    font-size: 16px;
+    line-height: 1.3;
+    margin-bottom: 4px;
+}
+.sc-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 12px;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+.sc-status {
+    background-color: #eef2f6;
+    color: #44546a;
+    border-radius: 10px;
+    padding: 2px 9px;
+    font-weight: 600;
+}
+.sc-region {
+    color: #44546a;
+    font-weight: 600;
+}
+.sc-region .fa { color: #1f6fc5; margin-right: 2px; }
+.sc-desc {
+    color: #333;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 1.45;
+    margin: 0 0 10px 0;
+}
+.sc-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+    margin-bottom: 7px;
+}
+.sc-row:empty { display: none; }
+.sc-hazard {
+    border-radius: 10px;
+    padding: 2px 9px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+    text-transform: uppercase;
+}
+.sc-icon {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #5a6270;
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+}
+.sc-sep {
+    width: 1px;
+    height: 18px;
+    background-color: #d5dbe3;
+    margin: 0 3px;
+}
+.sc-goal {
+    min-width: 26px;
+    height: 24px;
+    padding: 0 5px;
+    border-radius: 12px;
+    background-color: #f6c343;
+    color: #3b3000;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 700;
+}
+.sc-types { margin-bottom: 8px; }
+.sc-type-tag {
+    background-color: #e3f2f4;
+    color: #0e5f6e;
+    border: 1px solid #9fcfd7;
+    border-radius: 4px;
+    padding: 2px 8px;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.35;
+}
+.sc-type-tag .fa { margin-right: 3px; }
+
+/* ---------- Column alignment ---------- */
+/* Header above the filters: as tall as the Maximise map/list buttons (31px + 8px margin + 2px border),
+   so the search box, the map and the first card all start on the same line. */
+.filters-header {
+    height: 33px;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    line-height: 1.2;
+}
+/* Keep the map beside the list while scrolling through the cards */
+.map-sticky {
+    position: sticky;
+    top: 12px;
+}
+
+/* ---------- Solution details: side panel ---------- */
+.sd-panel {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: min(520px, 100vw);     /* overridden from the code: reaches the right edge of the map */
+    max-width: 100vw;
+    z-index: 1040;               /* above the map, below pop-up dialogs */
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    box-shadow: -6px 0 24px rgba(0, 0, 0, 0.18);
+    text-align: left;
+    animation: sd-slide-in 0.22s ease-out;
+}
+@keyframes sd-slide-in {
+    from { transform: translateX(40px); opacity: 0; }
+    to   { transform: translateX(0);    opacity: 1; }
+}
+.sd-header {
+    padding: 18px 20px 0 20px;
+    border-bottom: 1px solid #e3e8ee;
+    background-color: #fbfcfe;
+}
+.sd-actions {
+    float: right;
+    display: flex;
+    gap: 6px;
+    margin-left: 10px;
+}
+.sd-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid #d5dbe3;
+    background-color: #fff;
+    color: #44546a;
+    font-size: 14px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.sd-btn:hover { background-color: #1f6fc5; border-color: #1f6fc5; color: #fff; }
+.sd-close:hover { background-color: #d62b2b; border-color: #d62b2b; }
+.sd-title {
+    font-size: 20px !important;
+    font-weight: 700;
+    color: #0b3d75;
+    line-height: 1.3 !important;
+    margin: 2px 0 8px 0;
+}
+.sd-meta { margin-bottom: 12px; }
+.sd-pilot { color: #6c757d; font-weight: 600; }
+/* Tabs: a segmented bar; the active tab is solid blue, the others light blue */
+.sd-tabs {
+    display: flex;
+    gap: 6px;
+    clear: both;
+    padding: 4px 0 12px 0;
+}
+.sd-tabs button {
+    flex: 1;
+    border: 1px solid #b9d5f2;
+    background-color: #e3effb;
+    color: #0b3d75;
+    border-radius: 8px;
+    padding: 9px 10px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    transition: background-color 0.15s, color 0.15s;
+}
+.sd-tabs button:hover:not(:disabled):not(.active) { background-color: #cfe3f8; }
+.sd-tabs button.active {
+    background-color: #1f6fc5;
+    border-color: #1f6fc5;
+    color: #fff;
+    box-shadow: 0 2px 6px rgba(31, 111, 197, 0.35);
+}
+.sd-tabs button.active .sd-count { background-color: #fff; color: #1f6fc5; }
+.sd-tabs button:disabled { opacity: 0.45; cursor: default; }
+.sd-count {
+    display: inline-block;
+    min-width: 18px;
+    padding: 0 5px;
+    margin-left: 3px;
+    border-radius: 9px;
+    background-color: #e3effb;
+    color: #0b3d75;
+    font-size: 11px;
+    line-height: 18px;
+    text-align: center;
+}
+.sd-body {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px 20px 28px 20px;
+}
+.sd-desc {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #2b2b2b;
+    margin: 4px 0 16px 0;
+}
+.sd-section { margin-bottom: 18px; }
+.sd-section h6 {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: #6c757d;
+    margin: 0 0 8px 0;
+}
+.sd-goals, .sd-locations {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.sd-goals li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+.sd-locations li {
+    font-size: 13px;
+    color: #44546a;
+    margin-bottom: 4px;
+}
+.sd-locations .fa { color: #d62b2b; margin-right: 4px; }
+.sd-group { margin-bottom: 8px; }
+.sd-group-name {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #44546a;
+    margin-bottom: 4px;
+}
+.sd-chip {
+    background-color: #f1f4f8;
+    border: 1px solid #dfe5ec;
+    color: #2b3a4a;
+    border-radius: 12px;
+    padding: 2px 9px;
+    font-size: 12px;
+}
+.sd-chip .fa { color: #5a6270; margin-right: 2px; }
+.sd-more {
+    border: none;
+    background: none;
+    padding: 0;
+    color: #1f6fc5;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.sd-more:hover { text-decoration: underline; }
+.sd-item {
+    border: 1px solid #e3e8ee;
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+}
+.sd-item-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+}
+.sd-item-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #0b3d75;
+}
+.sd-open {
+    flex-shrink: 0;
+    font-size: 12px;
+    font-weight: 700;
+    color: #fff !important;
+    background-color: #1f6fc5;
+    border-radius: 14px;
+    padding: 4px 11px;
+    white-space: nowrap;
+}
+.sd-open:hover { background-color: #0b3d75; text-decoration: none; }
+.sd-item-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    margin-top: 6px;
+    font-size: 12px;
+    color: #5f6b7a;
+}
+.sd-item-meta .fa { margin-right: 3px; }
+.sd-item-meta a { word-break: break-all; }
+.sd-item-desc {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #333;
+    margin: 6px 0 0 0;
+}
+/* The site font defaults to a thin weight; use normal weight inside the side panel for readability */
+.sd-panel .sd-chip, .sd-panel .sd-item-meta, .pin-panel .sd-chip { font-weight: 500; }
+
+/* Pilot site: shown prominently in the side panel header, and in bold on the cards */
+.sd-pilot-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #fdecec;
+    border: 1px solid #f3b9b9;
+    border-left: 4px solid #d62b2b;
+    border-radius: 8px;
+    padding: 8px 12px;
+    margin: 4px 0 10px 0;
+}
+.sd-pilot-box > .fa {
+    color: #d62b2b;
+    font-size: 24px;
+}
+.sd-pilot-label {
+    display: block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    color: #a12020;
+}
+.sd-pilot-name {
+    display: block;
+    font-size: 16px;
+    font-weight: 700;
+    color: #2b2b2b;
+    line-height: 1.3;
+}
+.sc-pilot { color: #2b2b2b; font-weight: 700; }
+.sc-region-name { color: #5f6b7a; font-weight: 600; }
+.sd-goal {
+    background-color: #fff5d6;
+    border: 1px solid #f1d27a;
+    color: #4a3b00;
+    border-radius: 12px;
+    padding: 3px 10px;
+    font-size: 12px;
+    font-weight: 600;
+}
+.sd-goal .fa { color: #b8860b; margin-right: 3px; }
+
+/* ===================== Pinned solution panel ===================== */
+/* Same look as the side panel, laid out wide so it can be compared with the selected solution. */
+.pin-panel {
+  background: #fff;
+  border: 1px solid #d6e4f5;
+  border-left: 5px solid #1f6fc5;
+  border-radius: 10px;
+  box-shadow: 0 4px 14px rgba(11, 61, 117, 0.10);
+  padding: 14px 20px 16px;
+  margin: 6px 0 16px;
+}
+.pin-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 6px; }
+.pin-badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: #e3effb; color: #0b3d75; border-radius: 999px;
+  padding: 3px 12px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em;
+}
+.pin-panel .sd-title { margin-top: 0; }
+.pin-panel .sd-pilot-box { display: inline-flex; }
+.pin-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 8px 32px; margin-top: 10px; }
+.pin-col > .sd-section:first-child { margin-top: 0; }
+@media (max-width: 900px) { .pin-grid { grid-template-columns: 1fr; } }
+.pin-counts { display: flex; gap: 10px; margin-top: 8px; flex-wrap: wrap; }
+.pin-toggle {
+  display: inline-flex; align-items: center; gap: 6px;
+  border: 1px solid #b9d3ef; background: #f3f8fe; color: #0b3d75;
+  border-radius: 999px; padding: 4px 12px; font-size: 13px; font-weight: 500; cursor: pointer;
+}
+.pin-toggle:hover:not(:disabled), .pin-toggle.open { background: #1f6fc5; border-color: #1f6fc5; color: #fff; }
+.pin-toggle:disabled { opacity: .55; cursor: default; }
+.pin-toggle .fa-chevron-down, .pin-toggle .fa-chevron-up { font-size: 10px; }
+.pin-list { list-style: none; margin: 8px 0 0; padding: 8px 12px; background: #f7fafd; border: 1px solid #e1ebf6; border-radius: 8px; }
+.pin-list li { padding: 4px 0; font-size: 13px; font-weight: 500; border-bottom: 1px dashed #e1ebf6; }
+.pin-list li:last-child { border-bottom: 0; }
+.pin-list a { color: #1f6fc5; font-weight: 500; }
+.pin-list .fa-external-link { font-size: 11px; margin-left: 2px; }
+.pin-list-sub { color: #6b7a89; font-weight: 400; margin-left: 6px; }
+.pin-list-sub::before { content: '· '; }
+.pin-panel { transition: margin-right .2s ease; }
+.pin-panel.pin-narrow .pin-grid { grid-template-columns: 1fr; }
+
+/* ---------- Total results (above the filters) ---------- */
+.filters-header { gap: 8px; }
+.total-label { font-size: 15px; font-weight: 700; color: #0b3d75; text-transform: uppercase; letter-spacing: .03em; }
+.total-count {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 44px; height: 28px; padding: 0 10px;
+  background: #1f6fc5; color: #fff; border-radius: 999px;
+  font-size: 16px; font-weight: 700;
+}
+.filters-header .selected-note {
+  display: inline-flex; align-items: center; gap: 5px;
+  height: 26px; padding: 0 10px; border-radius: 999px;
+  background: #fdecec; border: 1px solid #f3b9b9; font-size: 13px;
+}
+
+/* ---------- Phones (below Bootstrap's md breakpoint) ---------- */
+@media (max-width: 767.98px) {
+  .resist-header { padding-top: 16px; }
+  .app-title { font-size: 1.45em; }
+  .app-subtitle { font-size: 1.05em; }
+  .app-actions { margin-top: 14px; }
+  .app-btns { justify-content: flex-start; }
+  /* The side panel covers the whole screen on a phone, so the pinned panel keeps its full width */
+  .pin-panel { margin-right: 0 !important; padding: 12px 14px; }
+  .pin-grid { grid-template-columns: 1fr; }
+}
+/* Tablets: header stacks (title, then buttons on one row, left-aligned) */
+@media (max-width: 991.98px) {
+  .app-actions { margin-top: 12px; }
+  .app-btns { justify-content: flex-start; }
 }
