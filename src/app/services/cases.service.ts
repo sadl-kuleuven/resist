@@ -208,6 +208,7 @@ export class CasesService {
     this.getJSON().subscribe(data => {
       this.allCases = data;
       this.filteredCases = data;
+      this.ns.countSolutions(data);   // "(n)" next to each choice in Administrative Level
 
       this.calculateResults();
 

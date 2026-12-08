@@ -1,13 +1,9 @@
 import { Injectable } from '@angular/core';
+import { Subject } from 'rxjs';
 import nutsJSON from '../../assets/nuts-labels-sorted.json';
 import nutsJSONFeatures from '../../assets/NUTS_LB_2021_3035.json';
 // RESIST pilot sites: custom points (not Eurostat NUTS). Add new pilot locations here, not in NUTS_LB.
 import pilotPointsJSON from '../../assets/pilot_points.json';
-
-import nutsLevel0 from '../../assets/NUTS_RG_01M_2021_4326_LEVL_0.json';
-import nutsLevel1 from '../../assets/NUTS_RG_01M_2021_4326_LEVL_1.json';
-import nutsLevel2 from '../../assets/NUTS_RG_01M_2021_4326_LEVL_2.json';
-import nutsLevel3 from '../../assets/NUTS_RG_01M_2021_4326_LEVL_3.json';
 import lauLevel from '../../assets/LAU_CODES.json';
 
 @Injectable({
@@ -32,10 +28,13 @@ export class NutsService {
     'features': []
   };
 
-  nuts0Geometry: any = nutsLevel0;
-  nuts1Geometry: any = nutsLevel1;
-  nuts2Geometry: any = nutsLevel2;
-  nuts3Geometry: any = nutsLevel3;
+  // Region shapes for the Administrative Level filter: light copies of the Eurostat NUTS_RG files
+  // (made by scripts/simplify_nuts_shapes.js). A level is downloaded only when a region of it is selected.
+  private readonly SHAPES_URL = 'assets/nuts_shapes/nuts_{l}.json';
+  private shapeCache: { [level: number]: { [nutsId: string]: any } } = {};
+  private shapeLoading: { [level: number]: boolean } = {};
+  /** Fires when the shapes of the selected regions have finished loading (the map redraws them). */
+  activeGeometryChange = new Subject<void>();
 
   lauCodes: any = lauLevel;
 
@@ -114,24 +113,22 @@ export class NutsService {
 
   }
 
-  addGeometriesToHash() {
-    this.nuts0Geometry.features.forEach(f => {
-      this.nuts0GeometryHash[f.id] = f;
-    });
-
-    this.nuts1Geometry.features.forEach(f => {
-      this.nuts1GeometryHash[f.id] = f;
-    });
-
-    this.nuts2Geometry.features.forEach(f => {
-      this.nuts2GeometryHash[f.id] = f;
-    });
-
-    this.nuts3Geometry.features.forEach(f => {
-      this.nuts3GeometryHash[f.id] = f;
-    });
+  /** Download the region shapes of one NUTS level (once), then redraw the selected regions. */
+  private loadShapes(level: number): void {
+    if (this.shapeCache[level] || this.shapeLoading[level]) { return; }
+    this.shapeLoading[level] = true;
+    fetch(this.SHAPES_URL.replace('{l}', String(level)))
+      .then(res => res.json())
+      .then(fc => {
+        const byId = {};
+        fc.features.forEach(f => { byId[f.properties.NUTS_ID] = f; });
+        this.shapeCache[level] = byId;
+        this.updateNUTSActive();
+        this.activeGeometryChange.next();
+      })
+      .catch(() => { /* shading is optional: filtering works without it */ })
+      .then(() => { this.shapeLoading[level] = false; });
   }
-
 
   getFeatureByNUTSID(nutsID): any { // Feature is a point
     if (this.pilotPointsHash[nutsID]) {
@@ -146,40 +143,42 @@ export class NutsService {
     return nuts;
   }
 
+  /**
+   * Shapes of the regions chosen in the Administrative Level filter, for shading on the map.
+   * A level whose shapes are not loaded yet is fetched; activeGeometryChange fires when it arrives.
+   */
   updateNUTSActive() {
-   // console.log('update NUTS active');
-
-    // this.resetGeometryColors();
-
-    this.nutsActiveGeometry = {
-      'type': 'FeatureCollection',
-      'features': []
-    };
-
-    this.nuts0Active.forEach(n => {
-      let g = this.nuts0GeometryHash[n.NUTS_ID];
-      g.properties.stroke = '#0A6158';
-      this.nutsActiveGeometry.features.push(g);
+    const features = [];
+    [this.nuts0Active, this.nuts1Active, this.nuts2Active, this.nuts3Active].forEach((active, level) => {
+      if (!active || active.length === 0) { return; }
+      const shapes = this.shapeCache[level];
+      if (!shapes) { this.loadShapes(level); return; }
+      active.forEach(n => {
+        const g = shapes[n.NUTS_ID];
+        if (g) { features.push(g); }
+      });
     });
+    this.nutsActiveGeometry = { 'type': 'FeatureCollection', 'features': features };
+  }
 
-    this.nuts1Active.forEach(n => {
-      let g = this.nuts1GeometryHash[n.NUTS_ID];
-      g.properties.stroke = '#0E8F82';
-      this.nutsActiveGeometry.features.push(g);
+  /** Number of solutions per NUTS code (any level), shown next to each choice in the filter. */
+  solutionCounts: { [nutsId: string]: number } = {};
+
+  /** Count, for every NUTS code, how many solutions have it in their location path. */
+  countSolutions(cases: any[]): void {
+    const counts = {};
+    (cases || []).forEach(c => {
+      const codes = new Set<string>();
+      (c.geographic_extent || []).forEach(path => (path || []).forEach(code => codes.add(code)));
+      codes.forEach(code => { counts[code] = (counts[code] || 0) + 1; });
     });
+    this.solutionCounts = counts;
+  }
 
-    this.nuts2Active.forEach(n => {
-      let g = this.nuts2GeometryHash[n.NUTS_ID];
-      g.properties.stroke = '#12B5A5';
-      this.nutsActiveGeometry.features.push(g);
-    });
-
-    this.nuts3Active.forEach(n => {
-      let g = this.nuts3GeometryHash[n.NUTS_ID];
-      g.properties.stroke = '#18F5DF';
-      this.nutsActiveGeometry.features.push(g);
-    });
-
+  /** Text key of the current region selection (to notice when it changes). */
+  activeRegionKey(): string {
+    return [this.nuts0Active, this.nuts1Active, this.nuts2Active, this.nuts3Active]
+      .map(a => (a || []).map(n => n.NUTS_ID).join(',')).join('|');
   }
 
 }

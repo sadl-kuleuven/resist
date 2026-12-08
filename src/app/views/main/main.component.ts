@@ -373,6 +373,9 @@ export class MainComponent implements OnInit, AfterViewInit {
     // Add initial markers and region highlights (if data already available)
     this.refreshMapLayers();
 
+    // Region shapes are downloaded on first use: shade them as soon as they arrive.
+    this.ns.activeGeometryChange.subscribe(() => this.refreshRegionLayer());
+
     // Listen for changes in filtered cases to update map markers and highlights
    this.cs.filteredCasesChange.subscribe(filteredCases => {
     this.tooltipMsg = 'For sharing your current view, click here to copy URL to your clipboard';
@@ -503,6 +506,8 @@ window.addEventListener('resize', () => {
   private readonly SELECTED_ZOOM = 9;              // zoom for a solution with one pin
   private readonly SELECTED_MAX_ZOOM = 9;          // closest zoom when fitting several pins
   private readonly CROSSHAIR_ZOOM = 12;            // "Zoom to selected case" button zooms in closer
+  private readonly REGION_COLOR = '#0c5ba6';       // shading of the region chosen in Administrative Level (RESIST blue)
+  private lastRegionKey = '';                      // region selection last zoomed to
 
   /** A map pin drawn as SVG, so its colour can be set in code (no image files needed). */
   private pinIcon(color: string, selected = false): L.DivIcon {
@@ -703,22 +708,62 @@ window.addEventListener('resize', () => {
   }
  }
 
-    // Add active NUTS region geometry highlights (if any regions are active)
-    if (this.ns.nutsActiveGeometry && this.ns.nutsActiveGeometry.features && this.ns.nutsActiveGeometry.features.length > 0) {
-      this.geojsonLayer = L.geoJSON(this.ns.nutsActiveGeometry as GeoJSON.FeatureCollection, {
-        style: feature => ({
-          color: feature.properties?.stroke || '#3388ff',
-          fillColor: feature.properties?.stroke || '#3388ff',
-          weight: 1,
-          fillOpacity: 0.2
-        })
-      }).addTo(this.map);
-    }
+    this.refreshRegionLayer();
   }
 
-    // (Optional: call NutsService to update any URL hash or state if needed)
-    // this.ns.addGeometriesToHash();
-   
+  /**
+   * Bounds of the parts of the shapes that lie in Europe, so that e.g. France is not zoomed out
+   * to include its overseas regions. Null when no part is in Europe.
+   */
+  private europeanBounds(features: any[]): L.LatLngBounds | null {
+    const europe = L.latLngBounds([27, -32], [72, 45]);
+    let result: L.LatLngBounds = null;
+    features.forEach(f => {
+      const polys = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates;
+      polys.forEach(poly => {
+        const b = L.latLngBounds(poly[0].map((p: number[]) => [p[1], p[0]] as [number, number]));
+        if (europe.contains(b.getCenter())) {
+          result = result ? result.extend(b) : b;
+        }
+      });
+    });
+    return result;
+  }
+
+  /**
+   * Shade the regions chosen in the Administrative Level filter (country, region, sub-region,
+   * province) and, when the choice has changed, zoom the map to them.
+   * Called after every filter change and again when the region shapes finish downloading.
+   */
+  private refreshRegionLayer(): void {
+    if (!this.map) { return; }
+    if (this.geojsonLayer) {
+      this.map.removeLayer(this.geojsonLayer);
+      this.geojsonLayer = null;
+    }
+    const geometry = this.ns.nutsActiveGeometry;
+    if (!geometry || !geometry.features || geometry.features.length === 0) {
+      this.lastRegionKey = '';            // nothing chosen: choosing the same region again zooms again
+      return;
+    }
+
+    const layer = L.geoJSON(geometry as GeoJSON.FeatureCollection, {
+      interactive: false,                 // clicks go to the pins and the map underneath
+      style: () => ({ color: this.REGION_COLOR, weight: 2, fillColor: this.REGION_COLOR, fillOpacity: 0.12 })
+    } as any);
+    layer.addTo(this.map);
+    this.geojsonLayer = layer;
+
+    const key = this.ns.activeRegionKey();
+    if (key !== this.lastRegionKey) {   // only zoom when the chosen regions change
+      this.lastRegionKey = key;
+      const bounds = this.europeanBounds(geometry.features) || layer.getBounds();
+      if (bounds.isValid()) {
+        this.map.fitBounds(bounds, { padding: [20, 20], maxZoom: 9, animate: true });
+        this.userMovedMap = true;         // keep this view: don't re-fit to all pins on resize
+      }
+    }
+  }
 
   /**
    * If map bounds (north-east and south-west coordinates) are provided in URL parameters, 

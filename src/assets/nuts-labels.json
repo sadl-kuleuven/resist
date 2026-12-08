@@ -6349,26 +6349,6 @@
         "COAST_TYPE": 1,
         "NAME_ENGLISH": "Sweden"
     },
-    {
-        "CNTR_CODE": "SE",
-        "NUTS_ID": "SE2211",
-        "NAME_LATN": "Karlshamn",
-        "NUTS_NAME": "Karlshamn",
-        "MOUNT_TYPE": 4,
-        "URBN_TYPE": 2,
-        "COAST_TYPE": 1,
-        "NAME_ENGLISH": "Sweden"
-    },
-    {
-        "CNTR_CODE": "SE",
-        "NUTS_ID": "SE2211",
-        "NAME_LATN": "Karlskrona",
-        "NUTS_NAME": "Karlskrona",
-        "MOUNT_TYPE": 4,
-        "URBN_TYPE": 2,
-        "COAST_TYPE": 1,
-        "NAME_ENGLISH": "Sweden"
-    },
 
     {
         "CNTR_CODE": "SE",
@@ -10065,16 +10045,6 @@
         "NUTS_ID": "FI1C1",
         "NAME_LATN": "Varsinais-Suomi",
         "NUTS_NAME": "Varsinais-Suomi",
-        "MOUNT_TYPE": 4,
-        "URBN_TYPE": 2,
-        "COAST_TYPE": 1,
-        "NAME_ENGLISH": "Finland"
-    },
-    {
-        "CNTR_CODE": "FI",
-        "NUTS_ID": "FI1C12",
-        "NAME_LATN": "Rauvolanlahti",
-        "NUTS_NAME": "Rauvolanlahti",
         "MOUNT_TYPE": 4,
         "URBN_TYPE": 2,
         "COAST_TYPE": 1,

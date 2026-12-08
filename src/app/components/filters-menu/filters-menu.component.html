@@ -426,35 +426,35 @@
             
 <div>
     <button type="button" class="btn btn-default btn-sm btn-link  btn-icon" (click)="geo.toggle()"
-        [attr.aria-expanded]="!tas.geoExtVisible" placement="bottom" ngbTooltip="Filter by geographic extent, based on the NUTS 2023 classification (Nomenclature of territorial units for statistics), a hierarchical system for dividing up the economic territory of the Member Status of the European Union, with corresponding statistical regions in
+        [attr.aria-expanded]="!tas.geoExtVisible" placement="bottom" ngbTooltip="Filter by geographic extent, based on the NUTS 2021 classification (Nomenclature of territorial units for statistics), a hierarchical system for dividing up the economic territory of the Member States of the European Union, with corresponding statistical regions in
         EFTA countries, candidate countries and potential candidates. (source: Eurostat)">
         Administrative Level
         <i [ngClass]="tas.geoExtVisible? 'fa fa-chevron-down' : 'fa fa-chevron-up'"> </i></button>
 </div>
 <div #geo="ngbCollapse" [(ngbCollapse)]="tas.geoExtVisible">
 
-    <p>Countries</p>
+    <p>Countries (NUTS 0)</p>
     <ng-select [(ngModel)]="ns.nuts0Active" [multiple]="true" [clearable]="false" (change)="cs.filterByGeoExtent()"
         notFoundText="Not found, try with a broader search">
-        <ng-option *ngFor="let n of ns.nuts0Labels" [value]="n">{{n.NAME_ENGLISH}} - {{n.NUTS_ID}}</ng-option>
+        <ng-option *ngFor="let n of ns.nuts0Labels" [value]="n">{{n.NAME_ENGLISH}} - {{n.NUTS_ID}} ({{ns.solutionCounts[n.NUTS_ID] || 0}})</ng-option>
     </ng-select>
 
-    <p> Regions</p>
+    <p>Regions (NUTS 1)</p>
     <ng-select [(ngModel)]="ns.nuts1Active" [multiple]="true" [clearable]="false" groupBy="NAME_ENGLISH"
         (change)="cs.filterByGeoExtent()" notFoundText="Not found, try with a broader search">
-        <ng-option *ngFor="let n of ns.nuts1Labels" [value]="n">{{n.NAME_LATN}} - {{n.NUTS_ID}}</ng-option>
+        <ng-option *ngFor="let n of ns.nuts1Labels" [value]="n">{{n.NAME_LATN}} - {{n.NUTS_ID}} ({{ns.solutionCounts[n.NUTS_ID] || 0}})</ng-option>
     </ng-select>
 
-    <p> Sub-regions</p>
+    <p>Sub-regions (NUTS 2)</p>
     <ng-select [(ngModel)]="ns.nuts2Active" [multiple]="true" [clearable]="false" groupBy="NAME_ENGLISH"
         (change)="cs.filterByGeoExtent()" notFoundText="Not found, try with a broader search">
-        <ng-option *ngFor="let n of ns.nuts2Labels" [value]="n">{{n.NAME_LATN}} - {{n.NUTS_ID}}</ng-option>
+        <ng-option *ngFor="let n of ns.nuts2Labels" [value]="n">{{n.NAME_LATN}} - {{n.NUTS_ID}} ({{ns.solutionCounts[n.NUTS_ID] || 0}})</ng-option>
     </ng-select>
 
-    <p>Locals </p>
+    <p>Provinces / Counties (NUTS 3)</p>
     <ng-select [(ngModel)]="ns.nuts3Active" [multiple]="true" [clearable]="false" groupBy="NAME_ENGLISH"
         (change)="cs.filterByGeoExtent()" notFoundText="Not found, try with a broader search">
-        <ng-option *ngFor="let n of ns.nuts3Labels" [value]="n">{{n.NAME_LATN}} - {{n.NUTS_ID}}</ng-option>
+        <ng-option *ngFor="let n of ns.nuts3Labels" [value]="n">{{n.NAME_LATN}} - {{n.NUTS_ID}} ({{ns.solutionCounts[n.NUTS_ID] || 0}})</ng-option>
     </ng-select>
 
 </div>
