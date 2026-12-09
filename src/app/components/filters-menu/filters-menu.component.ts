@@ -86,7 +86,7 @@ export class FiltersMenuComponent implements OnInit, AfterViewInit {
     const ticked = (list: any[]) => (list || []).filter(o => o.active && !o.section).length;
     const t = this.tas;
     const radios = (t.projectAffiliation.RESIST || t.projectAffiliation.nonRESIST ? 1 : 0)
-      + (Object.values(t.solutionStatus).some(v => v === true) ? 1 : 0);
+      + (Object.keys(t.solutionStatus).some(k => t.solutionStatus[k] === true) ? 1 : 0);
     const regions = [this.ns.nuts0Active, this.ns.nuts1Active, this.ns.nuts2Active, this.ns.nuts3Active]
       .reduce((n, a) => n + (a ? a.length : 0), 0);
     return (t.textFilter && String(t.textFilter).trim() ? 1 : 0)

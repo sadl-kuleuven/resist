@@ -323,7 +323,7 @@ export class MainComponent implements OnInit, AfterViewInit {
         zoomDelta: 1      // the +/- buttons still zoom one full step
     }).setView([50, 10], 4);
     this.map.setMaxZoom(14);
-    this.map.attributionControl.setPrefix(false); // hide the "Leaflet" link, keep the data credit
+    this.map.attributionControl.setPrefix(false as any); // hide the "Leaflet" link, keep the data credit
     // Background map: OpenStreetMap. Its colours are softened in styles.scss (.leaflet-tile-pane)
     // so the pins stand out. OpenStreetMap requires the credit line shown bottom-right.
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
@@ -1015,7 +1015,8 @@ window.addEventListener('resize', () => {
     const { cases, fileName } = this.casesToExport();
 
     const q = (v: any) => '"' + (v === null || v === undefined ? '' : String(v)).replace(/"/g, '""') + '"';
-    const list = (v: any) => (Array.isArray(v) ? v.flat(2) : [v])
+    const flatten = (v: any): any[] => (Array.isArray(v) ? [].concat(...v.map(flatten)) : [v]);
+    const list = (v: any) => flatten(v)
       .map(x => (x === null || x === undefined ? '' : String(x).trim()))
       .filter(x => x !== '')
       .join('; ');
