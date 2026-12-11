@@ -9590,7 +9590,7 @@
     ],
     "ecosystem_service": [
       ["Hazard Mitigation",
-       "Fire Protection"],
+       "Microclimate Regulation"],
        [],
       ["Education and Information",
        "Reduction in Damage Costs"]
@@ -9648,6 +9648,20 @@
         "provider": "Meteoblue",
         "contact": "Via contact form",
         "link": "https://www.meteoblue.com/"
+      },
+      {
+        "type": "Tourist and recreational destinations in Bari (base geometries)",
+        "format": "Vector (points, polygons)",
+        "provider": "OpenStreetMap",
+        "contact": "Via contact form",
+        "link": "https://www.openstreetmap.org/"
+      },
+      {
+        "type": "Heat-vulnerable population groups (National plan for the prevention of heat effects on health)",
+        "format": "Document (web page)",
+        "provider": "Italian Ministry of Health",
+        "contact": "Via contact form",
+        "link": "https://www.salute.gov.it/new/it/tema/ondate-di-calore/piano-nazionale-la-prevenzione-degli-effetti-del-caldo-sulla-salute"
       }
 
 
@@ -9670,6 +9684,12 @@
         "description": "The portal provides meteorological data from 26 weather station across Puglia.",
         "contact":"Via contact form",
         "link": "http://www.webgis.arpa.puglia.it/meteo/index.php"
+      },
+      {
+        "name": "Argos Services",
+        "description": "Service developed within the ANYWHERE H2020 project as a prototype and evolved after it. Includes the MH-EWS core and a set of functionalities focused on providing early warning and guidance for the weather-related emergencies (Decision Support System). Available at national/regional level, municipal, and single activity.",
+        "contact": "info@hyds.es",
+        "link": "https://www.hyds.es/services/"
       }
 
     ]
