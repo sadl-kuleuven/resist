@@ -151870,11 +151870,6 @@
     "LAU_LABEL": "Ïrre-Sinding Sogn"
   },
   {
-    "CNTR_CODE": "DK",
-    "CNTR_LAU_CODE": "DK9171",
-    "LAU_LABEL": "Randers Sogn"
-  },
-  {
     "CNTR_CODE": "EE",
     "CNTR_LAU_CODE": "EE0105",
     "LAU_LABEL": "Abja"
@@ -200433,26 +200428,6 @@
     "CNTR_CODE": "FI",
     "CNTR_LAU_CODE": "FI992",
     "LAU_LABEL": "Äänekoski"
-  },
-  {
-    "CNTR_CODE": "FI",
-    "CNTR_LAU_CODE": "FI993",
-    "LAU_LABEL": "Rauvolanlahti"
-  },
-  {
-    "CNTR_CODE": "FI",
-    "CNTR_LAU_CODE": "FI994",
-    "LAU_LABEL": "Oriketo"
-  },
-  {
-    "CNTR_CODE": "FI",
-    "CNTR_LAU_CODE": "FI995",
-    "LAU_LABEL": "Savijoki"
-  },
-  {
-    "CNTR_CODE": "FI",
-    "CNTR_LAU_CODE": "FI996",
-    "LAU_LABEL": "Myllyoja"
   },
   {
     "CNTR_CODE": "FR",
